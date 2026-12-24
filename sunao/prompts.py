@@ -14,18 +14,11 @@ FIELDS = """A blind person is holding this notice and cannot see it. Read the pa
 
 Rules. Use null when the notice does not say it or it does not apply. Use "UNREADABLE" when it is printed but you cannot read all of it because it is covered, stained, torn, faded, blurred or cut off at the edge of the photo. Never guess and never work a value out from other numbers. Do not put account numbers, phone numbers or the person's address in any answer."""
 
-# The second look. Each asks Patram to copy out the one line that carries a value, which is a
-# different task from the main reading (OCR 3.0: a part of the page chosen by its meaning). The
-# value from the main reading is spoken plainly only if it is in that line.
-CHECK = {
-    "date": """Find the one line or sentence on this notice that tells the person the last date to act: the due date, the last date to pay, to hand in documents or to collect something, or the date on which the person must be present. Do not pick the line with the date the notice or bill was issued, a meter reading date, or the date of an earlier payment.
-Copy that line exactly as printed and write nothing else. If the notice has no such line, answer NONE. If the line is there but its date is covered, stained, torn, faded or cut off, answer UNREADABLE.""",
-    "amount": """Find the one line or sentence on this notice that states the amount the person still has to pay now: the total or net amount payable, the balance due, or the amount demanded. Do not pick a line with an amount already paid, one of the charges that add up to the total, or the amount payable after the due date.
-Copy that line exactly as printed and write nothing else. If the notice asks for no payment, answer NONE. If the line is there but its amount is covered, stained, torn, faded or cut off, answer UNREADABLE.""",
-    "time": """Find the one line on this notice that states the time at which the person has to be present somewhere (the reporting time if there is one). Do not pick office hours, the time the notice was printed or the time of an earlier visit.
-Copy that line exactly as printed and write nothing else. If the person does not have to be anywhere at a set time, answer NONE. If the line is there but its time is covered, stained, torn, faded or cut off, answer UNREADABLE.""",
-    "action": """Does this notice ask the person who received it to do something: pay money, go somewhere, hand in documents or collect something? Answer YES or NO and write nothing else.""",
-}
+# The condition of the page, not its meaning (OCR 3.0 can describe image quality and layout).
+DAMAGE = """Look at the condition of this page, not at what it means. Is any printed value hidden or lost: covered by a stain, by ink, by a marker line or a sticker, punched or torn out, worn away, or missing because the photo does not show the whole page?
+Answer with JSON only, with exactly these keys:
+"hidden": a list with the printed label of each value that cannot be read, each exactly as printed (an empty list if every value can be read)
+"cut_off": which side of the page is outside the photo: "left", "right", "top", "bottom", or "none" if the whole page is in the photo"""
 
 # "Read me all of it": the whole page in reading order, private details left out.
 READ_ALL = """Read this notice aloud for a blind person, from top to bottom in the order a person would read it. Give plain sentences, no Markdown and no tables: say each table row as a short sentence. Leave out account numbers, consumer numbers, identity numbers, phone numbers and the person's address, and say "number left out" in their place. Where a part is covered, torn, faded or cut off, say "this part cannot be read". Do not add anything that is not on the page."""

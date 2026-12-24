@@ -44,6 +44,9 @@ def speak_parts(reading: dict):
         place = None
     amount = say_amount(f["amount"]) if sure("amount") else None
     parts = []
+    if "action" in unsure and action != "none":
+        parts.append("मुझे पूरा भरोसा नहीं है कि यह नोटिस आपसे क्या चाहता है: दो बार पढ़ने पर अलग-अलग बात निकली। कृपया किसी से "
+                     "जँचवा लें। यह मेरी पहली पढ़ाई है।")
 
     if action == "pay":
         where = f"{place} में " if place else ""
@@ -69,7 +72,7 @@ def speak_parts(reading: dict):
                 "collect": ["date"], "none": []}.get(action, [])
     for name in ["amount", "date", "time", "place"]:
         value = f.get(name)
-        if action == "none":
+        if action == "none" and "action" not in unsure:
             break
         if name in unsure:
             a, b = unsure[name]
@@ -81,6 +84,9 @@ def speak_parts(reading: dict):
             parts.append(f"नोटिस में {NAMES_HI[name]} नहीं लिखी है।")
 
     instruction, parts = parts, []
+    if reading.get("cut_off"):
+        side = {"left": "बायाँ", "right": "दायाँ", "top": "ऊपर का", "bottom": "नीचे का"}[reading["cut_off"]]
+        instruction.append(f"पन्ने का {side} हिस्सा फ़ोटो से बाहर है। बाक़ी सुनने के लिए फ़ोन थोड़ा दूर रखकर दोबारा फ़ोटो लें।")
     if has(f.get("sender")):
         parts.append(f"यह {scrub(f['sender'])} की ओर से आया है।")
     elif f.get("sender") == UNREADABLE:

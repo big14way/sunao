@@ -53,6 +53,9 @@ def speak_parts(reading: dict):
     action = f.get("action")
     sure = lambda name: has(f.get(name)) and name not in unsure  # noqa: E731
     parts = []
+    if "action" in unsure and action != "none":
+        parts.append("I am not sure what this notice asks of you: two readings of it did not agree. Please ask "
+                     "someone to check. This is my first reading.")
 
     by = f" by {say_date(f['date'])}" if sure("date") else ""
     on = f" on {say_date(f['date'])}" if sure("date") else ""
@@ -86,7 +89,7 @@ def speak_parts(reading: dict):
                 "collect": ["date"], "none": []}.get(action, [])
     for name in ["amount", "date", "time", "place"]:
         value = f.get(name)
-        if action == "none":
+        if action == "none" and "action" not in unsure:
             break
         if name in unsure:
             a, b = unsure[name]
@@ -98,6 +101,9 @@ def speak_parts(reading: dict):
             parts.append(f"The notice does not give {NAMES[name]}.")
 
     instruction, parts = parts, []
+    if reading.get("cut_off"):
+        instruction.append(f"The {reading['cut_off']} of the page is outside the photo. Take the photo again from "
+                           f"further away to hear the rest.")
     about, sender = f.get("about"), f.get("sender")
     if has(sender):
         parts.append(f"This is {article(scrub(about))} from {scrub(sender)}." if has(about) else f"This is from {scrub(sender)}.")
@@ -117,7 +123,9 @@ def describe(name: str, value) -> str:
 
 
 def article(about: str) -> str:
-    about = about[0].lower() + about[1:] if about[:2].istitle() and not about.isupper() else about
+    first = about.split(" ")[0]
+    if first[:1].isupper() and first[1:].islower():  # an ordinary capitalised word, not an abbreviation
+        about = about[0].lower() + about[1:]
     if re.match(r"(?i)(a|an|the|your)\b", about):
         return about
     return ("an " if about[:1].lower() in "aeiou" else "a ") + about

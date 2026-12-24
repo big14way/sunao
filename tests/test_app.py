@@ -22,10 +22,8 @@ class Stub:
         if prompt == prompts.FIELDS:
             text = json.dumps({"sender": "Chandanpur Jal Board", "about": "water bill", "addressee": "Anjali Mehta",
                                "action": "pay", "date": "2027-01-07", "time": None, "place": None, "amount": 400})
-        elif prompt == prompts.CHECK["date"]:
-            text = "Amount payable: ₹ 400.00        Due date: 07/01/2027"
-        elif prompt == prompts.CHECK["amount"]:
-            text = "Amount payable: ₹ 400.00"
+        elif prompt == prompts.DAMAGE:
+            text = '{"hidden": [], "cut_off": "none"}'
         elif prompt == prompts.READ_ALL:
             text = "Chandanpur Jal Board. Water and sewerage bill."
         else:

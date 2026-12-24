@@ -44,13 +44,14 @@ class Recorded:
             if saved.exists():
                 digest = hashlib.sha256((DATA / label["file"]).read_bytes()).hexdigest()
                 self.calls[digest] = json.loads(saved.read_text())["calls"]
-        self.by_prompt = {prompts.FIELDS: "fields", prompts.PLAIN_OCR: "plain",
-                          **{text: field for field, text in prompts.CHECK.items()}}
-        self.current = None
+        self.current, self.asked = None, 0
 
     def ask(self, image, prompt, max_new_tokens=0):
         calls = self.calls.get(self.current)
-        key = self.by_prompt.get(prompt)
+        key = {prompts.DAMAGE: "damage", prompts.PLAIN_OCR: "plain"}.get(prompt)
+        if prompt == prompts.FIELDS:  # asked twice for a page: the photo, then its second view
+            key = "fields" if self.asked == 0 else "fields2"
+            self.asked += 1
         if calls is None or key not in calls:
             raise HTTPException(503, "This copy of Sunao runs without the model and can only replay the sample notices.")
         return calls[key]
@@ -74,7 +75,7 @@ def make_app(reader, mode: str) -> FastAPI:
         image.thumbnail((MAX_SIDE, MAX_SIDE))
         key = hashlib.sha256(raw).hexdigest()
         if isinstance(reader, Recorded):
-            reader.current = key
+            reader.current, reader.asked = key, 0
         start = time.time()
         reading = read_notice(reader, image)
         instruction, context = speak_parts(reading)
@@ -84,7 +85,8 @@ def make_app(reader, mode: str) -> FastAPI:
         instruction_hi, context_hi = speech_hi.speak_parts(reading)
         return {"page": key, "instruction": " ".join(instruction), "context": " ".join(context),
                 "hi": {"instruction": " ".join(instruction_hi), "context": " ".join(context_hi)},
-                "fields": reading["fields"], "unsure": reading["unsure"], "seconds": round(time.time() - start, 1)}
+                "fields": reading["fields"], "unsure": reading["unsure"], "cut_off": reading["cut_off"],
+                "seconds": round(time.time() - start, 1)}
 
     @app.post("/ask")
     async def ask(page: str = Form(...), question: str = Form(...)):

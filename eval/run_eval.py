@@ -113,8 +113,13 @@ def load(system: str, items: list) -> dict:
     return found
 
 
-def reading_from(raw: dict, second_look: bool) -> dict:
-    return build_reading(raw["calls"], second_look)
+FULL = ("second", "damage")
+VARIANTS = [("main reading only", ()), ("+ page-condition question", ("damage",)), ("+ second reading", ("second",)),
+            ("all three (Sunao)", FULL)]
+
+
+def reading_from(raw: dict, use=FULL) -> dict:
+    return build_reading(raw["calls"], use)
 
 
 def totals(scores: list):
@@ -137,17 +142,23 @@ def report(split: str) -> str:
             out.append(f"\n(no saved outputs for Patram 1.5 {mode} on all {len(items)} notices: {len(raw)} found)")
             continue
         run = json.loads((RAW / f"patram-{mode}" / "_run.json").read_text())
-        for second_look in (True, False):
-            scores = [score_reading(by_id[i], reading_from(raw[i], second_look)) for i in by_id]
-            scored[(mode, second_look)] = scores
+        for _, use in VARIANTS:
+            scored[(mode, use)] = [score_reading(by_id[i], reading_from(raw[i], use)) for i in by_id]
+        scored[(mode, True)] = scored[(mode, FULL)]
         scores = scored[(mode, True)]
         name = {"fp16": "full weights (float16)", "4bit": "4-bit weights"}[mode]
         out.append(f"\n## Sunao on Patram 1.5, {name}\n")
         out.append(field_table(scores))
         n, right, warned, silent = totals(scores)
-        n0, right0, warned0, silent0 = totals(scored[(mode, False)])
-        out.append(f"\nWithout the second look: right {pct(right0, n0)}, warned aloud {pct(warned0, n0)}, "
-                   f"silent error {pct(silent0, n0)}.")
+        n0, right0, warned0, silent0 = totals(scored[(mode, ())])
+        out.append("\nWhat each check adds (all fields):\n")
+        rows = []
+        for label, use in VARIANTS:
+            nv, rv, wv, sv = totals(scored[(mode, use)])
+            asked = [c for c in ["fields"] + (["fields2"] if "second" in use else []) + (["damage"] if "damage" in use else [])]
+            secs_v = sum(sum(raw[i]["calls"][c]["seconds"] for c in asked) for i in by_id) / len(by_id)
+            rows.append([label, pct(rv, nv), pct(wv, nv), pct(sv, nv), f"{secs_v:.1f}"])
+        out.append(table(rows, ["what is asked of Patram", "right", "warned aloud", "silent error", "seconds a page"]) + "\n")
         hidden = [(s, f) for s in scores for f in by_id[s['id']]["unreadable"]]
         said = sum(s["outcomes"][f] == RIGHT for s, f in hidden)
         out.append(f"Covered or cut-off fields where Sunao said it could not read them: {pct(said, len(hidden))}.")
@@ -158,18 +169,18 @@ def report(split: str) -> str:
                    f"{median([s['instruction_seconds'] for s in scores])}; whole message: "
                    f"{median([s['total_seconds_spoken'] for s in scores])}.")
 
-        secs = [sum(c["seconds"] for k, c in raw[i]["calls"].items() if k != "plain") for i in by_id]
+        secs = [sum(raw[i]["calls"][k]["seconds"] for k in ("fields", "fields2", "damage")) for i in by_id]
         first = [raw[i]["calls"]["fields"]["seconds"] for i in by_id]
         mean = sum(secs) / len(secs)
         price = PRICES["gpu_hour_usd"] * run["gpus_used"]
         cost = mean * 1000 / 3600 * price
-        out.append(f"\nSpeed on {run['gpus_used']} x {run['gpus'][0]} ({mode}): {mean:.1f} s a page with the second look "
+        out.append(f"\nSpeed on {run['gpus_used']} x {run['gpus'][0]} ({mode}): {mean:.1f} s a page with all three questions "
                    f"({60 / mean:.1f} pages a minute), {sum(first) / len(first):.1f} s for the main reading alone; "
                    f"slowest page {max(secs):.1f} s; peak GPU memory {run['peak_gb']} GB; "
                    f"${cost:.2f} (Rs {cost * PRICES['inr_per_usd']:.0f}) per 1,000 pages at ${price:.2f} an hour.")
         summary["systems"][f"patram-{mode}"] = {
             "all_fields": dict(zip(["n", "right", "warned", "silent"], [n, right, warned, silent])),
-            "without_second_look": dict(zip(["n", "right", "warned", "silent"], [n0, right0, warned0, silent0])),
+            "main_reading_only": dict(zip(["n", "right", "warned", "silent"], [n0, right0, warned0, silent0])),
             "per_field": {f: {k: [s["outcomes"][f] for s in scores].count(k) for k in (RIGHT, WARNED, SILENT)} for f in FIELDS},
             "private_spoken": leak, "private_printed": private, "seconds_per_page": round(mean, 2),
             "pages_per_minute": round(60 / mean, 2), "usd_per_1000_pages": round(cost, 3), "gpus_used": run["gpus_used"],
@@ -245,7 +256,7 @@ def report(split: str) -> str:
         rows = []
         for s in best:
             notice = by_id[s["id"]]
-            reading = reading_from(raw[s["id"]], True)
+            reading = reading_from(raw[s["id"]])
             for f, o in s["outcomes"].items():
                 if o == SILENT:
                     want = "cannot be read (covered or cut off)" if f in notice["unreadable"] else notice["truth"][f]
