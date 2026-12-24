@@ -22,7 +22,7 @@ Only the sender's name, the place and a few words about the notice are spoken as
 
 - **First set, 48 drawn notices:** 36 test and 12 used while writing the prompts. Version 1 was frozen (commit `278c31c`), then run once on the 36.
 - **Second set, 36 new drawn notices,** committed with their answers (`f6a0c50`) before version 2 was frozen (`af94746`). Version 2 was tuned on the first set only, so this set is held out for both versions.
-- **Real set, 11 notices published by their issuers** (a bank's sample card statement, a masked electricity bill in Kannada and English, fee, court and scholarship notices). Answers were written from the pages before any run; four more were left out beforehand, with reasons in `data/real/labels.json`. Held out for both versions.
+- **Real set, 11 notices published by their issuers** (a bank's sample card statement, a masked electricity bill in Kannada and English, fee, court and scholarship notices). Answers were written from the pages before any run; four more were left out beforehand, with reasons in `data/real/labels.json`. Unseen for version 1 only: version 1's report on them (`a5cc12b`) was in the repository before version 2 was frozen, so they are not a held-out test of version 2.
 - **Public benchmark:** the first 150 receipts of the SROIE test split.
 - **Compared with:** Tesseract, and Patram's own plain reading, each read out from top to bottom.
 - **Scoring:** each field is right, warned aloud, or a silent error (a wrong value spoken as if certain).
@@ -34,11 +34,11 @@ The drawn notices cover scans, photos, photocopies, dim, low-resolution and tilt
 | | Version 1 | Version 2 |
 |---|---|---|
 | First set, 232 fields (version 2 was tuned here) | 210 / 3 / 19 | 219 / 6 / 7 |
-| Second set, 231 fields, held out | 204 / 8 / 19 | 203 / 13 / 15 |
-| Real notices, 59 fields, held out | 53 / 1 / 5 | 51 / 5 / 3 |
-| Wrong instruction spoken with no warning (second set; real set) | 2; 0 | 0; 0 |
+| Second set, 231 fields, unseen by both versions | 204 / 8 / 19 | 203 / 13 / 15 |
+| Real notices, 59 fields, unseen by version 1 only | 53 / 1 / 5 | 51 / 5 / 3 |
+| Wrong instruction spoken with no warning, second set | 2 | 0 |
 
-Most of version 2's gain on the set it was tuned on did not carry over: silent errors fell from 19 to 7 there, but from 19 to 15 on new notices and from 5 to 3 on real ones. What did carry over is the instruction: on held-out pages version 2 never spoke a wrong instruction without a warning. The price is false alarms. On the second set it said "I am not sure what this notice asks of you" for five notices whose instruction was right, and on the real set it withdrew one correct date and one correct instruction.
+Most of version 2's gain on the set it was tuned on did not carry over: silent errors fell from 19 to 7 there, but from 19 to 15 on the second set, the only pages version 2 had not seen. What did carry over is the instruction: on the second set version 2 never spoke a wrong instruction without a warning. On the real notices silent errors went from 5 to 3 and no instruction was wrong in either version, but those pages were not unseen for version 2. The price is false alarms. On the second set it said "I am not sure what this notice asks of you" for five notices whose instruction was right, and on the real set it withdrew one correct date and one correct instruction.
 
 Against a read-out, on the second set (version 2):
 
@@ -52,7 +52,7 @@ Patram's plain reading contains the right date and amount on every page; Sunao's
 
 SROIE, 150 receipts: F1 89.0 when a date or total counts by its value, 76.5 by exact text (4-bit: 88.5 and 75.8).
 
-**Speed and cost on free Kaggle Tesla T4s (16 GB), second set.** 4-bit weights fit on one T4: 31.7 seconds a page for version 2's five questions (1.9 pages a minute), $3.08 (Rs 293) per 1,000 pages at $0.35 a GPU hour; version 1's three questions take 24.1 seconds and $2.34. Float16 needs two T4s: 32.4 seconds, $6.30. Quantisation: 206 / 8 / 17 on 4-bit against 203 / 13 / 15 on float16, and one private detail spoken of 110 (none on float16). On the first set version 1 lost 3 points on 4-bit (91% to 88%).
+**Speed and cost on free Kaggle Tesla T4s (16 GB), second set.** 4-bit weights fit on one T4: 31.7 seconds a page for version 2's five questions (1.9 pages a minute), $3.08 (Rs 293) per 1,000 pages at $0.35 a GPU hour (the GPU alone; the virtual machine is extra); version 1's three questions take 24.1 seconds and $2.34. Float16 needs two T4s: 32.4 seconds, $6.30. Quantisation: 206 / 8 / 17 on 4-bit against 203 / 13 / 15 on float16, and one private detail spoken of 110 (none on float16). On the first set version 1 lost 3 points on 4-bit (91% to 88%).
 
 ## Failures
 

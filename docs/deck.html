@@ -33,7 +33,7 @@
   th { color: #a9b4c7; font-weight: 600; font-size: 19px; }
   td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
   ol { margin: 0; padding-left: 30px; }
-  .tight h2 { margin-bottom: 14px; } .tight th, .tight td { padding: 9px 14px; } .tight .num { padding: 18px 24px; } .tight .num b { font-size: 46px; }
+  .tight h2 { margin-bottom: 14px; } .tight th, .tight td { padding: 9px 14px; } .tight .num { padding: 18px 24px; } .tight .num b { font-size: 46px; } .tight li { font-size: 25px; margin-bottom: 10px; }
   ol li { margin-bottom: 12px; }
 </style>
 
@@ -105,18 +105,18 @@
   <div class="no">5</div>
 </section>
 
-<section>
+<section class="tight">
   <div class="bar"></div>
-  <h2>Tested on pages each version had not seen</h2>
+  <h2>Tested on pages the versions had not seen</h2>
   <table>
     <tr><th>Fields: right / warned aloud / silent errors (full weights)</th><th>Version 1</th><th>Version 2</th></tr>
-    <tr><td>36 new drawn notices, 231 fields</td><td class="n">204 / 8 / 19</td><td class="n">203 / 13 / 15</td></tr>
-    <tr><td>11 real notices from their issuers, 59 fields</td><td class="n">53 / 1 / 5</td><td class="n">51 / 5 / 3</td></tr>
-    <tr><td>Wrong instruction spoken with no warning, in these 47 notices</td><td class="n">2</td><td class="n y">0</td></tr>
+    <tr><td>36 new drawn notices, 231 fields: unseen by both versions</td><td class="n">204 / 8 / 19</td><td class="n">203 / 13 / 15</td></tr>
+    <tr><td>11 real notices, 59 fields: unseen by version 1 only</td><td class="n">53 / 1 / 5</td><td class="n">51 / 5 / 3</td></tr>
+    <tr><td>Wrong instruction spoken with no warning, in the 36 new notices</td><td class="n">2</td><td class="n y">0</td></tr>
     <tr><td class="muted">First 36 notices, 232 fields (version 2 was written from these)</td><td class="n muted">210 / 3 / 19</td><td class="n muted">219 / 6 / 7</td></tr>
   </table>
   <ul>
-    <li>A silent error is a wrong value spoken as if it were certain.</li>
+    <li>A silent error is a wrong value spoken as if it were certain. Version 1's report on the real notices was in the repository before version 2 was fixed.</li>
     <li>Most of version 2's gain on the pages it was written from did not carry over to new pages. The instruction check did.</li>
     <li>Its price: five needless "I am not sure" warnings on the new notices.</li>
   </ul>
@@ -135,7 +135,7 @@
   <p class="small muted" style="margin:-6px 0 20px">With 4-bit weights: 6.9 s, 1 of 110 private details spoken (the name of an operation on a hospital slip), 24 of 30.</p>
   <div class="nums">
     <div class="num"><b>31.7 s</b><span>a page on one free Tesla T4 with 4-bit weights, all five questions</span></div>
-    <div class="num"><b>$3.08</b><span>(Rs 293) per 1,000 pages at $0.35 a GPU hour; full weights on two T4s: $6.30</span></div>
+    <div class="num"><b>$3.08</b><span>(Rs 293) per 1,000 pages at $0.35 an hour for the GPU alone; full weights on two T4s: $6.30</span></div>
     <div class="num"><b>89.0</b><span>F1 on 150 SROIE receipts when a date or total counts by its value; 76.5 by exact text</span></div>
   </div>
   <div class="no">7</div>
