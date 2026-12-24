@@ -21,6 +21,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
+sys.path.insert(0, str(ROOT / "eval"))
+
+import sroie  # noqa: E402
 from sunao import prompts  # noqa: E402
 from sunao.notice import CHECKED, combine  # noqa: E402
 from sunao.parse import parse_check, parse_fields  # noqa: E402
@@ -40,7 +43,7 @@ def notices(split: str) -> list:
 
 # ------------------------------------------------------------------ running the systems
 
-def run_patram(mode: str, items: list, plain: bool):
+def run_patram(mode: str, items: list, plain: bool, sroie_count: int = 0):
     import torch
     import transformers
     from PIL import Image
@@ -74,6 +77,8 @@ def run_patram(mode: str, items: list, plain: bool):
     if previous.exists():  # keep the record of other splits run earlier with the same settings
         run["earlier"] = json.loads(previous.read_text()).get("finished")
     previous.write_text(json.dumps(run, indent=1))
+    if sroie_count:
+        sroie.run(reader, mode, sroie_count, RAW)
     del reader
     import gc
     gc.collect()
@@ -255,6 +260,15 @@ def report(split: str) -> str:
                     rows.append([s["id"], notice["look"], f, str(reading["fields"].get(f)), str(want)])
         out.append(table(rows, ["notice", "look", "field", "Sunao said", "the page says"]) if rows else "None.")
 
+    for mode in ("fp16", "4bit"):
+        bench = sroie.score(mode, RAW)
+        if bench:
+            out.append(f"\n## Public benchmark: SROIE receipts, first {bench['receipts']} of the test split, Patram 1.5 {mode}\n")
+            rows = [[k, bench["exact"][k]["f1"], bench["exact"][k]["precision"], bench["exact"][k]["recall"],
+                     bench["same value"][k]["f1"]] for k in sroie.KEYS + ["all four"]]
+            out.append(table(rows, ["field", "F1, exact text", "precision", "recall", "F1, same value"]))
+            summary["systems"][f"sroie-{mode}"] = bench
+
     (ROOT / "results").mkdir(exist_ok=True)
     (ROOT / "results" / f"summary-{split}.json").write_text(json.dumps(summary, indent=1, ensure_ascii=False) + "\n")
     text = "\n".join(out) + "\n"
@@ -268,12 +282,13 @@ def main():
     ap.add_argument("--split", default="test", choices=["test", "dev", "all"])
     ap.add_argument("--plain", action="store_true", help="with --run: also save Patram's plain reading of each page")
     ap.add_argument("--only", nargs="+", help="with --run: only these notice ids")
+    ap.add_argument("--sroie", type=int, default=0, metavar="N", help="with --run: also run the first N SROIE test receipts")
     args = ap.parse_args()
     if args.run:
         items = [n for n in notices(args.split) if not args.only or n["id"] in args.only]
         run_tesseract(items)
         for i, mode in enumerate(args.run):
-            run_patram(mode, items, plain=args.plain and i == 0)
+            run_patram(mode, items, plain=args.plain and i == 0, sroie_count=args.sroie)
     for split in (["dev", "test"] if args.split == "all" else [args.split]):
         print(report(split))
 
