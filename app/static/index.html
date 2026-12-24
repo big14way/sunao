@@ -35,6 +35,7 @@
   #samples img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
   #photo { display: none; max-width: 100%; border-radius: 12px; margin-top: 16px; }
   footer { margin-top: 28px; color: var(--dim); font-size: 15px; }
+  footer a { color: var(--go); }
   [hidden] { display: none !important; }
 </style>
 </head>
@@ -81,6 +82,8 @@
 <script>
 const $ = id => document.getElementById(id);
 const state = { page: null, lastSpoken: "", busy: false, tick: null, hindi: false, result: null };
+let recorded = null;  // on a host without a GPU: the answers Patram 1.5 gave for the sample notices, saved from the evaluation run
+const pause = ms => new Promise(done => setTimeout(done, ms));
 
 // ---- speech -------------------------------------------------------------
 function voice(hindi) {
@@ -140,19 +143,28 @@ function fail(err) {
 }
 
 // ---- reading a notice ---------------------------------------------------
-async function readPhoto(blob, name = "notice.jpg") {
+async function readPhoto(blob, name = "notice.jpg", sample = null) {
   if (state.busy) return;
   busy(true, "Reading the notice");
-  say("Reading the notice. This takes about half a minute.", false);
+  say(recorded ? "Reading the notice." : "Reading the notice. This takes about half a minute.", false);
   show("Reading the notice…");
   $("photo").src = URL.createObjectURL(blob); $("photo").style.display = "block";
   try {
-    const body = new FormData(); body.append("photo", blob, name);
-    const r = await post("/read", body);
+    let r;
+    if (recorded) {
+      r = sample && recorded.results[sample];
+      if (!r) throw new Error("This page runs without the model, so it can only replay the sample notices below. To read your own notice, run Sunao on a GPU: the steps are in the repository.");
+      await pause(900);
+    } else {
+      const body = new FormData(); body.append("photo", blob, name);
+      r = await post("read", body);
+    }
     state.page = r.page; state.result = r;
-    $("actions").hidden = false; $("askForm").hidden = false;
+    $("actions").hidden = false; $("askForm").hidden = !!recorded;
+    $("all").hidden = !!recorded && !r.all;
     beep(880, 120);
     tell();
+    if (recorded) $("more").textContent = "Saved answer: Patram 1.5 took " + r.seconds + " seconds for this page on " + recorded.gpu + ".";
     $("out").focus();
   } catch (err) { fail(err); }
   busy(false);
@@ -179,7 +191,7 @@ $("all").addEventListener("click", async () => {
   say("Reading the whole page. This takes up to a minute.", false);
   try {
     const body = new FormData(); body.append("page", state.page);
-    const r = await post("/read_all", body);
+    const r = recorded ? { text: state.result.all } : await post("read_all", body);
     $("more").textContent = r.text; beep(880, 120); say(r.text);
   } catch (err) { fail(err); }
   busy(false);
@@ -193,7 +205,7 @@ $("askForm").addEventListener("submit", async e => {
   say("Looking.", false);
   try {
     const body = new FormData(); body.append("page", state.page); body.append("question", q);
-    const r = await post("/ask", body);
+    const r = await post("ask", body);
     $("more").textContent = "You asked: " + q + "\n" + r.answer; beep(880, 120); say(r.answer);
     $("question").value = "";
   } catch (err) { fail(err); }
@@ -215,20 +227,32 @@ if (Recognition) {
 
 // ---- samples and status -------------------------------------------------
 (async () => {
+  let health = null, list = [];
   try {
-    const health = await (await fetch("/health")).json();
+    health = await (await fetch("health")).json();
+    list = await (await fetch("samples")).json();
+  } catch (e) {
+    try { recorded = await (await fetch("recorded.json")).json(); list = recorded.samples; } catch (e2) {}
+  }
+  if (!health && !recorded) { $("foot").textContent = "The reader is not running."; return; }
+  if (recorded) {
+    $("foot").innerHTML = "This page runs without a GPU. It replays what " + recorded.model + " (" + recorded.mode + ") answered for each sample notice during the evaluation run. To read your own notice, run Sunao on a GPU: <a href=\"" + recorded.repo + "\">" + recorded.repo.replace("https://", "") + "</a>.";
+    $("sampleBox").open = true;
+    $("sampleBox").querySelector("summary").textContent = "Sample notices";
+    $("instruction").textContent = "Choose a sample notice below to hear what Sunao says about it.";
+  } else {
     $("foot").textContent = "Reading is done by " + health.model + " (" + health.mode + ") on our own GPU." +
       (health.recorded ? " This copy has no GPU: it replays the saved answers for the sample notices only." : "");
-    const list = await (await fetch("/samples")).json();
-    $("sampleBox").hidden = false;
-    for (const s of list) {
-      const b = document.createElement("button");
-      b.type = "button"; b.setAttribute("aria-label", "Sample: " + s.type + ", " + s.look);
-      b.innerHTML = '<img loading="lazy" alt="" src="' + s.file + '">';
-      b.addEventListener("click", async () => readPhoto(await (await fetch(s.file)).blob(), s.id + ".jpg"));
-      $("samples").appendChild(b);
-    }
-  } catch (e) { $("foot").textContent = "The reader is not running."; }
+  }
+  $("sampleBox").hidden = false;
+  for (const s of list) {
+    const b = document.createElement("button");
+    b.type = "button"; b.setAttribute("aria-label", "Sample: " + s.type + ", " + s.look);
+    const file = s.file.replace(/^\//, "");
+    b.innerHTML = '<img loading="lazy" alt="" src="' + file + '">';
+    b.addEventListener("click", async () => { scrollTo({ top: 0, behavior: "smooth" }); readPhoto(await (await fetch(file)).blob(), s.id + ".jpg", s.id); });
+    $("samples").appendChild(b);
+  }
 })();
 if ("speechSynthesis" in window) speechSynthesis.getVoices();
 </script>
