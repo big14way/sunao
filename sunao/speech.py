@@ -32,6 +32,8 @@ def say_amount(amount: float) -> str:
 def scrub(text: str) -> str:
     """Last line of defence for the free-text parts: drop anything that looks like an account or phone number."""
     text = re.sub(r"\b(?:\d[\s\-/]?){6,}\d\b", "number left out", text)
+    if text.isupper():  # capitals are read out letter by letter by some voices
+        text = text.title()
     return re.sub(r"\s+", " ", text).strip(" .")
 
 
@@ -56,6 +58,8 @@ def speak_parts(reading: dict):
     on = f" on {say_date(f['date'])}" if sure("date") else ""
     at_time = f" at {say_time(f['time'])}" if sure("time") else ""
     place = f" at {scrub(f['place'])}" if sure("place") else ""
+    if action == "pay" and not at_time:
+        place = ""  # where a bill can be paid is not part of the instruction unless it is a set meeting
     amount = say_amount(f["amount"]) if sure("amount") else None
 
     if action == "pay":
@@ -70,6 +74,8 @@ def speak_parts(reading: dict):
         parts.append(f"You have something to collect{place}{by}{at_time}.")
         if amount:
             parts.append(f"You will have to pay {amount} when you collect it.")
+    elif action == "none" and "action" in unsure:
+        parts.append("I think you do not have to do anything, but I am not sure. Please ask someone to check.")
     elif action == "none":
         parts.append("You do not have to do anything.")
     else:
@@ -80,6 +86,8 @@ def speak_parts(reading: dict):
                 "collect": ["date"], "none": []}.get(action, [])
     for name in ["amount", "date", "time", "place"]:
         value = f.get(name)
+        if action == "none":
+            break
         if name in unsure:
             a, b = unsure[name]
             parts.append(f"I am not sure of {NAMES[name]}: I read {describe(name, a)}, and on a second look "

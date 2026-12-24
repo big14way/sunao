@@ -25,11 +25,9 @@ sys.path.insert(0, str(ROOT / "eval"))
 
 import sroie  # noqa: E402
 from sunao import prompts  # noqa: E402
-from sunao.notice import CHECKED, combine  # noqa: E402
-from sunao.parse import parse_check, parse_fields  # noqa: E402
+from sunao.notice import ask_all, reading_from as build_reading  # noqa: E402
 from sunao.score import (FIELDS, RIGHT, SILENT, WARNED, field_table, median, pct, score_read_aloud,  # noqa: E402
                          score_reading, table)
-from sunao.speech import speak  # noqa: E402
 
 DATA = ROOT / "data" / "notices"
 RAW = ROOT / "results" / "raw"
@@ -57,14 +55,12 @@ def run_patram(mode: str, items: list, plain: bool, sroie_count: int = 0):
     reader = Patram(folder, mode)
     for i, notice in enumerate(items, 1):
         image = Image.open(DATA / notice["file"])
-        calls = {"fields": reader.ask(image, prompts.FIELDS, 320)}
-        for field in CHECKED:
-            calls[field] = reader.ask(image, prompts.CHECK[field], 24)
+        calls = ask_all(reader, image)
         if plain:
             calls["plain"] = reader.ask(image, prompts.PLAIN_OCR, 1400)
         (out / f"{notice['id']}.json").write_text(json.dumps({"id": notice["id"], "mode": mode, "calls": calls},
                                                              indent=1, ensure_ascii=False))
-        took = sum(calls[k]["seconds"] for k in ["fields", *CHECKED])
+        took = sum(c["seconds"] for k, c in calls.items() if k != "plain")
         print(f"[{mode}] {i}/{len(items)} {notice['id']}: {took:.1f}s", flush=True)
     run = {
         "mode": mode, "model": MANIFEST["repo"], "revision": MANIFEST["revision"], "load_seconds": reader.load_seconds,
@@ -118,11 +114,7 @@ def load(system: str, items: list) -> dict:
 
 
 def reading_from(raw: dict, second_look: bool) -> dict:
-    fields = parse_fields(raw["calls"]["fields"]["text"])
-    checks = {f: parse_check(f, raw["calls"][f]["text"]) for f in CHECKED} if second_look else {}
-    reading = combine(fields, checks)
-    reading["speech"] = speak(reading)
-    return reading
+    return build_reading(raw["calls"], second_look)
 
 
 def totals(scores: list):
@@ -166,7 +158,7 @@ def report(split: str) -> str:
                    f"{median([s['instruction_seconds'] for s in scores])}; whole message: "
                    f"{median([s['total_seconds_spoken'] for s in scores])}.")
 
-        secs = [sum(raw[i]["calls"][k]["seconds"] for k in ["fields", *CHECKED]) for i in by_id]
+        secs = [sum(c["seconds"] for k, c in raw[i]["calls"].items() if k != "plain") for i in by_id]
         first = [raw[i]["calls"]["fields"]["seconds"] for i in by_id]
         mean = sum(secs) / len(secs)
         price = PRICES["gpu_hour_usd"] * run["gpus_used"]

@@ -161,9 +161,64 @@ def parse_fields(text: str) -> dict:
     return {name: parser(data.get(name)) for name, parser in PARSERS.items()}
 
 
-def parse_check(field: str, text: str):
-    """The one value from a second-look answer."""
-    first = (text or "").strip().splitlines()[0] if (text or "").strip() else ""
-    if re.search(r"(?i)\bnone\b", first) and not re.search(r"\d", first):
+DATE_PATTERNS = [
+    r"\d{4}-\d{1,2}-\d{1,2}",
+    r"\d{1,2}\s*[/.\-]\s*\d{1,2}\s*[/.\-]\s*(?:\d{4}|\d{2})\b",
+    r"\d{1,2}(?:st|nd|rd|th)?[\s\-.,]*[A-Za-z\u0900-\u097F]{3,}[\s\-.,]*(?:\d{4}|\d{2})\b",
+    r"[A-Za-z]{3,}\s+\d{1,2}(?:st|nd|rd|th)?,?\s+\d{4}",
+]
+TIME_PATTERN = r"\b\d{1,2}(?:[:.]\d{2})?\s*(?:[ap]\.?\s?m\b\.?)|\b(?:[01]?\d|2[0-3]):[0-5]\d\b"
+
+
+def all_dates(text: str) -> list:
+    found = []
+    for pattern in DATE_PATTERNS:
+        for m in re.finditer(pattern, text):
+            iso = parse_date(m[0])
+            if iso and iso != UNREADABLE and iso not in found:
+                found.append(iso)
+    return found
+
+
+def all_times(text: str) -> list:
+    found = []
+    for m in re.finditer(TIME_PATTERN, text, re.I):
+        value = parse_time(m[0])
+        if value and value != UNREADABLE and value not in found:
+            found.append(value)
+    return found
+
+
+def all_amounts(text: str) -> list:
+    for pattern in DATE_PATTERNS[:2]:
+        text = re.sub(pattern, " ", text)
+    found = []
+    for m in re.finditer(r"\d[\d,]*(?:\.\d+)?", text):
+        value = float(m[0].replace(",", ""))
+        if value > 0 and value not in found:
+            found.append(value)
+    return found
+
+
+FINDERS = {"date": all_dates, "time": all_times, "amount": all_amounts}
+
+
+def parse_line(field: str, text: str, first):
+    """What the second look says about a field, given the value from the main reading.
+
+    The second look is the line Patram copied from the page. If the main reading's value is in that
+    line, the two agree. Otherwise the line's own first value is returned, or UNREADABLE when the
+    line carries no value that can be made out."""
+    text = (text or "").strip()
+    if not text or (re.search(r"(?i)\b(none|no such line)\b", text) and not re.search(r"\d", text)):
         return None
-    return PARSERS[field](first)
+    if is_unreadable(text):
+        return UNREADABLE
+    values = FINDERS[field](text)
+    if not values:
+        return UNREADABLE
+    if first in values:
+        return first
+    if field == "amount" and isinstance(first, float) and any(abs(first - v) < 0.005 for v in values):
+        return first
+    return values[0]

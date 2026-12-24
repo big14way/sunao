@@ -8,21 +8,23 @@ FIELDS = """A blind person is holding this notice and cannot see it. Read the pa
 "addressee": the name of the person it is addressed to
 "action": what the person has to do, one of "pay" (pay money), "go" (be somewhere in person), "submit" (hand in documents or a form), "collect" (pick something up), "none" (nothing, it is only information or everything is already paid)
 "date": the last date to do it, or the date to be there, as YYYY-MM-DD. Dates on Indian notices are day first.
-"time": the time to be there, as HH:MM in 24-hour time
-"place": where the person has to go
+"time": the time by which the person has to be there (the reporting time if one is printed), as HH:MM in 24-hour time; null if the person does not have to be anywhere at a set time
+"place": where the person has to go in person; null if a payment can be made online or at any counter
 "amount": the amount in rupees the person still has to pay by that date, as a number
 
 Rules. Use null when the notice does not say it or it does not apply. Use "UNREADABLE" when it is printed but you cannot read all of it because it is covered, stained, torn, faded, blurred or cut off at the edge of the photo. Never guess and never work a value out from other numbers. Do not put account numbers, phone numbers or the person's address in any answer."""
 
-# The second look. Each asks for one value on its own, worded differently from the main
-# reading. Where the two readings disagree, Sunao says so aloud.
+# The second look. Each asks Patram to copy out the one line that carries a value, which is a
+# different task from the main reading (OCR 3.0: a part of the page chosen by its meaning). The
+# value from the main reading is spoken plainly only if it is in that line.
 CHECK = {
-    "date": """Look only for the date by which the person who received this notice must act: the last date to pay, to hand in documents or to collect something, or the date to be present. Ignore the date the notice was issued, bill dates, reading dates and dates of earlier payments. Dates on Indian notices are day first.
-Answer with that one date as YYYY-MM-DD and nothing else. If the notice asks for nothing by any date, answer NONE. If the date is printed but covered, stained, torn, faded or cut off, answer UNREADABLE.""",
-    "amount": """Look only for the amount of money the person who received this notice still has to pay now. Ignore amounts already paid, the separate charges that add up to the total, and the higher amount payable after the due date.
-Answer with that one number in rupees and nothing else. If nothing has to be paid, answer NONE. If the amount is printed but covered, stained, torn, faded or cut off, answer UNREADABLE.""",
-    "time": """Look only for the time at which the person who received this notice has to be present somewhere (reporting time if there is one). Ignore office hours and the times an examination starts or ends.
-Answer with that one time as HH:MM in 24-hour time and nothing else. If the person does not have to be anywhere at a set time, answer NONE. If the time is printed but covered, stained, torn, faded or cut off, answer UNREADABLE.""",
+    "date": """Find the one line or sentence on this notice that tells the person the last date to act: the due date, the last date to pay, to hand in documents or to collect something, or the date on which the person must be present. Do not pick the line with the date the notice or bill was issued, a meter reading date, or the date of an earlier payment.
+Copy that line exactly as printed and write nothing else. If the notice has no such line, answer NONE. If the line is there but its date is covered, stained, torn, faded or cut off, answer UNREADABLE.""",
+    "amount": """Find the one line or sentence on this notice that states the amount the person still has to pay now: the total or net amount payable, the balance due, or the amount demanded. Do not pick a line with an amount already paid, one of the charges that add up to the total, or the amount payable after the due date.
+Copy that line exactly as printed and write nothing else. If the notice asks for no payment, answer NONE. If the line is there but its amount is covered, stained, torn, faded or cut off, answer UNREADABLE.""",
+    "time": """Find the one line on this notice that states the time at which the person has to be present somewhere (the reporting time if there is one). Do not pick office hours, the time the notice was printed or the time of an earlier visit.
+Copy that line exactly as printed and write nothing else. If the person does not have to be anywhere at a set time, answer NONE. If the line is there but its time is covered, stained, torn, faded or cut off, answer UNREADABLE.""",
+    "action": """Does this notice ask the person who received it to do something: pay money, go somewhere, hand in documents or collect something? Answer YES or NO and write nothing else.""",
 }
 
 # "Read me all of it": the whole page in reading order, private details left out.

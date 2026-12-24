@@ -40,6 +40,8 @@ def speak_parts(reading: dict):
     on = f"{say_date(f['date'])} को " if sure("date") else ""
     at_time = f"{say_time(f['time'])} " if sure("time") else ""
     place = scrub(f["place"]) if sure("place") else None
+    if action == "pay" and not at_time:
+        place = None
     amount = say_amount(f["amount"]) if sure("amount") else None
     parts = []
 
@@ -56,6 +58,8 @@ def speak_parts(reading: dict):
         parts.append(f"आपको {by}{at_time}{place + ' से ' if place else ''}अपना सामान लेना है।")
         if amount:
             parts.append(f"लेते समय आपको {amount} देने होंगे।")
+    elif action == "none" and "action" in unsure:
+        parts.append("मुझे लगता है कि आपको कुछ नहीं करना है, पर मुझे पूरा भरोसा नहीं है। कृपया किसी से जँचवा लें।")
     elif action == "none":
         parts.append("आपको कुछ नहीं करना है।")
     else:
@@ -65,6 +69,8 @@ def speak_parts(reading: dict):
                 "collect": ["date"], "none": []}.get(action, [])
     for name in ["amount", "date", "time", "place"]:
         value = f.get(name)
+        if action == "none":
+            break
         if name in unsure:
             a, b = unsure[name]
             parts.append(f"मुझे {NAMES_HI[name]} पर पूरा भरोसा नहीं है: पहली बार {describe(name, a)} पढ़ा और दूसरी बार "

@@ -15,6 +15,8 @@ class Patram:
         from transformers import AutoModelForImageTextToText, AutoProcessor, BitsAndBytesConfig
 
         self.torch, self.mode = torch, mode
+        for i in range(torch.cuda.device_count()):
+            torch.cuda.reset_peak_memory_stats(i)
         self.processor = AutoProcessor.from_pretrained(folder, trust_remote_code=True)
         start = time.time()
         if mode == "4bit":
