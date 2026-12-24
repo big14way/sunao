@@ -1,0 +1,30 @@
+{
+ "id": "real-02-electricity-bill-kannada",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"MUDALPALYA\",\n  \"about\": \"Electricity Bill\",\n  \"addressee\": \"UNREADABLE\",\n  \"action\": \"pay\",\n  \"date\": \"2019-11-23\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 436.00\n}\n```",
+   "seconds": 6.33,
+   "prompt_tokens": 1044,
+   "new_tokens": 78
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"AEE (Eo) NID-MUDALPALYA\",\n  \"about\": \"Electricity Bill\",\n  \"addressee\": \"UNREADABLE\",\n  \"action\": \"pay\",\n  \"date\": \"2019-11-23\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 436.00\n}\n```",
+   "seconds": 7.89,
+   "prompt_tokens": 1557,
+   "new_tokens": 86
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [\n    \"Account Details\",\n    \"Personal Details\",\n    \"Connection Details\",\n    \"Billing Details\",\n    \"Consumption Detail\"\n  ],\n  \"cut_off\": \"none\"\n}\n```",
+   "seconds": 4.03,
+   "prompt_tokens": 842,
+   "new_tokens": 48
+  },
+  "plain": {
+   "text": "<img alt=\"Logo of the electricity board featuring a stylized 'B' and a power line symbol.\"/>\n\nబిందువులు విద్యుత్ సరఫరాసు రంగంలో నియమిత\nవిద్యుత్ చట్టం / ELECTRICITY BILL\n\nO/o. AEE(Ele) I N10-MUDALPALYA\n\nAccount Details\n\nబిందువులు సంఖ్య / RR No 999\nబిందువు సంఖ్య / Ac No 301\nమొబైల్ నెంబర్ / M.R Code 961\n\nPersonal Details\n\nవ్యక్తి పేరు / Name and Address\n\nConnection Details\n\nబిందువు / Tariff 1LT2A1-N\nబిందువు సంఖ్య / Sane Load 2KW+0HP\n\nBilling Details\n\nబిందువు వ్యయం / Bill Period 09/10 - 09/11/2019\nబిందువు వ్యయం / Billing Date 09/11/2019\nబిందువు సంఖ్య / Bill No 0181\n\nConsumption Detail\n\nబిందువు వ్యయం / Prev. Rdy 1571\nబిందువు వ్యయం / Prev Rdy 1511\nబిందువు సంఖ్య / Constant 1\nబిందువు సంఖ్య / Consumption (Units) 60\nబిందువు సంఖ్య / Average 60\nబిందువు సంఖ్య / Recorded MD 0.1KW\nబిందువు సంఖ్య / Power Factor 0.0\nబిందువు సంఖ్య / Connected Load 0.0KW\n\nFixed Charges (Unit, Rate, Amount)\n\n<table><tr><td>1 KW</td><td>60</td><td>60.00</td></tr><tr><td>1 KW</td><td>70</td><td>70.00</td></tr></table>\n\nEnergy Charges (Unit, Rate, Amount)\n\n<table><tr><td>30</td><td>3.75</td><td>112.50</td></tr><tr><td>30</td><td>5.2</td><td>156.00</td></tr></table>\n\nFAC Charges (Unit, Rate, Amount)\n\n<table><tr><td>60</td><td>0.22</td><td>13.20</td></tr></table>\n\nAdditional Charges\n\n<table><tr><td>బిందువు సంఖ్య / Rebate</td><td>0.00</td></tr><tr><td>బిందువు సంఖ్య / PF Penalty</td><td>0.00</td></tr><tr><td>బిందువు సంఖ్య / Ex Load/MD Penalty</td><td>0.00</td></tr><tr><td>బిందువు సంఖ్య / Interest</td><td>0.00</td></tr><tr><td>బిందువు సంఖ్య / Others</td><td>0.00</td></tr><tr><td>బిందువు సంఖ్య / Tax</td><td>24.17</td></tr><tr><td>బిందువు సంఖ్య / Bill Amt</td><td>435.87</td></tr><tr><td>బిందువు సంఖ్య / Arrears</td><td>0.00</td></tr><tr><td>బిందువు సంఖ్య / Credits & Adjustment</td><td>0.00</td></tr><tr><td>బిందువు సంఖ్య / GOK Subsidy</td><td>0.00</td></tr></table>\n\nబిందువు సంఖ్య / Net Amt Due ₹ 436.00\nబిందువు సంఖ్య / Due Date 23/11/2019",
+   "seconds": 97.45,
+   "prompt_tokens": 711,
+   "new_tokens": 1392
+  }
+ }
+}

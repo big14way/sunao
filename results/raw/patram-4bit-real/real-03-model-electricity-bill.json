@@ -1,0 +1,24 @@
+{
+ "id": "real-03-model-electricity-bill",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"TANGEDCO\",\n  \"about\": \"Electricity bill for Tamil Nadu\",\n  \"addressee\": \"UNREADABLE\",\n  \"action\": \"pay\",\n  \"date\": \"2020-02-28\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 1250\n}",
+   "seconds": 9.55,
+   "prompt_tokens": 3172,
+   "new_tokens": 74
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"TANGEDCO\",\n  \"about\": \"Electricity bill for Tamil Nadu\",\n  \"addressee\": \"xxxxxxxxxxx\",\n  \"action\": \"pay\",\n  \"date\": \"2020-02-28\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 1250\n}",
+   "seconds": 9.34,
+   "prompt_tokens": 3172,
+   "new_tokens": 73
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.96,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  }
+ }
+}

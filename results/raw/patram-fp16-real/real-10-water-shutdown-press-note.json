@@ -1,0 +1,30 @@
+{
+ "id": "real-10-water-shutdown-press-note",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Delhi Jal Board, Govt. of NCT of Delhi\",\n  \"about\": \"Water supply shutdown due to leakage repair\",\n  \"addressee\": \"For favour of publication\",\n  \"action\": \"none\",\n  \"date\": \"2024-09-20\",\n  \"time\": \"11:00\",\n  \"place\": null,\n  \"amount\": null\n}",
+   "seconds": 11.29,
+   "prompt_tokens": 3172,
+   "new_tokens": 87
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Delhi Jal Board, Govt. of NCT of Delhi\",\n  \"about\": \"Water supply shutdown due to leakage repair\",\n  \"addressee\": \"For favour of publication\",\n  \"action\": \"none\",\n  \"date\": \"2024-09-20\",\n  \"time\": \"11:00\",\n  \"place\": null,\n  \"amount\": null\n}",
+   "seconds": 11.31,
+   "prompt_tokens": 3172,
+   "new_tokens": 87
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.88,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<img alt=\"Logo of Delhi Jal Board featuring a water drop, a lamp, and the text 'जलमेव जीवनम्' and 'दिल्ली जल बोर्ड'.\"/>\n\n<b>DELHI JAL BOARD, GOVT. OF NCT OF DELHI</b>\nPUBLIC RELATIONS OFFICE (W)\nVARUNALAYA PHASE-II, KAROL BAGH\nNEW DELHI 110005\ne-mail: prodjb115@gmail.com Ph.23516261 (O)\n\n<img alt=\"Logo of Swachh Bharat with the text 'स्वच्छ भारत' and 'एक भारत स्वच्छता की ओर'.\"/>\n\n<b>For favour of publication:</b>\n\n<b>Dated: 18-09-2024</b>\n\n<b><u>MOST URGENT</u></b>\n\n<b><u>PRESS NOTE</u></b>\n\nDue to repairing of leakage in 500 mm dia Rising Main emanating from Chandrawal Water Works inside premises of Dr. Ambedkar National Memorial, Civil Lines, potable water supply from Chandrawal Water Works will remain affected for 12 hours on <b>20.09.2024</b> from 11:00 AM onwards due to shutdown of Chandrawal Water Works. Following areas will be affected during shutdown period:\n\n1. Civil lines, Hindu Rao Hospital, and adjoining areas.\n2. Kamla Nagar, Shakti Nagar, and adjoining areas.\n3. Karol Bagh, Pahar Ganj and NDMC areas.\n4. Old & New Rajinder Nagar, Patel Nagar (East & West), Baljeet Nagar, Prem Nagar, Inderpuri and adjoining areas.\n5. Parts of Cantonment areas and South Delhi etc.\n\nThe public is advised to make judicious use of water. For water tankers they may contact following water emergencies:\n\nIdgah - 23537397 & 23677129\n\nRajinder Nagar - 28742340\n\nGulabi Bagh/Shastri Nagar- 23650040\n\nChandrawal WW-2 – 23819045, 23818525 & 23810930.\n\nInconvenience to the public is regretted.\n\n*****",
+   "seconds": 44.44,
+   "prompt_tokens": 2839,
+   "new_tokens": 501
+  }
+ }
+}

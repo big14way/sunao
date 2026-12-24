@@ -1,0 +1,24 @@
+{
+ "id": "real-07-hostel-fee-notice",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"DAV University\",\n  \"about\": \"Hostel fee for the session 2025-26\",\n  \"addressee\": \"Students who are availing hostel facility for academic session 2025-26\",\n  \"action\": \"pay\",\n  \"date\": \"2026-01-20\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 21000\n}",
+   "seconds": 10.82,
+   "prompt_tokens": 3172,
+   "new_tokens": 91
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"DAV University\",\n  \"about\": \"Hostel fee for the session 2025-26\",\n  \"addressee\": \"Students who are availing hostel facility for academic session 2025-26\",\n  \"action\": \"pay\",\n  \"date\": \"2026-01-20\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 21000\n}",
+   "seconds": 10.85,
+   "prompt_tokens": 3172,
+   "new_tokens": 91
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 5.14,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  }
+ }
+}

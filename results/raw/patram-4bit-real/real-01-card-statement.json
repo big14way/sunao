@@ -1,0 +1,24 @@
+{
+ "id": "real-01-card-statement",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"standard chartered\",\n  \"about\": \"Credit Card Statement\",\n  \"addressee\": \"NGKH SMIEUII HPZ\",\n  \"action\": \"pay\",\n  \"date\": \"2024-07-17\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 13926.0\n}\n```",
+   "seconds": 10.11,
+   "prompt_tokens": 3153,
+   "new_tokens": 82
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"standard chartered\",\n  \"about\": \"Credit Card Statement\",\n  \"addressee\": \"NGKH SMIEUJI HPZ\",\n  \"action\": \"pay\",\n  \"date\": \"2024-07-17\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 13926.0\n}\n```",
+   "seconds": 10.44,
+   "prompt_tokens": 3153,
+   "new_tokens": 82
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 5.53,
+   "prompt_tokens": 2951,
+   "new_tokens": 12
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "real-13-lok-adalat-postponed",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Delhi State Legal Services Authority\",\n  \"about\": \"Postponement of National Lok Adalat\",\n  \"addressee\": \"Hon'ble the Executive Chairman, DSLSA\",\n  \"action\": \"none\",\n  \"date\": \"2026-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": null\n}",
+   "seconds": 11.07,
+   "prompt_tokens": 3172,
+   "new_tokens": 84
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Delhi State Legal Services Authority\",\n  \"about\": \"Postponement of National Lok Adalat\",\n  \"addressee\": \"All concerned Courts/Forums/Tribunals/stakeholders\",\n  \"action\": \"none\",\n  \"date\": \"2026-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": null\n}",
+   "seconds": 11.36,
+   "prompt_tokens": 3172,
+   "new_tokens": 88
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.92,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<img alt=\"Emblem of the Government of India\"/>\n\n<img alt=\"Logo of the Delhi State Legal Services Authority (DSLSA) with the text 'न्याय सब के लिए' (Justice for all) and 'ACCESS TO JUSTICE FOR ALL'\"/>\n\n<b>DELHI STATE LEGAL SERVICES AUTHORITY</b>\n\n( constituted under the 'Legal Services Authorities Act, 1987', an Act of Parliament )\n\n<b>Under the Administrative Control of High Court of Delhi</b>\n\nCentral Office, 3<sup>rd</sup> Floor, Rouse Avenue District Court Complex,\n\nPt. Deen Dayal Upadhyaya Marg, New Delhi-110002\n\nEmail : lokadalatwing-dslsa@nic.in, website : www.dslsa.org.\n\n<img alt=\"Logo of the Delhi State Legal Services Authority (DSLSA) with the text 'SEWA SAMADHAN SAMARPAN'\"/>\n\nRef. No.: 19/File/ ADRWing/DSLSA/ NLA/2025/13675\n\nDated: 27.11.2025\n\n<b>NOTIFICATION</b>\n\nThis is to inform that in view of Notification No. 35/G-4/Genl.-I/DHC dated 24.11.2025 issued by the Ld. Registrar General, High Court of Delhi, New Delhi whereby the Second Saturday, i.e., 13th December 2025, has been declared as a Court sitting day for the Courts subordinate to the High Court of Delhi, <b>Hon'ble the Executive Chairman, DSLSA</b>, has been pleased to postpone the upcoming <b>National Lok Adalat</b> scheduled to be held on 13.12.2025 to <b>10.01.2026 (Second Saturday)</b> in all Delhi District Court Complexes, namely Tis Hazari, Karkardooma, Patiala House, Rohini, Saket, Dwarka, and Rouse Avenue Courts Complexes, for amicable settlement of all types of civil and criminal compoundable cases except divorce cases.\n\nApart from the above District Court Complexes, the National Lok Adalat shall also be organized on the aforesaid date, i.e., <b>10.01.2026 (Second Saturday)</b>, at the High Court of Delhi, Debt Recovery Tribunals (DRTs), Permanent Lok Adalats, the Delhi State Consumer Disputes Redressal Commission, and the District Consumer Disputes Redressal Commissions.\n\nAll concerned Courts/Forums/Tribunals/stakeholders are requested to inform the litigants/parties accordingly.\n\nLitigants/parties may move an application for listing their cases in the National Lok Adalat before the concerned Court(s)/Forum(s)/Tribunal(s) where the case is pending, at the earliest. In case of pre-litigious matters, litigants/parties may move an application before the office of the undersigned at the earliest.\n\nSd/-\n<b>(RAJEEV BANSAL)</b>\nMEMBER SECRETARY\n\nEndst. No.: 19/File/ ADRWing/DSLSA/ NLA/2025/13676-13688\n\nDated: 27.11.2025\n\n<b>Copy to:-</b>\n\n1. Ld. Member Secretary, National Legal Services Authority (NALSA), New Delhi\n2. Ld. Registrar General, Delhi High Court, New Delhi\n3. Ld. Principal District & Sessions Judges/Chairpersons, New Delhi/Delhi",
+   "seconds": 66.15,
+   "prompt_tokens": 2839,
+   "new_tokens": 761
+  }
+ }
+}

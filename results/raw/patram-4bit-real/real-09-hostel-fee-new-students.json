@@ -1,0 +1,24 @@
+{
+ "id": "real-09-hostel-fee-new-students",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"National Institute of Technology - Tiruchirappalli\",\n  \"about\": \"Hostel fees for odd semester 2026-27\",\n  \"addressee\": \"UG Newly Admitted Students\",\n  \"action\": \"pay\",\n  \"date\": \"2026-08-17\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 59950\n}",
+   "seconds": 10.44,
+   "prompt_tokens": 3172,
+   "new_tokens": 88
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"National Institute of Technology - Tiruchirappalli\",\n  \"about\": \"Hostel fees for odd semester 2026-27\",\n  \"addressee\": \"UG Newly Admitted Students\",\n  \"action\": \"pay\",\n  \"date\": \"2026-08-17\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 59950\n}",
+   "seconds": 10.45,
+   "prompt_tokens": 3172,
+   "new_tokens": 88
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 5.06,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  }
+ }
+}

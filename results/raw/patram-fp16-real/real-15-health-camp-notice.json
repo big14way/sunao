@@ -1,0 +1,30 @@
+{
+ "id": "real-15-health-camp-notice",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Ananda Mohan College\",\n  \"about\": \"Health Check Up and Blood Donation Camp\",\n  \"addressee\": \"all students, and all members of the teaching and non-teaching staff\",\n  \"action\": \"go\",\n  \"date\": \"2026-01-07\",\n  \"time\": \"17:00\",\n  \"place\": \"Room No. 16 & 17\",\n  \"amount\": null\n}",
+   "seconds": 12.12,
+   "prompt_tokens": 3172,
+   "new_tokens": 97
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Ananda Mohan College\",\n  \"about\": \"Health Check Up and Blood Donation Camp\",\n  \"addressee\": \"all students, and all members of the teaching and non-teaching staff\",\n  \"action\": \"go\",\n  \"date\": \"2026-01-07\",\n  \"time\": \"17:00\",\n  \"place\": \"Room No. 16 & 17\",\n  \"amount\": null\n}",
+   "seconds": 12.09,
+   "prompt_tokens": 3172,
+   "new_tokens": 97
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.88,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<img alt=\"Ananda Mohan College logo featuring a hand holding a torch.\"/>\n\nAnanda Mohan College\n\nAffiliated to the University of Calcutta\nA NAAC Re-accredited College with Grade B+\n\n✉ (Principal) : principal.amc@anandamohancolege.ac.in\n(Office) : office.amc@anandamohancolege.ac.in\n\nRef.: AMC/Blood Donation Camp/ 2026/01/01\n\nDate : 05/01/2026\n\n<u>Notice</u>\n\nThis is to notify all students, and all members of the teaching and non-teaching staff of the college that our institution has organized a '<b>Health Check Up and Blood Donation Camp</b>' on <b>January 7, 2026</b> at our college premises (in Room No. 16 & 17) sharp at 5 PM.\n\nAll students and staff are requested to participate actively into the '<b>Health Check Up and Blood Donation Camp</b>' on the scheduled date and time positively.\n\n<img alt=\"Handwritten signature of Dr. Debarshi Bhattacharya\"/>\n\n05.01.26\n\nDr. Debarshi Bhattacharya\n\nPrincipal\n\n<img alt=\"Circular blue stamp of Ananda Mohan College, Kolkata-9\"/>\n\n<b>PRINCIPAL\nANANDA MOHAN COLLEGE\nKOLKATA</b>\n\nAddress : 102/1, Raja Rammohan Roy Sarani, Kolkata - 700009 | Web : www.anandamohancolege.ac.in",
+   "seconds": 30.13,
+   "prompt_tokens": 2839,
+   "new_tokens": 327
+  }
+ }
+}

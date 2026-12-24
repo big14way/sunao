@@ -1,0 +1,24 @@
+{
+ "id": "real-08-mess-fee-notice",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Himachal Pradesh National Law University, Shimla\",\n  \"about\": \"Mess Fees Notice\",\n  \"addressee\": \"Registrar, HPNLU, Shimla\",\n  \"action\": \"pay\",\n  \"date\": \"2026-07-20\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 28596\n}",
+   "seconds": 10.31,
+   "prompt_tokens": 3172,
+   "new_tokens": 84
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Himachal Pradesh National Law University, Shimla\",\n  \"about\": \"Mess Fees Notice\",\n  \"addressee\": \"Newly admitted students of B.A./B.B.A. LL.B. (Batch 2026-31) and LL.M. (Batch 2026-27) of HPNLU, Shimla\",\n  \"action\": \"pay\",\n  \"date\": \"2026-07-20\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 28596\n}",
+   "seconds": 12.57,
+   "prompt_tokens": 3172,
+   "new_tokens": 118
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 5.04,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  }
+ }
+}

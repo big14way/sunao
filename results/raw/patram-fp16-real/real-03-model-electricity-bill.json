@@ -1,0 +1,30 @@
+{
+ "id": "real-03-model-electricity-bill",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"TANGEDCO\",\n  \"about\": \"Electricity bill for Tamil Nadu\",\n  \"addressee\": \"xxxxxxxxxxxx\",\n  \"action\": \"pay\",\n  \"date\": \"2020-02-28\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 1250\n}",
+   "seconds": 10.15,
+   "prompt_tokens": 3172,
+   "new_tokens": 73
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"TANGEDCO\",\n  \"about\": \"Electricity bill for Tamil Nadu\",\n  \"addressee\": \"xxxxxxxxxxx\",\n  \"action\": \"pay\",\n  \"date\": \"2020-02-28\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 1250\n}",
+   "seconds": 10.14,
+   "prompt_tokens": 3172,
+   "new_tokens": 73
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}",
+   "seconds": 5.23,
+   "prompt_tokens": 2970,
+   "new_tokens": 16
+  },
+  "plain": {
+   "text": "Redesigning electricity bill formats for Tamil Nadu\n\n33\n\nDesign 1 | A-4 size paper bill, front side—1/2\n\n<table><tr><td colspan=\"2\"><b>Bill Number : 1254855785</b></td><td colspan=\"2\"><b>Reading Date : 18/02/2020</b></td><td colspan=\"2\"><b>Bill Date : 28/02/2020</b></td><td rowspan=\"2\"><img alt=\"TANGEDCO Logo\"/></td></tr><tr><td colspan=\"2\"><b>CONSUMER NAME :</b></td><td colspan=\"2\">xxxxxxxxxxx</td><td colspan=\"2\"><b>Distribution circle:</b> Chennai-North</td></tr><tr><td colspan=\"2\"><b>CONSUMER NUMBER/ID :</b></td><td colspan=\"2\">xxxxxxxxxxx</td><td colspan=\"2\"><b>Region/Zone:</b> xxx</td><td></td></tr><tr><td colspan=\"2\"><b>BILLING ADDRESS :</b></td><td colspan=\"2\">NO 3, BILLING STREET, PAYMENT ADDRESS, CHENNAI - 6000XX</td><td colspan=\"2\"><b>Section:</b> xxx</td><td></td></tr><tr><td colspan=\"2\"><b>MOBILE NUMBER :</b></td><td colspan=\"2\">91XXXXXXXXXX</td><td colspan=\"2\"><b>Distribution Number:</b> xxx-North</td><td></td></tr><tr><td colspan=\"2\"><b>EMAIL ID :</b></td><td colspan=\"2\">XXX.XXXX@XXXMAIL.COM</td><td colspan=\"2\"></td><td></td></tr><tr><td colspan=\"4\"><b>CONNECTION DETAILS</b></td><td colspan=\"2\"><b>Bill Month : XXXXXXXX</b></td><td rowspan=\"2\"><b>Due date</b>\nXXXXXXXXXX\n<b>Disconnection Date</b>\nXXXXXXXXXX</td></tr><tr><td colspan=\"4\"><b>Meter Number</b> xxx</td><td colspan=\"2\"><b>Bill Amount :</b>\n<b>1250</b></td></tr><tr><td colspan=\"4\"><b>Type of Supply/Phase</b> 1</td><td colspan=\"2\"></td><td></td></tr><tr><td colspan=\"4\"><b>Service Status</b> LIVE</td><td colspan=\"2\"></td><td></td></tr><tr><td colspan=\"4\"><b>Tariff Category/Code</b> LA1A</td><td colspan=\"2\"></td><td></td></tr><tr><td colspan=\"4\"><b>Load (kW/kVA)</b> 3 KW</td><td colspan=\"2\"></td><td></td></tr><tr><td colspan=\"4\"><b>Security Deposit (SD) Available</b> xxx</td><td colspan=\"2\"></td><td></td></tr><tr><td colspan=\"4\"><b>SD Refund Adj.</b> xxx</td><td colspan=\"2\"></td><td></td></tr><tr><td colspan=\"4\"><b>Meter caution deposit (MCD) Available</b> XXX</td><td colspan=\"2\"></td><td></td></tr><tr><td colspan=\"4\"><b>MCD Refund</b> 0</td><td colspan=\"2\"></td><td></td></tr><tr><td colspan=\"2\"><b>Units Imported</b></td><td colspan=\"2\"><b>Billing information</b></td><td colspan=\"2\"><b>Units Exported (for Solar Rooftop Consumer)</b></td><td></td></tr><tr><td colspan=\"2\"><b>Present reading</b>\nXXX kWh</td><td colspan=\"2\"><b>Previous reading</b>\nXXX kWh</td><td colspan=\"2\"><b>Present reading</b>\nXXX kWh</td><td><b>Previous reading</b>\nXXX kWh</td></tr><tr><td colspan=\"2\"><b>A: Total units imported</b></td><td colspan=\"2\">XXX kWh</td><td colspan=\"2\"><b>B: Total units exported</b></td><td>XXX kWh</td></tr><tr><td colspan=\"2\"><b>C: Total billed units (A-B)</b></td><td colspan=\"2\">XXX kWh</td><td colspan=\"2\"><b>TRACK YOUR CONSUMPTION</b></td><td></td></tr><tr><td colspan=\"2\"><b>D: Consumption charges (CC) without subsidy</b></td><td colspan=\"2\">Rs. xxx</td><td colspan=\"2\"><b>Bar Graph</b></td><td><b>Units (kWh)</b></td></tr><tr><td colspan=\"2\"><b>E: CC charges with subsidy</b></td><td colspan=\"2\">Rs. xxx</td><td colspan=\"2\"><img alt=\"Bar graph showing consumption from May-18 to Jul-17\"/></td><td>664</td></tr><tr><td colspan=\"2\"><b>F: Fixed charges without subsidy</b></td><td colspan=\"2\">Rs. xxx</td><td colspan=\"2\"></td><td>590</td></tr><tr><td colspan=\"2\"><b>G: Fixed charges with subsidy</b></td><td colspan=\"2\">Rs. xxx</td><td colspan=\"2\"></td><td>482</td></tr><tr><td colspan=\"2\"><b>H: Other charges (explained below)</b></td><td colspan=\"2\">Rs. xxx</td><td colspan=\"2\"></td><td>372</td></tr><tr><td colspan=\"2\"><b>I: Bill amount without subsidy (D + F + H)</b></td><td colspan=\"2\">Rs. xxx</td><td colspan=\"2\"></td><td>310</td></tr><tr><td colspan=\"2\"><b>J: Bill amount with subsidy (E + G + H)</b></td><td colspan=\"2\">Rs. xxx</td><td colspan=\"2\"></td><td>304</td></tr><tr><td colspan=\"2\"><b>K: Advance amount</b></td><td colspan=\"2\">Rs. xxx</td><td colspan=\"2\"></td><td>332</td></tr><tr><td",
+   "seconds": 121.65,
+   "prompt_tokens": 2839,
+   "new_tokens": 1400
+  }
+ }
+}

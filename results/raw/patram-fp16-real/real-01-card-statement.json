@@ -1,0 +1,30 @@
+{
+ "id": "real-01-card-statement",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"standard chartered\",\n  \"about\": \"Credit Card Statement\",\n  \"addressee\": \"NGKH SMIEUII HPZ\",\n  \"action\": \"pay\",\n  \"date\": \"2024-07-17\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 13926.0\n}\n```",
+   "seconds": 12.62,
+   "prompt_tokens": 3153,
+   "new_tokens": 82
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"standard chartered\",\n  \"about\": \"Credit Card Statement\",\n  \"addressee\": \"NGKH SMIEUJI HPZ\",\n  \"action\": \"pay\",\n  \"date\": \"2024-07-17\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 13926.0\n}\n```",
+   "seconds": 10.18,
+   "prompt_tokens": 3153,
+   "new_tokens": 82
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.37,
+   "prompt_tokens": 2951,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<img alt=\"Standard Chartered logo\"/>\n\nstandard\nchartered\n\n● Credit Card Statement ●\n\nNGKH SMIEUII HPZ\n5-9-095/4/ IMC VBEU RQ 37\nHMLNL GZXA #849 JPUNRMI NMYPJ\nIZ GEFLR LQAEPXRG\nCGJIESEF OA\nIN\n289156\n\nCredit Card Account Number : 1010000000600949\nStatement Date : 25 Jun 2024\nStatement Period : 26 May 2024 To 25 Jun 2024\nPayment Due Date : 17 Jul 2024\nTotal Payment Due (INR) : 13,926.00\nMinimum Payment Due (INR) : 5,446.30\nRetail Interest Rate : 3.75 % pm\n\nCredit Card Account Number : 1010000000600949\n\n<table><tr><th>Date</th><th>Description</th><th>Transaction Reference</th><th>Amount (INR)</th></tr><tr><td>150624</td><td>direct debit payment</td><td></td><td>46544.86 CR</td></tr><tr><td>170624</td><td>Payment</td><td></td><td>111.00 CR</td></tr><tr><td>170624</td><td>CRADJ</td><td></td><td>222.00 CR</td></tr><tr><td>170624</td><td>DBADJ</td><td></td><td>333.00</td></tr></table>\n\nUltimate VISA 402874XXXXXX5665\n\n<table><tr><th>Date</th><th>Description</th><th>Transaction Reference</th><th>International Amount</th><th>Amount (INR)</th></tr><tr><td>200624</td><td>VISA CTF Transaction</td><td>78121814172240726061423</td><td></td><td>2001.00</td></tr><tr><td>200624</td><td>test pay</td><td></td><td></td><td>13.00 CR</td></tr><tr><td>200624</td><td>test TRX</td><td></td><td></td><td>14.00 CR</td></tr><tr><td>240624</td><td>VISA CTF Transaction</td><td>76744564176240730092438</td><td></td><td>1003.00</td></tr><tr><td>250624</td><td>Primary Card Annual Fee</td><td></td><td></td><td>5000.00</td></tr></table>\n\nCredit Card Account Number : 1010000000600949\n\nCash Limit (INR) : 374,000.00\n\nCredit Limit (INR) : 748,000.00\n\n<table><tr><th>Previous Balance (INR)</th><th>Payments/Credits (INR)</th><th>Total Payment Due (INR)</th></tr><tr><td>46,544.86</td><td>46,969.86</td><td>13,926.00</td></tr></table>\n\nCredit Card Account Number : 1010000000600949\n\nPayment Due Date : 17 Jul 2024\n\nTotal Payment Due (INR) : 13,926.00\n\nMinimum Payment Due (INR) : 5,446.30\n\nCredit Card Account Number : 1010000000600949\n\nStatement Date : 25 Jun 2024\n\nStatement Period : 26 May 2024 To 25 Jun 2024\n\nPayment Due Date : 17 Jul 2024\n\nTotal Payment Due (INR) : 13,926.00\n\nMinimum Payment Due (INR) : 5,446.30",
+   "seconds": 73.06,
+   "prompt_tokens": 2820,
+   "new_tokens": 851
+  }
+ }
+}

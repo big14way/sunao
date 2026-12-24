@@ -1,0 +1,30 @@
+{
+ "id": "real-07-hostel-fee-notice",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"DAV University\",\n  \"about\": \"Hostel fee for the 2025-26 session\",\n  \"addressee\": \"Students availing hostel facility for academic session 2025-26\",\n  \"action\": \"pay\",\n  \"date\": \"2026-01-20\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 21000\n}",
+   "seconds": 11.47,
+   "prompt_tokens": 3172,
+   "new_tokens": 89
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"DAV University\",\n  \"about\": \"Hostel fee for the 2025-26 session\",\n  \"addressee\": \"Students availing hostel facility for academic session 2025-26\",\n  \"action\": \"pay\",\n  \"date\": \"2026-01-20\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 21000\n}",
+   "seconds": 11.47,
+   "prompt_tokens": 3172,
+   "new_tokens": 89
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.9,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<u>DAV UNIVERSITY</u>\n\n<u>HOSTEL FEE NOTICE FOR THE SESSION 2025-26</u>\n\nStudents who are availing hostel facility for academic session 2025-26, are required to deposit Final Installment of their Annual <b>Hostel fee</b> through <u>university's Payment Gateway</u> only (Link available at official website of DAV University i.e. cca.davupay.com ) by <b>20<sup>th</sup> January, 2026</b>.\n\n<u>Final Hostel Installment for the session 2025-2026 is mentioned below: -</u><table><tr><th><u>S/No</u></th><th><u>Category</u></th><th><u>Final Hostel Installment 2025-2026</u></th></tr><tr><td>1</td><td>SINGLE SEATER ( AC )</td><td>21000</td></tr><tr><td>2</td><td>SINGLE SEATER (NON AC)</td><td>21000</td></tr><tr><td>3</td><td>THREE SEATER - DELUXE ( AC )</td><td>21000</td></tr><tr><td>4</td><td>THREE SEATER - DELUXE (NON AC)</td><td>21000</td></tr><tr><td>5</td><td>THREE SEATER - STANDARD ( AC )</td><td>21000</td></tr><tr><td>6</td><td>THREE SEATER - STANDARD (NON AC)</td><td>21000</td></tr><tr><td>7</td><td>FOUR SEATER ( AC )</td><td>21000</td></tr><tr><td>8</td><td>FOUR SEATER (NON AC)</td><td>21000</td></tr></table>\n\n<u>LATE FEE SCHEDULE</u>\n\nThose students who fail to pay hostel fee on time will have to pay it with late fee fine as below: -\n\n<table><tr><th><b>Sr. No.</b></th><th><b>Period</b></th><th><b>Amount of Late Fee Fine</b></th></tr><tr><td>1.</td><td>From 21-01-2026 to 31-01-2026</td><td>1000</td></tr><tr><td>2.</td><td>From 01-02-2026 onwards</td><td>2000</td></tr></table>\n\nBy Order\n<b>REGISTRAR</b>\n\n<b>Copy to: -</b>\n\n1. All concern Offices, Hostels, Notice Boards & Website.",
+   "seconds": 53.59,
+   "prompt_tokens": 2839,
+   "new_tokens": 611
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "real-09-hostel-fee-new-students",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"National Institute of Technology - Tiruchirappalli\",\n  \"about\": \"Hostel fees for odd semester 2026-27\",\n  \"addressee\": \"UG Newly Admitted Students\",\n  \"action\": \"pay\",\n  \"date\": \"2026-08-17\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 59950\n}",
+   "seconds": 11.46,
+   "prompt_tokens": 3172,
+   "new_tokens": 88
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"National Institute of Technology - Tiruchirappalli\",\n  \"about\": \"Hostel fees for odd semester 2026-27\",\n  \"addressee\": \"UG Newly Admitted Students\",\n  \"action\": \"pay\",\n  \"date\": \"2026-08-17\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 59950\n}",
+   "seconds": 11.4,
+   "prompt_tokens": 3172,
+   "new_tokens": 88
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.93,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<img alt=\"Logo of National Institute of Technology, Tiruchirappalli\"/>\n\nNATIONAL INSTITUTE OF TECHNOLOGY- TIRUCHIRAPPALLI\n\nराष्ट्रीय तकनीकी प्रौद्योगिकी संस्थान, तिरुचिरापल्ली\n\nOffice of Hostel Administration / छात्रावास प्रशासन कार्यालय\n\nTiruchirappalli - 620015, Tamilnadu, India\n\nதிருச்சிராப்பல்லி – 620015\n\nwww.nitt.edu\n\n15.06.2026\n\n<u>HOSTEL FEES FOR ODD SEMESTER 2026-27</u><table><tr><th colspan=\"2\"><u>Under Graduate Programme (UG) (B.Tech., B.Arch. & B.Sc. B.Ed.)</u></th><th><u>Newly Admitted Students (2026-27)</u></th></tr><tr><th><u>Sl. No</u></th><th><u>Fee Description</u></th><th><u>Amount</u></th></tr><tr><td>1</td><td>Admission Fee (Non-Refundable)</td><td><b>₹ 3,600/-</b></td></tr><tr><td>2</td><td>Caution Fee Deposit (Refundable)</td><td><b>₹ 4,000/-</b></td></tr><tr><td>3</td><td>Hostel Establishment Fee</td><td>₹ 10,650/-</td></tr><tr><td>4</td><td>Hostel Rent/ License Fees, Electricity, Water Charges, and Service Charges</td><td>₹ 17,700/-</td></tr><tr><td>5</td><td>Mess Advance (for 5 months)</td><td>₹ 24,000/-</td></tr><tr><td colspan=\"2\"><b>Total Fee to be paid to Hostel A/c.</b></td><td><b>₹ 59,950/-</b></td></tr></table>\n\n<b>Note:</b> The online verification process for UG 1st Year students will be conducted through the Institute from 15.08.2026 to 17.08.2026. After completing the online registration, a Temporary Registration Number (Temporary Roll No.) will be generated. Students are instructed to enter the Temporary Roll No. while making the Hostel Admission Fee payment. Students are requested to complete the process within the specified dates.\n\n<b>Mode of Payment:</b> Only through SBI i-collect. The link for SBI i-collect is:\n\nhttps://www.onlinesbi.sbi/sbicollect/icollecthome.htm?corpID=633054\n\n<b><u>Procedure:</u></b>\n\n1. State Bank Collect\n2. Select Category - <b>EDUCATIONAL INSTITUTIONS</b>\n3. Select State - <b>TAMIL NADU</b>\n4. Search for Educational Institutions - <b>NIT TRICHY HOSTEL</b>\n5. Select a Category: UG Newly Admitted Students, Odd Semester 2026–27\n\n<b>UG NEWLY ADMITTED STUDENTS' ODD SEM 2026-27</b>\n\nThe candidates should enter their NITT Temp Roll Number, Name of the student, Department, Course, Semester, and Mobile Number, Select the Amount, and proceed for payment.\n\nAfter successful completion of the fee payment, <b>kindly take a printout of the computer-generated payment receipt which should be submitted at the time of Hostel admission.</b>\n\n<b><u>Hostel Application Form – Important Instructions:</u></b>\n\nStudents must complete Page Nos. 9 and 10 (Annexure) of the Hostel Application Form. 2 Nos. of Rs.100/- stamp papers should be purchased in the name of the student and parent, respectively.\n\n<b><u>Hostel Application Form Link:</u></b>\n\nhttps://www.nitt.edu/home/students/facilitiesnservices/hostelsnmess/Hostel Accommodation Application Form 2026 Aug Update.pdf\n\nThe hostel Application form & Hostel fee receipt must be submitted at the time of hostel admission along with a copy of Aadhar card.\n\n<b><u>Note: Kindly pay the hostel fee before the Hostel Admission.</u></b>\n\nSd/,\n\nChief Warden",
+   "seconds": 87.09,
+   "prompt_tokens": 2839,
+   "new_tokens": 1005
+  }
+ }
+}

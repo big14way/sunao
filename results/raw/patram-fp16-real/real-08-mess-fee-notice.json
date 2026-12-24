@@ -1,0 +1,30 @@
+{
+ "id": "real-08-mess-fee-notice",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Himachal Pradesh National Law University, Shimla\",\n  \"about\": \"Mess Fees Notice\",\n  \"addressee\": \"Newly admitted students of B.A./B.B.A. LL.B. and LL.M.\",\n  \"action\": \"pay\",\n  \"date\": \"2026-07-20\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 28596\n}",
+   "seconds": 11.9,
+   "prompt_tokens": 3172,
+   "new_tokens": 94
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Himachal Pradesh National Law University, Shimla\",\n  \"about\": \"Mess Fees Notice\",\n  \"addressee\": \"Newly admitted students of B.A./B.B.A. LL.B. (Batch 2026-31) and LL.M. (Batch 2026-27)\",\n  \"action\": \"pay\",\n  \"date\": \"2026-07-20\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 28596\n}",
+   "seconds": 13.21,
+   "prompt_tokens": 3172,
+   "new_tokens": 110
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.91,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<img alt=\"Logo of Himachal Pradesh National Law University, Shimla. The logo is circular with 'H.P. NATIONAL LAW UNIVERSITY, SHIMLA' around the top and 'HPNLU SHIMLA' at the bottom. Inside the circle is a gear and a lamp, with the motto 'ज्ञानं कर्मसु कोशलम्' (Knowledge is the best work) written below it.\"/>\n\n<b>HIMACHAL PRADESH NATIONAL LAW UNIVERSITY, SHIMLA</b>\n<b>16 MILE, SHIMLA-MANDI NATIONAL HIGHWAY, GHANDAL,</b>\n<b>DISTRICT SHIMLA, HIMACHAL PRADESH-171014</b>\nPh. 0177-2779802, 0177-2779803, Fax-0177-2779802\nWebsite: https://hpnlu.ac.in\n\n1-1/2025/HPNLU(Adm.)/R.O.- 1618\n\nDated: 10.07.2026\n\n<b>MESS FEES NOTICE</b>\n\nAll newly admitted students of B.A./B.B.A. LL.B. (Batch 2026-31) and LL.M. (Batch 2026-27) of HPNLU, Shimla are required to deposit the Mess Fee latest by 20.07.2026 as per the following details given below:-\n\n<table><tr><th>S. No.</th><th>Course</th><th>Batch</th><th>Mess Fee\n(w.e.f. 23.07.2026-\n31.12.2026)\nIn Rs.</th><th>Mess Security\n(refundable)</th><th>Total</th></tr><tr><td>1</td><td>B.A./BB.A. LL.B.</td><td>2026-31</td><td>25596</td><td>3000</td><td>28596</td></tr><tr><td>2</td><td>LL.M.</td><td>2026-27</td><td>25596</td><td>3000</td><td>28596</td></tr></table>\n\n<b>Note:</b>\n\n1. Mess Fee calculated till 31<sup>st</sup> December, 2026 w.e.f. the opening of the University as per tender quoted rate i.e. Rs. 158/- (Per Day).\n2. Mess Fees will be accepted through online payment by using ERP system. No fee will be accepted except ERP (SBI Epay).\n3. Students may deposit the Mess Fee w.e.f. 14.07.2026 through the University's ERP System (<b>SBI ePay</b>). They are requested to deposit the fee well before the last date of deposit, i.e., 20.07.2026, to avoid late fee, payment failures, or heavy traffic on the ERP portal.\n4. The link of PPT regarding, how to deposit the Mess Fee through ERP is given below:\nhttps://docs.google.com/presentation/d/19MOBheg75j4Uj4iR80DkHNYI7rZEuUuR8C7kFiVCy_g/edit?usp=drive_link\n5. <b>No students shall be allowed to enter in the Hostel without submission of Mess Fee.</b>\n6. Those students who have joined the University later (through vacant seats), their excess Mess Fee will be adjusted in the next semester Mess Fee.\n7. In case any queries regarding Mess Fees, please send mail on accountsoffice@hpnlu.ac.in and regarding ERP send mail on itssection@hpnlu.ac.in.\n\n<img alt=\"Handwritten signature of the Registrar\"/>\nRegistrar\nHPNLU, Shimla",
+   "seconds": 70.23,
+   "prompt_tokens": 2839,
+   "new_tokens": 809
+  }
+ }
+}

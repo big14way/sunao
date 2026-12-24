@@ -1,0 +1,19 @@
+{
+ "mode": "4bit",
+ "model": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "load_seconds": 22.1,
+ "gpus": [
+  "Tesla T4",
+  "Tesla T4"
+ ],
+ "gpus_used": 1,
+ "peak_gb": [
+  8.14,
+  0.01
+ ],
+ "torch": "2.11.0+cu130",
+ "transformers": "4.57.6",
+ "python": "3.13.16",
+ "finished": "2026-12-24 17:11:20 UTC"
+}

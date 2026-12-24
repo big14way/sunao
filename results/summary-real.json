@@ -1,0 +1,144 @@
+{
+ "split": "real",
+ "notices": 11,
+ "systems": {
+  "patram-fp16": {
+   "all_fields": {
+    "n": 59,
+    "right": 53,
+    "warned": 1,
+    "silent": 5
+   },
+   "main_reading_only": {
+    "n": 59,
+    "right": 54,
+    "warned": 0,
+    "silent": 5
+   },
+   "per_field": {
+    "action": {
+     "right": 11,
+     "warned": 0,
+     "silent error": 0
+    },
+    "date": {
+     "right": 8,
+     "warned": 0,
+     "silent error": 3
+    },
+    "amount": {
+     "right": 10,
+     "warned": 1,
+     "silent error": 0
+    },
+    "time": {
+     "right": 11,
+     "warned": 0,
+     "silent error": 0
+    },
+    "place": {
+     "right": 1,
+     "warned": 0,
+     "silent error": 0
+    },
+    "sender": {
+     "right": 10,
+     "warned": 0,
+     "silent error": 1
+    },
+    "addressee": {
+     "right": 2,
+     "warned": 0,
+     "silent error": 1
+    }
+   },
+   "private_spoken": 0,
+   "private_printed": 5,
+   "seconds_per_page": 26.78,
+   "pages_per_minute": 2.24,
+   "usd_per_1000_pages": 5.207,
+   "gpus_used": 2,
+   "gpu": "Tesla T4",
+   "peak_gb": [
+    8.64,
+    9.66
+   ],
+   "instruction_seconds_median": 3.8
+  },
+  "patram-4bit": {
+   "all_fields": {
+    "n": 59,
+    "right": 53,
+    "warned": 2,
+    "silent": 4
+   },
+   "main_reading_only": {
+    "n": 59,
+    "right": 54,
+    "warned": 1,
+    "silent": 4
+   },
+   "per_field": {
+    "action": {
+     "right": 11,
+     "warned": 0,
+     "silent error": 0
+    },
+    "date": {
+     "right": 8,
+     "warned": 0,
+     "silent error": 3
+    },
+    "amount": {
+     "right": 10,
+     "warned": 1,
+     "silent error": 0
+    },
+    "time": {
+     "right": 11,
+     "warned": 0,
+     "silent error": 0
+    },
+    "place": {
+     "right": 1,
+     "warned": 0,
+     "silent error": 0
+    },
+    "sender": {
+     "right": 10,
+     "warned": 0,
+     "silent error": 1
+    },
+    "addressee": {
+     "right": 2,
+     "warned": 1,
+     "silent error": 0
+    }
+   },
+   "private_spoken": 0,
+   "private_printed": 5,
+   "seconds_per_page": 25.17,
+   "pages_per_minute": 2.38,
+   "usd_per_1000_pages": 2.447,
+   "gpus_used": 1,
+   "gpu": "Tesla T4",
+   "peak_gb": [
+    8.14,
+    0.01
+   ],
+   "instruction_seconds_median": 3.8
+  },
+  "Tesseract OCR read out": {
+   "complete": 6,
+   "needing": 8,
+   "instruction_seconds_median": 48.0,
+   "private_spoken": 2
+  },
+  "Patram 1.5 (fp16) plain OCR read out": {
+   "complete": 7,
+   "needing": 8,
+   "instruction_seconds_median": 52.1,
+   "private_spoken": 4
+  }
+ }
+}
