@@ -8,7 +8,6 @@ import re
 import shutil
 import subprocess
 import sys
-import tarfile
 import time
 import urllib.request
 from pathlib import Path
@@ -16,21 +15,12 @@ from pathlib import Path
 MODE = "4bit"
 MINUTES = 90
 TOPIC = ""                  # optional ntfy.sh topic to announce the address on
-REPO = ""                   # public git URL; empty = use the attached dataset
+REPO = "https://github.com/big14way/sunao"
 
 work = Path("/kaggle/working/sunao")
 if work.exists():
     shutil.rmtree(work)
-if REPO:
-    subprocess.run(["git", "clone", "--depth", "1", REPO, str(work)], check=True)
-else:
-    hits = list(Path("/kaggle/input").rglob("sunao_src.tar")) or list(Path("/kaggle/input").rglob("run_eval.py"))
-    if hits[0].suffix == ".tar":
-        work.mkdir(parents=True)
-        with tarfile.open(hits[0]) as tar:
-            tar.extractall(work)
-    else:
-        shutil.copytree(hits[0].parent.parent, work)
+subprocess.run(["git", "clone", "-q", "--depth", "1", REPO, str(work)], check=True)
 
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "transformers==4.57.6", "accelerate", "einops",
                 "bitsandbytes", "huggingface_hub", "fastapi", "uvicorn", "python-multipart"], check=True)
