@@ -52,6 +52,9 @@ def shoot(html: str, work: Path, name: str):
     dom = subprocess.run([chrome(), "--dump-dom", *common, page.as_uri()], check=True, capture_output=True,
                          text=True).stdout
     found = re.search(r'<pre id="rects"[^>]*>(.*?)</pre>', dom, re.S)
+    if not found:
+        sys.exit("The browser did not return the page. This script needs Chrome or Chromium (headless); "
+                 "other Chromium-based browsers may not support --dump-dom.")
     info = json.loads(found.group(1).replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">"))
     return Image.open(png).convert("RGB"), info
 

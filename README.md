@@ -42,7 +42,7 @@ The listener can then ask a question about the page, or have all of it read in o
 
 | Judging criterion | Where to look for a minute |
 |---|---|
-| Evaluation quality (25) | "Results": two versions, each fixed in a commit before its test pages were read; two baselines; every failure listed |
+| Evaluation quality (25) | "Results": two versions, with the commits that show which pages each had not seen; two baselines; every failure listed |
 | Results (25) | the tables under "Results"; `python eval/run_eval.py --split test2` reprints them from the saved answers |
 | Use of Patram 1.5 (20) | "What Patram 1.5 does here" |
 | Problem and impact (15) | "The problem" and "Speed and cost" |
@@ -62,7 +62,7 @@ pip install pillow fastapi uvicorn python-multipart
 python app/server.py --recorded
 ```
 
-Then open http://127.0.0.1:8000.
+Then open http://127.0.0.1:8000 and open the box "Try a sample notice" at the bottom of the page.
 
 ## How a page is read
 
@@ -94,10 +94,11 @@ Without Patram's abstention there would be no "I could not read the date": a tex
 
 For every field of every notice the question is what the listener ends up with: the right thing, a spoken warning, or a wrong thing said plainly (a silent error). The answers were written before any model run.
 
-Each version was fixed in a commit before the pages that test it were read:
+Which pages each version had not seen, by commit:
 
-- Version 1 (commit `278c31c`) was run once on 36 notices we drew.
-- Its failures were studied and version 2 was written (commit `af94746`). Before that, 36 new notices were drawn (commit `f6a0c50`). Both versions were then scored on the new notices and on 11 real notices from the same saved answers.
+- Version 1 (commit `278c31c`) was fixed before any test page was read. It was run once on 36 notices we drew, and once on 11 real notices (commit `a5cc12b`).
+- Its failures on the first 36 were studied and version 2 was written (commit `af94746`). Before that, 36 new notices were drawn (commit `f6a0c50`); no model read them until version 2 was fixed. Both versions were then scored on the new notices from the same saved answers.
+- **The second set of 36 is the only set version 2 had not seen.** The real notices are unseen pages for version 1 only: version 1's report on them was in the repository 18 minutes before version 2 was fixed, and it shows the same kind of error (a date spoken where the page has no deadline) that version 2's date-of-issue question goes after. Version 2's rows for the real notices are shown for completeness, not as a held-out result.
 
 Full weights (float16) on 2 x Tesla T4:
 
@@ -107,27 +108,29 @@ Full weights (float16) on 2 x Tesla T4:
 | second set, 36 new notices | 1 | 88% (204/231) | 3% (8/231) | 8% (19/231) |
 | second set, 36 new notices | 2 | 88% (203/231) | 6% (13/231) | 6% (15/231) |
 | 11 real notices | 1 | 90% (53/59) | 2% (1/59) | 8% (5/59) |
-| 11 real notices | 2 | 86% (51/59) | 8% (5/59) | 5% (3/59) |
+| 11 real notices (not unseen for version 2) | 2 | 86% (51/59) | 8% (5/59) | 5% (3/59) |
 
 Version 2 on the second set, by field (right / warned / silent error): action 29 / 7 / 0, date 28 / 3 / 5, amount 30 / 2 / 4, time 33 / 1 / 2, place 12 / 0 / 3, sender 36 / 0 / 0, addressee 35 / 0 / 1.
 
 What version 2 changed, and what it did not:
 
-- On the second set and the real notices, version 2 never gave a wrong instruction without a warning (action: 0 silent errors in 47 notices). Version 1 did so twice on the second set.
+- On the second set, version 2 never gave a wrong instruction without a warning (action: 0 silent errors in 36 notices; version 1 did so twice). The same holds on the 11 real notices, which version 2 had not strictly been kept from.
 - The price was more warnings that were not needed: on the second set, five correct instructions were given with "I am not sure what this notice asks of you" in front of them.
 - On the 48 notices version 2 was written from, its silent errors fell from 19 to 7. On the new 36 they fell from 19 to 15, and on the real 11 from 5 to 3. Most of the gain seen while writing it did not carry over to new pages.
 
 Against having the page read out from top to bottom (second set, full weights):
 
-| what the listener gets | speech until the instruction is heard (median) | private details spoken |
-|---|---|---|
-| Tesseract OCR read out | 36.8 s | 73 of 110 |
-| Patram 1.5 plain OCR read out | 39.6 s | 106 of 110 |
-| Sunao, version 2 | 9.6 s | 0 of 110 |
+| what the listener gets | speech until the instruction is heard (median) | private details spoken | date and amount both heard correctly |
+|---|---|---|---|
+| Tesseract OCR read out | 36.8 s | 73 of 110 | 25 of 30 |
+| Patram 1.5 plain OCR read out | 39.6 s | 106 of 110 | 30 of 30 |
+| Sunao, version 2 | 9.6 s | 0 of 110 | 24 of 30 |
+
+The last column is where Sunao is behind: a listener who sits through Patram's whole plain read-out does hear the right date and amount on all 30 notices that have both, while Sunao gives both correctly on 24 and warns or errs on the other 6. Sunao trades some of that for order, privacy and warnings.
 
 What still goes wrong, all of it listed notice by notice in the reports:
 
-- **Covered or cut-off values:** Sunao said "I could not read" for 6 of the 9 hidden on purpose in the second set (7 of 9 in the first). On one page with the bottom cut off it spoke a date printed higher up and an amount the page does not print.
+- **Covered or cut-off values:** Sunao said "I could not read" for 6 of the 9 hidden on purpose in the second set (version 1 on the first set: 7 of 9). On one page with the bottom cut off it spoke a date printed higher up and an amount the page does not print.
 - **Hindi:** three of the eight notices with silent errors in the second set are mainly in Hindi or romanised Hindi (a wrong month, a missed camp place and time).
 - **4-bit weights** spoke one private detail of 110: the name of an operation, carried in the description of a hospital slip.
 - **Real notices:** a hostel fee date was spoken although the page gives no last date; a sender printed only in Kannada was read as the name of the subdivision; a specimen bill's addressee was read out as a row of x.
@@ -136,7 +139,7 @@ Public benchmark: on the first 150 receipts of the [SROIE](https://rrc.cvc.uab.e
 
 ## Speed and cost
 
-Measured on free Kaggle Tesla T4 GPUs, second test set, version 2 (five questions a page). The price is $0.35 for one T4 for an hour ([Google Cloud GPU pricing](https://cloud.google.com/compute/gpus-pricing), read on 24 December 2026).
+Measured on free Kaggle Tesla T4 GPUs, second test set, version 2 (five questions a page). The price is $0.35 for one T4 for an hour ([Google Cloud GPU pricing](https://cloud.google.com/compute/gpus-pricing), read on 24 December 2026). This is the price of the GPU alone; the virtual machine it is attached to is charged on top.
 
 | weights | GPUs | peak GPU memory | seconds a page | cost per 1,000 pages | fields right | silent errors |
 |---|---|---|---|---|---|---|
@@ -160,7 +163,7 @@ pip install torch transformers==4.57.6 accelerate einops bitsandbytes huggingfac
 python eval/run_eval.py --run fp16 4bit --split all --plain --sroie 150
 ```
 
-The weights are fetched from the public release and every file is checked against the official file list (`sunao/official_files.json`). Model answers are saved under `results/raw/` exactly as written, and scoring starts from those files.
+The official repository is gated, so with `HF_TOKEN` set the weights come from it, and without a token they come from a public copy pinned to one commit (`militresearch/Patram1.5-7B`). Either way every file is checked against the sizes and hashes of the official release (`sunao/official_files.json`) before anything is loaded. Model answers are saved under `results/raw/` exactly as written, and scoring starts from those files.
 
 ## Run the app with the model
 
@@ -178,7 +181,7 @@ Then open http://127.0.0.1:8000. `kaggle/serve_on_kaggle.py` and the Colab noteb
 | Claim | Where it ran | Proof |
 |---|---|---|
 | Patram 1.5, self-hosted, reads the pages | free Kaggle T4 x 2 sessions, 24 December 2026 | `results/raw/patram-*/_run.json` (model revision, GPUs, memory), `results/source.json` (commit of each run) |
-| Two versions, each tested on pages it had not seen | 36 + 36 synthetic notices, 11 real notices | the three reports in `results/`, and the commit order `278c31c`, `f6a0c50`, `af94746` |
+| Two versions; version 1 tested on 36 + 11 pages it had not seen, version 2 on 36 | 36 + 36 synthetic notices, 11 real notices | the three reports in `results/`, and the commit order `278c31c`, `f6a0c50`, `a5cc12b`, `af94746` |
 | Reading a photo of your own | free Colab T4, 4-bit weights | the notebook; one sample was read live this way on 24 December 2026 |
 
 Not done:
