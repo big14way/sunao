@@ -4,6 +4,8 @@ from .speech import has, scrub
 
 MONTHS_HI = ["जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"]
 NAMES_HI = {"date": "तारीख़", "time": "समय", "amount": "रकम", "place": "जगह"}
+# said without "I", so the sentence fits whichever voice the phone uses; the verb follows the noun's gender
+NOT_READ_HI = {"date": "पढ़ी नहीं जा सकी", "time": "पढ़ा नहीं जा सका", "amount": "पढ़ी नहीं जा सकी", "place": "पढ़ी नहीं जा सकी"}
 
 
 def say_date(iso: str) -> str:
@@ -66,7 +68,7 @@ def speak_parts(reading: dict):
     elif action == "none":
         parts.append("आपको कुछ नहीं करना है।")
     else:
-        parts.append("मैं समझ नहीं पाया कि आपको क्या करना है।")
+        parts.append("मुझे समझ नहीं आया कि आपको क्या करना है।")
 
     expected = {"pay": ["amount", "date"], "go": ["date", "time", "place"], "submit": ["date"],
                 "collect": ["date"], "none": []}.get(action, [])
@@ -79,7 +81,7 @@ def speak_parts(reading: dict):
             parts.append(f"मुझे {NAMES_HI[name]} पर पूरा भरोसा नहीं है: पहली बार {describe(name, a)} पढ़ा और दूसरी बार "
                          f"{describe(name, b)}। कृपया किसी से जँचवा लें।")
         elif value == UNREADABLE:
-            parts.append(f"मैं {NAMES_HI[name]} नहीं पढ़ पाया। पन्ने का वह हिस्सा ढका हुआ, धुंधला या फ़ोटो से बाहर है।")
+            parts.append(f"{NAMES_HI[name]} {NOT_READ_HI[name]}। पन्ने का वह हिस्सा ढका हुआ, धुंधला या फ़ोटो से बाहर है।")
         elif value is None and name in expected and name in ("amount", "date"):
             parts.append(f"नोटिस में {NAMES_HI[name]} नहीं लिखी है।")
 
@@ -90,7 +92,7 @@ def speak_parts(reading: dict):
     if has(f.get("sender")):
         parts.append(f"यह {scrub(f['sender'])} की ओर से आया है।")
     elif f.get("sender") == UNREADABLE:
-        parts.append("मैं नहीं पढ़ पाया कि यह किसने भेजा है।")
+        parts.append("भेजने वाले का नाम पढ़ा नहीं जा सका।")
     if has(f.get("addressee")):
         parts.append(f"यह {scrub(f['addressee'])} के नाम है।")
     return instruction, parts
