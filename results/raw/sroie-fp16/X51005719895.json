@@ -1,0 +1,15 @@
+{
+ "key": "X51005719895",
+ "answers": {
+  "company": "GREEN LANE PHARMACY SDN BHD",
+  "date": "1/8/2018",
+  "address": "33 JLN BANGAU 1,KEPONG BARU, 52100 KEPONG,KL",
+  "total": "34.80"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"GREEN LANE PHARMACY SDN BHD\",\n    \"date\": \"1/8/2018 9:42:41 AM\",\n    \"address\": \"33 JLN BANGAU 1,KEPONG BARU, 52100 KEPONG,KL\",\n    \"total\": \"34.80\"\n}\n```",
+  "seconds": 10.49,
+  "prompt_tokens": 2989,
+  "new_tokens": 80
+ }
+}

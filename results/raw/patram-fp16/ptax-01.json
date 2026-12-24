@@ -1,0 +1,30 @@
+{
+ "id": "ptax-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Chandanpur Municipal Corporation\",\n  \"about\": \"Property tax demand notice\",\n  \"addressee\": \"Joseph D'Souza\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-15\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 5280.0\n}\n```",
+   "seconds": 10.95,
+   "prompt_tokens": 3172,
+   "new_tokens": 82
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Chandanpur Municipal Corporation\",\n  \"about\": \"Property tax demand notice\",\n  \"addressee\": \"Joseph D'Souza\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-15\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 5280.0\n}\n```",
+   "seconds": 10.93,
+   "prompt_tokens": 3172,
+   "new_tokens": 82
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.94,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<img alt=\"Chandanpur Municipal Corporation logo, a stylized 'C' inside a circle.\"/>\n\nChandanpur Municipal Corporation\n\nRevenue Department (Property Tax), Zone 3 Office, Lake Road, Chandanpur\n\n<u>PROPERTY TAX DEMAND NOTICE 2026-27</u>\n\nDemand No. CMC/PT/Z3/2026-27/018842\n\nDate: 15/12/2026\n\nTo,\n\nJoseph D'Souza\n\nHouse No. 9, Mission Compound, Lake Road\n\nChandanpur 480 002\n\nProperty ID: Z3-W14-004417. Use: Residential. Built-up area: 96 sq. m.\n\n<table><tr><th>Head</th><th>Amount (₹)</th></tr><tr><td>Property tax</td><td>3,840.00</td></tr><tr><td>Education cess</td><td>384.00</td></tr><tr><td>Water and sewerage benefit tax</td><td>576.00</td></tr><tr><td>Solid waste user charge</td><td>480.00</td></tr><tr><td>Total demand for 2026-27</td><td>5,280.00</td></tr></table>\n\nAmount to be paid: ₹ 5,280.00 Last date for payment: 15/01/2027\n\nAfter the last date, interest at 1% per month will be charged on the unpaid amount under Section 174 of the Municipal Corporation Act. Tax can be paid at any zone office, at citizen service centres or online.\n\nObjections, if any, may be filed in writing at the Zone 3 office within 15 days of receipt of this notice.\n\nSd/-\nAssistant Revenue Officer, Zone 3\nChandanpur Municipal Corporation\n\nFurther this document made for the Zone evaluation set. Not a valid notice.",
+   "seconds": 36.89,
+   "prompt_tokens": 2839,
+   "new_tokens": 405
+  }
+ }
+}

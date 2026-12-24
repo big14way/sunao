@@ -1,0 +1,30 @@
+{
+ "id": "elec-03",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Vindhya Vidyut Vitaran Nigam Ltd\",\n  \"about\": \"Electricity bill for December 2026\",\n  \"addressee\": \"Ramesh Kumar Yadav\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-09\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 642.0\n}\n```",
+   "seconds": 11.17,
+   "prompt_tokens": 2785,
+   "new_tokens": 94
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Vindhya Vidyut Vitaran Nigam Ltd\",\n  \"about\": \"Electricity bill for December 2026\",\n  \"addressee\": \"Ramesh Kumar Yadav\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-09\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 642.0\n}\n```",
+   "seconds": 11.18,
+   "prompt_tokens": 2785,
+   "new_tokens": 94
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [],\n  \"cut_off\": \"right\"\n}\n```",
+   "seconds": 5.06,
+   "prompt_tokens": 2583,
+   "new_tokens": 20
+  },
+  "plain": {
+   "text": "<img alt=\"Vindhya Vidyut Vitaran Nigam Ltd logo\"/>\n\nVindhya Vidyut Vitaran Nigam Ltd\n\nविध्य विद्युत वितरण निगम लिमिटेड\n\nवितरण केंद्र / Distribution Centre: Devgarh (Rural) : शिकायत / Complaints: 1912\n\nविद्युत देयक\n\nमाह / Month: 12/2026\n\nउपभोक्ता क्रमांक / IVRS No.: N2418 006 771\n\nदेयक दिनांक / Bill Date: 20.12.2026\n\nमीटर क्रमांक / Meter No.: 88140236\n\nदेयक क्रमांक / Bill No.: 7741902281\n\nश्रेणी / Category: घरेलू, (Domestic)\n\nस्वीकृत भार / Load: 1 kW\n\nउपभोक्ता का नाम एवं पता\n\nRamesh Kumar Yadav\n\nGram Pipariya, Post Devgarh\n\nTehsil Devgarh 464 228\n\n<table><tr><th>विवरण / Particulars</th><th>राशि / Amount (₹)</th></tr><tr><td>ऊर्जा प्रभार / Energy charge (88 units)</td><td>429.00</td></tr><tr><td>नियत प्रभार / Fixed charge</td><td>121.00</td></tr><tr><td>विद्युत शुल्क / Duty</td><td>51.50</td></tr><tr><td>सरकारी / Govt. subsidy</td><td>-184.00</td></tr><tr><td>पिछला बकाया / Arrears</td><td>224.50</td></tr></table>\n\nकुल देय राशि / Net payable: ₹ 642.00 देय तिथि / Due date: 09.01.2027\n\nदेय तिथि के बाद देय राशि ₹ 652.00 होगी। भुगतान एमपी ऑनलाइन, कियोस्क या वितरण केंद्र पर करें।\n\nPichhla bhugtan / last payment: ₹ 410.00, dinank 28.11.2026.\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice",
+   "seconds": 58.37,
+   "prompt_tokens": 2452,
+   "new_tokens": 691
+  }
+ }
+}

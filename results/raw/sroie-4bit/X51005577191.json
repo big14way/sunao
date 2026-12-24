@@ -1,0 +1,15 @@
+{
+ "key": "X51005577191",
+ "answers": {
+  "company": "FY EAGLE ENTERPRISE",
+  "date": "07/12/2017",
+  "address": "NO. 42, JALAN PBS 14/11, TAMAN PERINDUSTRIAN BUKIT SERDANG, 43300 SERI KEMBANGAN, SELANGOR",
+  "total": "10.00"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"FY EAGLE ENTERPRISE\",\n    \"date\": \"07/12/2017\",\n    \"address\": \"NO. 42, JALAN PRS 14/11, TAMAN PERINDUSTRIAN BUKIT SERDANG, 43300 SERI KEMBANGAN, SELANGOR\",\n    \"total\": \"10.00\"\n}\n```",
+  "seconds": 9.67,
+  "prompt_tokens": 2989,
+  "new_tokens": 90
+ }
+}

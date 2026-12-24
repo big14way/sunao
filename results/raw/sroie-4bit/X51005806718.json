@@ -1,0 +1,15 @@
+{
+ "key": "X51005806718",
+ "answers": {
+  "company": "HUGO TRADING SDN BHD",
+  "date": "13/01/2018",
+  "address": "LOT 8&9, KOMPLEKS PASAR BORONG SELANGOR, 43300 SERI KEMBANGAN, SEL",
+  "total": "40.80"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"HUGO TRADING SDN BHD\",\n    \"date\": \"13/01/2018 11:44:30PM\",\n    \"address\": \"LOT 8&9, KOMPLEKS PASAR BORONG SELANGOR, 43300 SERI KEMBANGAN, SEL\",\n    \"total\": \"40.80\"\n}\n```",
+  "seconds": 8.11,
+  "prompt_tokens": 2343,
+  "new_tokens": 87
+ }
+}

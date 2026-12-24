@@ -1,0 +1,24 @@
+{
+ "id": "water-02",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"NAGAR PALIKA PARISHAD DEVGARH\",\n  \"about\": \"Water tax bill for Harpreet Kaur\",\n  \"addressee\": \"Harpreet Kaur\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-16\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 760.0\n}\n```",
+   "seconds": 6.46,
+   "prompt_tokens": 1341,
+   "new_tokens": 94
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"NAGAR PALIKA PARISHAD DEVGARH\",\n  \"about\": \"JAL KAR BILL / WATER TAX BILL\",\n  \"addressee\": \"UPBHOKTA KA NAAM\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-15\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 760.0\n}\n```",
+   "seconds": 9.48,
+   "prompt_tokens": 2785,
+   "new_tokens": 96
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 1.93,
+   "prompt_tokens": 1139,
+   "new_tokens": 12
+  }
+ }
+}

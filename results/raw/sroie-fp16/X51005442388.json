@@ -1,0 +1,15 @@
+{
+ "key": "X51005442388",
+ "answers": {
+  "company": "CONTENTO",
+  "date": "20/03/18",
+  "address": "15, JALAN PERMAS 10/7,PERMAS 81750 MASAI JOHOR",
+  "total": "21.60"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"CONTENTO\",\n    \"date\": \"20/03/18\",\n    \"address\": \"15, JALAN PERMAS 10/7, PERMAS 81750 MASAI JOHOR\",\n    \"total\": \"21.60\"\n}\n```",
+  "seconds": 9.0,
+  "prompt_tokens": 2892,
+  "new_tokens": 63
+ }
+}

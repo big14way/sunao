@@ -1,0 +1,30 @@
+{
+ "id": "kyc-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Suvarna Rekha Bank\",\n  \"about\": \"Periodic update of KYC in your savings account\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-15\",\n  \"time\": null,\n  \"place\": \"Gandhi Chowk Branch, Sehore\",\n  \"amount\": null\n}\n```",
+   "seconds": 12.24,
+   "prompt_tokens": 3172,
+   "new_tokens": 97
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Suvarna Rekha Bank\",\n  \"about\": \"Periodic update of KYC in your savings account\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-15\",\n  \"time\": null,\n  \"place\": \"Gandhi Chowk Branch, Sehore\",\n  \"amount\": null\n}\n```",
+   "seconds": 12.27,
+   "prompt_tokens": 3172,
+   "new_tokens": 97
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.96,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "Gandhi Chowk Branch\nMain Road, Sehore 466 001\nBranch code 0417\n\nSuvarna Rekha Bank\n\nSubject: Periodic update of KYC in your savings account\n\nRef: SRB/0417/KYC/2026/556\n\nDate: 21 December 2026\n\nTo,\nMeenakshi Iyer\n23, Teachers Colony, Near Bus Stand\nSehore 466 001\n\nDear Customer,\n\nSavings Account No. 0417 2010 0038 4471. As per Reserve Bank of India guidelines, the KYC details of your account are due for periodic update. Our earlier letters of 3 October and 14 November 2026 refer.\n\nPlease visit your home branch, Gandhi Chowk Branch, Sehore, and submit a self-attested copy of your identity proof and address proof along with one recent passport-size photograph on or before 15 January 2027.\n\nIf the KYC is not updated by this date, the Bank will be constrained to restrict operations in the account. No charges are payable for KYC update.\n\nPlease ignore this letter if you have already submitted the documents.\n\nYours faithfully,\nBranch Manager\nSuvarna Rekha Bank, Gandhi Chowk Branch\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 26.74,
+   "prompt_tokens": 2839,
+   "new_tokens": 282
+  }
+ }
+}

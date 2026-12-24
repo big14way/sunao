@@ -1,0 +1,30 @@
+{
+ "id": "elec-05",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Sabarmati Urban Power Ltd\",\n  \"about\": \"Electricity bill for December 2026\",\n  \"addressee\": \"Anjali Mehta\",\n  \"action\": \"none\",\n  \"date\": null,\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 0\n}\n```",
+   "seconds": 10.78,
+   "prompt_tokens": 3172,
+   "new_tokens": 78
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Sabarmati Urban Power Ltd\",\n  \"about\": \"Electricity bill for December 2026\",\n  \"addressee\": \"Anjali Mehta\",\n  \"action\": \"none\",\n  \"date\": null,\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 0\n}\n```",
+   "seconds": 10.67,
+   "prompt_tokens": 3172,
+   "new_tokens": 78
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}",
+   "seconds": 5.23,
+   "prompt_tokens": 2970,
+   "new_tokens": 16
+  },
+  "plain": {
+   "text": "<img alt=\"Sabarmati Urban Power Ltd logo\"/>\n\nSabarmati Urban Power Ltd\n\nRegd. Office: Urja Bhavan, Ring Road, Chandanpur 480 001 - Helpline 1912\n\nELECTRICITY BILL / बिजली बिल\n\nBill Month: DEC-2026\n\nConsumer No.: 3104 7120 046\n\nBill Date: 19/12/2026\n\nBill No.: SUP/26-27/0101277\n\nTariff: LT-1 Domestic (rooftop solar, net metering)\n\nName and address\n\nAnjali Mehta\n\nB-204, Parijat Apartments, Lake Road\n\nChandanpur 480 002\n\n<table><tr><th>Reading</th><th>Import units</th><th>Export units</th><th>Net units</th></tr><tr><td>17/11/2026 to 17/12/2026</td><td></td><td>184</td><td>236</td></tr><tr><td></td><td></td><td></td><td>-52</td></tr></table><table><tr><th>Charges</th><th>Amount (₹)</th></tr><tr><td>Energy charges (net units nil)</td><td>0.00</td></tr><tr><td>Fixed charges</td><td>180.00</td></tr><tr><td>Electricity duty</td><td>0.00</td></tr><tr><td>Credit brought forward</td><td>-492.00</td></tr><tr><td>Credit carried forward to next bill</td><td>312.00</td></tr></table>\n\nTotal amount payable: ₹ 0.00\n\nDue date: Not applicable\n\nNo payment is due for this bill. Your credit balance of ₹ 312.00 will be adjusted in the next bill.\n\nLast payment received: ₹ 0.00. This bill is for your information only.\n\nSynthetic test document made for the Sumo evaluation set. Not a real bill.",
+   "seconds": 41.12,
+   "prompt_tokens": 2839,
+   "new_tokens": 456
+  }
+ }
+}

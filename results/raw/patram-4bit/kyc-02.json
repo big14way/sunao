@@ -1,0 +1,24 @@
+{
+ "id": "kyc-02",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Bank of Aravalli\",\n  \"about\": \"KYC update karane ke sambandh mein\",\n  \"addressee\": \"Fatima Sheikh\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-20\",\n  \"time\": null,\n  \"place\": \"Station Road Branch\",\n  \"amount\": null\n}\n```",
+   "seconds": 9.73,
+   "prompt_tokens": 3172,
+   "new_tokens": 86
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Bank of Aravalli\",\n  \"about\": \"KYC update karane ke sambandh mein\",\n  \"addressee\": \"Fatima Sheikh\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-20\",\n  \"time\": null,\n  \"place\": \"Station Road Branch\",\n  \"amount\": null\n}\n```",
+   "seconds": 9.73,
+   "prompt_tokens": 3172,
+   "new_tokens": 86
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.66,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  }
+ }
+}

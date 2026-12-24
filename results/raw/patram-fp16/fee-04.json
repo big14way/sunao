@@ -1,0 +1,30 @@
+{
+ "id": "fee-04",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"SHANTI KUNJ CO-OPERATIVE HOUSING SOCIETY LTD\",\n  \"about\": \"Maintenance bill for the quarter\",\n  \"addressee\": \"Anjali Mehta\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 4500.0\n}\n```",
+   "seconds": 11.97,
+   "prompt_tokens": 3172,
+   "new_tokens": 94
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"SHANTI KUNJ CO-OPERATIVE HOUSING SOCIETY LTD\",\n  \"about\": \"Maintenance bill for the quarter\",\n  \"addressee\": \"Anjali Mehta\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 4500.0\n}\n```",
+   "seconds": 11.93,
+   "prompt_tokens": 3172,
+   "new_tokens": 94
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}",
+   "seconds": 5.23,
+   "prompt_tokens": 2970,
+   "new_tokens": 16
+  },
+  "plain": {
+   "text": "<b>SHANTI KUNJ CO-OPERATIVE HOUSING SOCIETY LTD</b>\n\nREGN. NO. PNA/HSG/4417/2009\nLAKE ROAD, CHANDANPUR 480 002\n\n<b>MAINTENANCE BILL - QUARTER JAN-MAR 2027</b>\n\nBILL NO : SK/26-27/Q4/118\n\nDATE : 20/12/2026\n\nMEMBER\n\nAnjali Mehta\n\nFLAT NO. [p:B-204]\n\n<table><tr><th>PARTICULARS</th><th>RS.</th></tr><tr><td>MAINTENANCE CHARGES</td><td>3,600.00</td></tr><tr><td>SINKING FUND</td><td>450.00</td></tr><tr><td>WATER CHARGES</td><td>300.00</td></tr><tr><td>PARKING (ONE TWO-WHEELER)</td><td>150.00</td></tr><tr><td>ARREARS</td><td>0.00</td></tr><tr><td><b>TOTAL</b></td><td><b>4,500.00</b></td></tr></table>\n\n<b>AMOUNT PAYABLE : RS. 4,500.00</b>\n\n<b>PAY ON OR BEFORE : 10/01/2027</b>\n\nINTEREST AT 18% P.A. WILL BE CHARGED ON DUES AFTER THE ABOVE DATE AS PER BYE-LAW 71. PAY BY CHEQUE IN THE NAME OF THE SOCIETY OR BY BANK TRANSFER. CASH IS NOT ACCEPTED.\n\nHON. SECRETARY\nSHANTI KUNJ CO-OPERATIVE HOUSING SOCIETY LTD\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 37.09,
+   "prompt_tokens": 2839,
+   "new_tokens": 408
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "key": "X51005663309",
+ "answers": {
+  "company": "KOH SENG HARDWARE",
+  "date": "01/02/2018",
+  "address": "NO. 939, BATU LIMA, JALAN IPOH, 51200 KUALA LUMPUR.",
+  "total": "5.30"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"KOH SENG HARDWARE\",\n    \"date\": \"01/02/2018\",\n    \"address\": \"NO. 939, BATU LIMA, JALAN IPOH, 51200 KUALA LUMPUR.\",\n    \"total\": \"5.30\"\n}\n```",
+  "seconds": 9.77,
+  "prompt_tokens": 2989,
+  "new_tokens": 71
+ }
+}

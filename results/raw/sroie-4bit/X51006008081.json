@@ -1,0 +1,15 @@
+{
+ "key": "X51006008081",
+ "answers": {
+  "company": "PRINT EXPERT SDN BHD",
+  "date": "19/03/2018",
+  "address": "NO 18, 20, 22, JALAN BUNGA TANJONG 2/16, 40000 SHAH ALAM, SELANGOR",
+  "total": "226.60"
+ },
+ "call": {
+  "text": "{\"company\": \"PRINT EXPERT SDN BHD\", \"date\": \"19/03/2018\", \"address\": \"NO 18, 20, 22, JALAN BUNGA TANJONG 2/16, 40000 SHAH ALAM, SELANGOR\", \"total\": \"226.60\"}",
+  "seconds": 6.68,
+  "prompt_tokens": 2037,
+  "new_tokens": 73
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "kyc-04",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Suvarna Rekha Bank\",\n  \"about\": \"Nominee and KYC details missing in your account\",\n  \"addressee\": \"Sunita Devi\",\n  \"action\": \"submit\",\n  \"date\": \"2026-12-18\",\n  \"time\": null,\n  \"place\": \"Civil Lines Branch, Sehore\",\n  \"amount\": null\n}",
+   "seconds": 10.67,
+   "prompt_tokens": 2785,
+   "new_tokens": 89
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Suvarna Rekha Bank\",\n  \"about\": \"Nominee and KYC details missing in your account\",\n  \"addressee\": \"Sunita Devi\",\n  \"action\": \"submit\",\n  \"date\": \"2026-12-18\",\n  \"time\": null,\n  \"place\": \"Civil Lines Branch, Sehore\",\n  \"amount\": null\n}",
+   "seconds": 10.65,
+   "prompt_tokens": 2785,
+   "new_tokens": 89
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"address proof\"], \"cut_off\": \"none\"}",
+   "seconds": 4.6,
+   "prompt_tokens": 2583,
+   "new_tokens": 15
+  },
+  "plain": {
+   "text": "Suvarna Rekha Bank\n\nCivil Lines Branch\nCollectorate Road, Sehore 466 001\nBranch code 0422\n\n<b>Subject: Nominee and KYC details missing in your account</b>\n\nRef: SRB/0422/KYC/2026/203\n\nDate: 18 December 2026\n\nTo,\nSunita Devi\nH. No. 42, Gali No. 3, Shastri Nagar\nSehore 466 001\n\nDear Customer,\n\nSavings Account No. 0422 2010 0012 9080. We find that the nomination and your latest address proof are not on our records.\n\nWe request you to visit Civil Lines Branch, Sehore and submit the nomination form (Form DA-1) and a copy of your address proof by 15 January 2027.\n\nAccounts without updated details may be placed under restricted operation. There are no charges for this service.\n\nYours faithfully,\nBranch Manager\nSuvarna Rekha Bank, Civil Lines Branch\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 21.69,
+   "prompt_tokens": 2452,
+   "new_tokens": 237
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "admit-03",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Narmada Valley University\",\n  \"about\": \"Admit card for B.A. III Semester (Private) examination\",\n  \"addressee\": \"Fatima Sheikh\",\n  \"action\": \"none\",\n  \"date\": \"2027-01-12\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": null\n}",
+   "seconds": 9.42,
+   "prompt_tokens": 3172,
+   "new_tokens": 81
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Narmada Valley University\",\n  \"about\": \"Admit card for B.A. III Semester (Private) exam\",\n  \"addressee\": \"Fatima Sheikh\",\n  \"action\": \"none\",\n  \"date\": \"2027-01-12\",\n  \"time\": \"09:15\",\n  \"place\": \"Block C, Government Science College, Narmadapur\",\n  \"amount\": null\n}",
+   "seconds": 10.31,
+   "prompt_tokens": 3172,
+   "new_tokens": 95
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.68,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  }
+ }
+}

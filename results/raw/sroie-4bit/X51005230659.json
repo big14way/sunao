@@ -1,0 +1,15 @@
+{
+ "key": "X51005230659",
+ "answers": {
+  "company": "SWC ENTERPRISE SDN BHD",
+  "date": "08/01/2018",
+  "address": "NO. 5-7, JALAN MAHAGONI 7/1, SEKYSEN 4, BANDAR UTAMA, 44300 BATANG KALI, SELANGOR.",
+  "total": "8.00"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"SWC ENTERPRISE SDN BHD\",\n    \"date\": \"08/01/2018\",\n    \"address\": \"No. 5-7, Jalan Mahagoni 7/1, Sekysen 4, Bandar Utama, 44300 Batang Kali, Selangor.\",\n    \"total\": \"8.00\"\n}\n```",
+  "seconds": 6.04,
+  "prompt_tokens": 1277,
+  "new_tokens": 88
+ }
+}

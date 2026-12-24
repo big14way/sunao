@@ -1,0 +1,30 @@
+{
+ "id": "loan-04",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Sahyadri People's Bank\",\n  \"about\": \"Loan repayment reminder\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-30\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}\n```",
+   "seconds": 8.5,
+   "prompt_tokens": 2013,
+   "new_tokens": 83
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Sahyadri People's Bank\",\n  \"about\": \"Loan repayment reminder\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-30\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}\n```",
+   "seconds": 8.51,
+   "prompt_tokens": 2013,
+   "new_tokens": 83
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [\n    \"Overdue EMI\",\n    \"Cheque return charges\",\n    \"Total to be paid now\",\n    \"Pay on or before\"\n  ],\n  \"cut_off\": \"right\"\n}",
+   "seconds": 5.62,
+   "prompt_tokens": 1811,
+   "new_tokens": 47
+  },
+  "plain": {
+   "text": "<img alt=\"Sahyadri People's Bank logo\"/>\n\nSahyadri People's Bank\n\nVehicle Loans, Regional Office, Wadgaon 412 106\n\nLOAN REPAYMENT REMINDER\n\nLoan A/c No.: VL 5520 3318 042\n\nEMI date: 7th of every month\n\nTo,\nMohammed Irfan\nShop No. 7, Sadar Bazaar\nWadgaon 412 106\n\n<table><tr><th>Month</th><th>EMI (₹)</th></tr><tr><td>October 2026</td><td>2,890.</td></tr><tr><td>November 2026</td><td>2,890.</td></tr><tr><td>December 2026</td><td>2,890.</td></tr></table>\n\nOverdue EMI ₹\n\nCheque return charges ₹\n\nTotal to be paid now ₹\n\nPay on or before 30\n\nPlease keep enough balance in your account or pay at the branch\n\nThis is a computer-generated reminder and does not need a signature.\n\nSynthetic test document made",
+   "seconds": 19.86,
+   "prompt_tokens": 1680,
+   "new_tokens": 244
+  }
+ }
+}

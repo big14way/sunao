@@ -1,0 +1,15 @@
+{
+ "key": "X51005745298",
+ "answers": {
+  "company": "99 SPEED MART S/B",
+  "date": "31-03-18",
+  "address": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1317-TRILLIUM SG BESI",
+  "total": "4.00"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"99 SPEED MART S/B (519537-X)\",\n    \"date\": \"31-03-18\",\n    \"address\": \"LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1317-TRILLIUM SG BESI\",\n    \"total\": \"4.00\"\n}\n```",
+  "seconds": 9.13,
+  "prompt_tokens": 2037,
+  "new_tokens": 89
+ }
+}

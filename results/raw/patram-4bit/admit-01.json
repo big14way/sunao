@@ -1,0 +1,24 @@
+{
+ "id": "admit-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Lokseva Recruitment Board\",\n  \"about\": \"Junior Assistant Examination 2026\",\n  \"addressee\": \"Anjali Mehta\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-17\",\n  \"time\": \"08:30\",\n  \"place\": \"Government Girls Higher Secondary School, Civil Lines, Narmadapur\",\n  \"amount\": null\n}\n```",
+   "seconds": 6.59,
+   "prompt_tokens": 1341,
+   "new_tokens": 97
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Lokseva Recruitment Board\",\n  \"about\": \"Junior Assistant Examination 2026 admit card\",\n  \"addressee\": \"Anjali Mehta\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-17\",\n  \"time\": \"08:30\",\n  \"place\": \"Government Girls Higher Secondary School, Civil Lines, Narmadapur\",\n  \"amount\": null\n}",
+   "seconds": 9.39,
+   "prompt_tokens": 2785,
+   "new_tokens": 95
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 1.93,
+   "prompt_tokens": 1139,
+   "new_tokens": 12
+  }
+ }
+}

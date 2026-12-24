@@ -1,0 +1,15 @@
+{
+ "key": "X51005719903",
+ "answers": {
+  "company": "GERBANG ALAF RESTAURANTS SDN BHD",
+  "date": "11/03/2018",
+  "address": "LEVEL 6, BANGUNAN TH, DAMANSARA UPTOWN3 NO.3, JALAN SS21/39,47400 PETALING JAYA SELANGOR",
+  "total": "8.50"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"Gerbang Alaf Restaurants Sdn Bhd\",\n    \"date\": \"11/03/2018\",\n    \"address\": \"Level 6, Bangunan TH, Damansara Uptown3 No.3, Jalan SS21/39,47400 Petaling Jaya Selangor\",\n    \"total\": \"8.50\"\n}\n```",
+  "seconds": 9.09,
+  "prompt_tokens": 2892,
+  "new_tokens": 84
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "key": "X51005433543",
+ "answers": {
+  "company": "UNIHAKKA INTERNATIONAL SDN BHD",
+  "date": "13 MAR 2018",
+  "address": "12, JALAN TAMPOI 7/4,KAWASAN PERINDUSTRIAN TAMPOI,81200 JOHOR BAHRU,JOHOR",
+  "total": "$8.20"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"UNIHAKKA INTERNATIONAL SDN BHD\",\n    \"date\": \"13 Mar 2018 18:35\",\n    \"address\": \"12, Jalan Tampoi 7/4,Kawasan Perindustrian Tampoi,81200 Johor Bahru,Johor\",\n    \"total\": \"$8.20\"\n}\n```",
+  "seconds": 10.61,
+  "prompt_tokens": 2892,
+  "new_tokens": 83
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "disc-02",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"KAVERI GRID ELECTRICITY SUPPLY CO.\",\n  \"about\": \"Final notice of arrears\",\n  \"addressee\": \"Joseph D'Souza\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-31\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 12480\n}",
+   "seconds": 8.65,
+   "prompt_tokens": 2785,
+   "new_tokens": 83
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"KAVERI GRID ELECTRICITY SUPPLY CO.\",\n  \"about\": \"Arrears notice\",\n  \"addressee\": \"Joseph D'Souza\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-31\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 12480\n}",
+   "seconds": 8.49,
+   "prompt_tokens": 2785,
+   "new_tokens": 81
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.11,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  }
+ }
+}

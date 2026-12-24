@@ -1,0 +1,30 @@
+{
+ "id": "elec-02",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"KAVERI GRID ELECTRICITY SUPPLY CO.\",\n  \"about\": \"L.T. BILL FOR DECEMBER 2026\",\n  \"addressee\": \"Lakshmi Narayanan\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-11\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 3427.0\n}\n```",
+   "seconds": 11.79,
+   "prompt_tokens": 3172,
+   "new_tokens": 96
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"KAVERI GRID ELECTRICITY SUPPLY CO.\",\n  \"about\": \"L.T. BILL FOR DECEMBER 2026\",\n  \"addressee\": \"Lakshmi Narayanan\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-11\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 3427.0\n}\n```",
+   "seconds": 11.86,
+   "prompt_tokens": 3172,
+   "new_tokens": 96
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.73,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "-----\n<b>KAVERI GRID ELECTRICITY SUPPLY CO.</b>\n\nSub-Division 4, Fort Road, Tirumalpet\n\nBILL CUM RECEIPT\n\n-----\n<b>L.T. BILL FOR DECEMBER 2026</b>\n\nR.R. NO : TPL 20917      ACCOUNT ID : 6620418853\nTARIFF : LT-2(a)      BILL NO : 418822079\nRDG DT : 14-DEC-2026      BILL DT : 15-DEC-2026\n\nNAME AND ADDRESS\nLakshmi Narayanan\nNo. 18, 2nd Cross, Temple Street\nTirumalpet 571 104\n\n<table><tr><th>PARTICULARS</th><th>AMOUNT RS.</th></tr><tr><td>FIXED CHARGES</td><td>210.00</td></tr><tr><td>ENERGY CHARGES PREV RDG 20114 PRES RDG 20561 UNITS 447</td><td>2,905.50</td></tr><tr><td>FUEL COST ADJ</td><td>134.10</td></tr><tr><td>TAX</td><td>261.50</td></tr><tr><td>BILL AMOUNT</td><td>3,511.10</td></tr><tr><td>CREDIT / ADJUSTMENT</td><td>-84.10</td></tr></table><table><tr><td><b>NET AMT PAYABLE</b></td><td><b>: RS. 3,427.00</b></td></tr><tr><td><b>DUE DT</b></td><td><b>: 11-JAN-2027</b></td></tr><tr><td><b>AMT AFTER DUE DT</b></td><td><b>: RS. 3,478.00</b></td></tr></table>\n\nDISCONNECTION AFTER 26-JAN-2027 IF UNPAID. PREVIOUS BILL RS. 2,960.00 PAID ON 09-DEC-2026.\n\nPAY ONLINE OR AT ANY KAVERI GRID CASH COUNTER. KEEP THIS BILL FOR YOUR RECORDS.\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 45.38,
+   "prompt_tokens": 2839,
+   "new_tokens": 508
+  }
+ }
+}

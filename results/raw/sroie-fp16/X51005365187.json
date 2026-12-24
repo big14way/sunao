@@ -1,0 +1,15 @@
+{
+ "key": "X51005365187",
+ "answers": {
+  "company": "F&P PHARMACY",
+  "date": "02/03/2018",
+  "address": "NO.20. GROUND FLOOR, JALAN BS 10/6 TAMAN BUKIT SERDANG, SEKSYEN 10, 43300 SERI KEMBANGAN. SELANGOR DARUL EHSAN",
+  "total": "31.90"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"F&P PHARMACY\",\n    \"date\": \"02/03/2018\",\n    \"address\": \"NO.20, GROUND FLOOR, JALAN BS 10/6 TAMAN BUKIT SERDANG, SEKSYEN 10, 43300 SERI KEMBANGAN, SELANGOR DARUL EHSAN\",\n    \"total\": \"31.90\"\n}\n```",
+  "seconds": 11.15,
+  "prompt_tokens": 2683,
+  "new_tokens": 97
+ }
+}

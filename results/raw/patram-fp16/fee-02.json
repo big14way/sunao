@@ -1,0 +1,30 @@
+{
+ "id": "fee-02",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Suraksha Kavach Life Insurance\",\n  \"about\": \"Premium due notice\",\n  \"addressee\": \"Lakshmi Narayanan\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-28\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 12638.0\n}\n```",
+   "seconds": 10.43,
+   "prompt_tokens": 2785,
+   "new_tokens": 86
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Suraksha Kavach Life Insurance\",\n  \"about\": \"Premium due notice\",\n  \"addressee\": \"Lakshmi Narayanan\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-28\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 12638.0\n}\n```",
+   "seconds": 10.42,
+   "prompt_tokens": 2785,
+   "new_tokens": 86
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.37,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<img alt=\"Suraksha Kavach Life Insurance logo\"/>\n\nSuraksha Kavach Life Insurance\n\nPolicy Servicing, 4th Floor, Trade Centre, Chandanpur 480 001\n\nPREMIUM DUE NOTICE\n\nNotice date: 20/12/2026\n\nPolicy No.: SK 5510 8842 17\n\nSum assured: ₹ 3,00,000\n\nPolicy start: 28/01/2019\n\nPlan: Jeevan Suraksha Endowment (20 years)\n\nMode: Yearly\n\nAgent code: CHP-00418\n\nTo,\nLakshmi Narayanan\nNo. 18, 2nd Cross, Temple Street\nChandanpur 480 004\n\n<table><tr><th>Particulars</th><th>Amount (₹)</th></tr><tr><td>Premium</td><td>12,094.00</td></tr><tr><td>GST @ 4.5%</td><td>544.00</td></tr><tr><td>Late fee</td><td>0.00</td></tr><tr><td>Total premium payable</td><td>12,638.00</td></tr></table>\n\nPremium payable: ₹ 12,638.00 Due date: 28/01/2027\n\nDays of grace: 30. If the premium is not paid by the end of the grace period on 27/02/2027, the policy will lapse and the life cover will stop.\n\nPay at any branch, through your agent or online. Please quote the policy number. Ignore this notice if the premium is already paid.\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice",
+   "seconds": 32.04,
+   "prompt_tokens": 2452,
+   "new_tokens": 367
+  }
+ }
+}

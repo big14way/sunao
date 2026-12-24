@@ -1,0 +1,15 @@
+{
+ "key": "X51005568895",
+ "answers": {
+  "company": "VIVOPAC MARKETING SDN BHD",
+  "date": "13/09/2017",
+  "address": "14 JALAN MANIS 4 TAMAN SEGAR 56100 KL",
+  "total": "52.45"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"VIVOPAC MARKETING SDN BHD (1070687-M)\",\n    \"date\": \"13/09/2017 01:13:09 PM\",\n    \"address\": \"14 JALAN MANIS 4 TAMAN SEGAR 56100 KL\",\n    \"total\": \"52.45\"\n}\n```",
+  "seconds": 10.37,
+  "prompt_tokens": 2989,
+  "new_tokens": 78
+ }
+}

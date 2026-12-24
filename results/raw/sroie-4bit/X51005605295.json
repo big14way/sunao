@@ -1,0 +1,15 @@
+{
+ "key": "X51005605295",
+ "answers": {
+  "company": "ECONSAVE CASH & CARRY (FC) S/B",
+  "date": "22/03/18",
+  "address": "LOT GO1, KL FESTIVAL CITY, NO. 67 JIN IBU KOTA TMN DANAU KOTA, KL",
+  "total": "5.15"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"ECONSAVE\",\n    \"date\": \"22/03/18\",\n    \"address\": \"Lot G01, KL Festival City, No. 67 Jln Ibu Kota Tnn Danau Kota, KL\",\n    \"total\": \"5.20\"\n}\n```",
+  "seconds": 5.35,
+  "prompt_tokens": 1517,
+  "new_tokens": 66
+ }
+}

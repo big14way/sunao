@@ -1,0 +1,15 @@
+{
+ "key": "X51005749904",
+ "answers": {
+  "company": "SWC ENTERPRISE SDN BHD",
+  "date": "06/03/2018",
+  "address": "28-G, GROUND FLOOR, JALAN DINAR A U3/A, TMN SUBANG PERDANA, 40150 SHAN ALAM, SELANGOR.",
+  "total": "4.00"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"SWC ENTERPRISE SDN BHD\",\n    \"date\": \"06/03/2018\",\n    \"address\": \"28-G, Ground Floor, Jalan Dinar A U3/A, Tmn Subang Perdana, 40150 Shah Alam, Selangor.\",\n    \"total\": \"4.00\"\n}\n```",
+  "seconds": 9.1,
+  "prompt_tokens": 2343,
+  "new_tokens": 80
+ }
+}

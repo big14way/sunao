@@ -1,0 +1,30 @@
+{
+ "id": "water-03",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Chandanpur Jal Board\",\n  \"about\": \"Water and Sewerage Bill\",\n  \"addressee\": \"Bhaskar Rao\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-11\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 940.0\n}",
+   "seconds": 9.86,
+   "prompt_tokens": 2785,
+   "new_tokens": 79
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Chandanpur Jal Board\",\n  \"about\": \"Water and Sewerage Bill\",\n  \"addressee\": \"Bhaskar Rao\",\n  \"action\": \"pay\",\n  \"date\": \"2026-11-12\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 940.0\n}",
+   "seconds": 9.83,
+   "prompt_tokens": 2785,
+   "new_tokens": 79
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"Due date\"], \"cut_off\": \"none\"}",
+   "seconds": 4.6,
+   "prompt_tokens": 2583,
+   "new_tokens": 15
+  },
+  "plain": {
+   "text": "<img alt=\"Chandanpur Jal Board logo\"/>\n\nChandanpur Jal Board\n\nZone 4 Office, Ring Road, Chandanpur 480 006 · Complaints 1916\n\nWATER AND SEWERAGE BILL\n\nPeriod: 01/10/2026 to 30/11/2026\n\nConnection No. (K. No.): CJB-4-0120877\n\nBill Date: 11/12/2026\n\nBill No.: 26110231190\n\nCategory: Domestic, 15 mm\n\nTo,\nBhaskar Rao\nPlot 61, Sector 9, Vidya Nagar\nChandanpur 480 006\n\n<table><tr><th>Meter reading</th><th>Previous</th><th>Present</th><th>Consumption (kL)</th></tr><tr><td>Reading</td><td>884</td><td>931</td><td>47</td></tr><tr><th>Charges</th><th colspan=\"3\">Amount (₹)</th></tr><tr><td>Water charges</td><td colspan=\"3\">423.00</td></tr><tr><td>Sewerage charges (30%)</td><td colspan=\"3\">126.90</td></tr><tr><td>Service charge</td><td colspan=\"3\">60.00</td></tr><tr><td>Meter rent</td><td colspan=\"3\">20.00</td></tr><tr><td>Arrears</td><td colspan=\"3\">310.00</td></tr><tr><td>Rounding</td><td colspan=\"3\">0.10</td></tr></table>\n\nAmount payable: ₹ 940.00 Due date: 12/12/2026\n\nA late fee of 5% is added to bills paid after the due date.\n\nPay at Jal Board counters, e-Mitra kiosks or online. Previous bill of ₹ 310.00 is unpaid.\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 38.16,
+   "prompt_tokens": 2452,
+   "new_tokens": 443
+  }
+ }
+}

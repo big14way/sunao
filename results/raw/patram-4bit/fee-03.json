@@ -1,0 +1,24 @@
+{
+ "id": "fee-03",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Tarang Broadband Pvt Ltd\",\n  \"about\": \"Tax invoice for monthly plan charges\",\n  \"addressee\": \"Joseph D'Souza\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-03\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 823.64\n}",
+   "seconds": 9.34,
+   "prompt_tokens": 3172,
+   "new_tokens": 80
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Tarang Broadband Pvt Ltd\",\n  \"about\": \"Tax invoice for monthly plan charges\",\n  \"addressee\": \"Joseph D'Souza\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-03\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 823.64\n}",
+   "seconds": 9.33,
+   "prompt_tokens": 3172,
+   "new_tokens": 80
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.68,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  }
+ }
+}

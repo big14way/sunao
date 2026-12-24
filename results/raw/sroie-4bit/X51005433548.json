@@ -1,0 +1,15 @@
+{
+ "key": "X51005433548",
+ "answers": {
+  "company": "PASAR MINI JIN SENG",
+  "date": "03/03/18",
+  "address": "379, JALAN PERMAS SATU, BANDAR BARU PERMAS JAYA 81750 PLENTONG, JOHOR.",
+  "total": "33.80"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"PASAR MINI JIN SENG\",\n    \"date\": \"03/03/18\",\n    \"address\": \"379, JALAN PERMAS SATU, BANDAR BARU PERMAS JAYA B1750 PLENTONG, JOHOR.\",\n    \"total\": \"33.80\"\n}\n```",
+  "seconds": 8.81,
+  "prompt_tokens": 2892,
+  "new_tokens": 79
+ }
+}

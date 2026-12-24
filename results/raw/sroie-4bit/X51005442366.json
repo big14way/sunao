@@ -1,0 +1,15 @@
+{
+ "key": "X51005442366",
+ "answers": {
+  "company": "TRIPLE SIX POINT ENTERPRISE 666",
+  "date": "22-03-2018",
+  "address": "NO 14& 16 JALAN PERMAS 4/3 BANDAR BARU PERMAS JAY",
+  "total": "22.60"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"Triple Six Point Enterprise 666\",\n    \"date\": \"22-03-2018 04:01:20 PM\",\n    \"address\": \"No 14&16 Jalan Permas 4/3 Bandar Baru Permas Jayi\",\n    \"total\": \"22.60\"\n}\n```",
+  "seconds": 8.48,
+  "prompt_tokens": 2892,
+  "new_tokens": 74
+ }
+}

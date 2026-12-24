@@ -1,0 +1,30 @@
+{
+ "id": "elec-04",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Doab Power Distribution Ltd\",\n  \"about\": \"Electricity bill for the billing period\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-17\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 2215.0\n}",
+   "seconds": 9.88,
+   "prompt_tokens": 2785,
+   "new_tokens": 81
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Doab Power Distribution Ltd\",\n  \"about\": \"Electricity bill for the billing period\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-17\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 2215.0\n}",
+   "seconds": 9.91,
+   "prompt_tokens": 2785,
+   "new_tokens": 81
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"due date\"], \"cut_off\": \"none\"}",
+   "seconds": 4.51,
+   "prompt_tokens": 2583,
+   "new_tokens": 15
+  },
+  "plain": {
+   "text": "<img alt=\"Doab Power Distribution Ltd logo\"/>\n\nDoab Power Distribution Ltd\n\nElectricity Distribution Division II, Kotwali Road, Rampur Kalan\n\nELECTRICITY BILL\n\nBilling period: 16/11/2026 to 15/12/2026\n\nAccount No.: 4470 2281 9035\n\nBill No.: DP2612-557190\n\nBill Date: 17/12/2026\n\nBook No.: RK-118\n\nTo,\nMohammed Irfan\nShop No. 7, Sadar Bazaar\nRampur Kalan 244 901\n\n<table><tr><th>Description</th><th>Amount (₹)</th></tr><tr><td>Energy charges (312 units)</td><td>1,872.00</td></tr><tr><td>Fixed / demand charges</td><td>220.00</td></tr><tr><td>Electricity duty</td><td>104.60</td></tr><tr><td>Arrears</td><td>0.00</td></tr><tr><td>Security deposit interest</td><td>-18.40</td></tr><tr><td>Late payment surcharge</td><td>36.80</td></tr></table>\n\nNet amount payable: ₹ 2,215.00\n\nPay by (due date) 17/12/2026\n\nIf the bill is not paid by the due date a surcharge of 1.25% per month will be added.\n\nLast payment: ₹ 1,990.00 received on 05/12/2026. Pay at the division cash counter or online.\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 32.57,
+   "prompt_tokens": 2452,
+   "new_tokens": 373
+  }
+ }
+}

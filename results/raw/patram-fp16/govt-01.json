@@ -1,0 +1,30 @@
+{
+ "id": "govt-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Office of the Tehsildar, Rampur Kalan\",\n  \"about\": \"Notice of hearing for mutation of agricultural land\",\n  \"addressee\": \"Harpreet Kaur\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-11\",\n  \"time\": \"11:00\",\n  \"place\": \"Court Room No. 2, Tehsil Office, Rampur Kalan\",\n  \"amount\": null\n}\n```",
+   "seconds": 8.97,
+   "prompt_tokens": 1341,
+   "new_tokens": 107
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Office of the Tehsildar, Rampur Kalan\",\n  \"about\": \"Mutation of agricultural land\",\n  \"addressee\": \"Harpreet Kaur\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-11\",\n  \"time\": \"11:00\",\n  \"place\": \"Court Room No. 2, Tehsil Office, Rampur Kalan\",\n  \"amount\": null\n}\n```",
+   "seconds": 11.84,
+   "prompt_tokens": 2785,
+   "new_tokens": 103
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}\n```",
+   "seconds": 2.58,
+   "prompt_tokens": 1139,
+   "new_tokens": 20
+  },
+  "plain": {
+   "text": "<img alt=\"Logo of the Tehsildar, Rampur Kalan, featuring a stylized 'त' inside a circle.\"/>\n\nOffice of the Tehsildar, Rampur Kalan\n\nकार्यालय तहसीलदार, रामपुर कलान\nDistrict Moradnagar\n\n<u>NOTICE OF HEARING / सुनावाई की सूचना</u>\n\nCase No. 0418/A-6/2026-27\n\nDate: 19.12.2026\n\nTo,\nHarpreet Kaur\nHouse No. 233, Guru Nanak Colony\nRampur Kalan 244 901\n\nSubject: Mutation of agricultural land, Khasra No. 412/2, Village Rampur Kalan, in the matter of Harpreet Kaur versus Baldev Singh and others.\n\nWhereas an application for mutation in the above case has been presented in this court, you are hereby informed that the case is fixed for hearing on 11/01/2027 at 11:00 AM in Court Room No. 2, Tehsil Office, Rampur Kalan.\n\nYou are required to be present in person or through an authorised representative with the original sale deed, the latest Khatauni and your identity proof.\n\nनिवार्त तिथि को उपस्थित न होने पर प्रकरण में एकपय्यक्षीय कार्यवाही की जाएगी।\n\nIf you fail to appear on the date fixed, the case will be heard and decided ex parte.\n\nSeal of the Court\nTehsildar\nRampur Kalan\n\nSynthetic not document made for the form evaluation set, but a real notice",
+   "seconds": 29.95,
+   "prompt_tokens": 1008,
+   "new_tokens": 416
+  }
+ }
+}

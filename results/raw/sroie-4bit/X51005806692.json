@@ -1,0 +1,15 @@
+{
+ "key": "X51005806692",
+ "answers": {
+  "company": "GREAT ZONE HOUSEHOLD CENTRE SDN BHD",
+  "date": "18/02/2018",
+  "address": "60 & 62. JALAN CIKU, 86000,KLUANG",
+  "total": "367.30"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"GREAT ZONE HOUSEHOLD CENTRE SDN BHD (801049-U)\",\n    \"date\": \"18/02/2018 06:08:59 PM\",\n    \"address\": \"60 & 62. Jalan Ciku, 86000,KLUANG\",\n    \"total\": \"367.30\"\n}\n```",
+  "seconds": 9.03,
+  "prompt_tokens": 2989,
+  "new_tokens": 80
+ }
+}

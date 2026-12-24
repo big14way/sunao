@@ -1,0 +1,30 @@
+{
+ "id": "fee-03",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Tarang Broadband Pvt Ltd\",\n  \"about\": \"Tax invoice for broadband service\",\n  \"addressee\": \"Joseph D'Souza\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-03\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 823.64\n}\n```",
+   "seconds": 11.09,
+   "prompt_tokens": 3172,
+   "new_tokens": 83
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Tarang Broadband Pvt Ltd\",\n  \"about\": \"Tax invoice for broadband service\",\n  \"addressee\": \"Joseph D'Souza\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-03\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 823.64\n}\n```",
+   "seconds": 11.04,
+   "prompt_tokens": 3172,
+   "new_tokens": 83
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.91,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<img alt=\"Tarang Broadband Pvt Ltd logo\"/>\n\nTarang Broadband Pvt Ltd\n\nCustomer care 1800 555 0199 • care@tarang.example\n\nTAX INVOICE\n\nInvoice date: 18/12/2026\n\nAccount ID: TBB10447193\nPlan: Fibre 100 Mbps Unlimited\nRegistered mobile: 55502 71188\n\nInvoice No.: TB/2612/0098871\nBilling period: 18/12/2026 to 17/01/2027\nGSTIN: 23AAAAA0000A1Z5\n\nTo,\nJoseph D'Souza\nHouse No. 9, Mission Compound, Lake Road\nChandanpur 480 002\n\n<table><tr><th>Description</th><th>Amount (₹)</th></tr><tr><td>Monthly plan charges</td><td></td></tr><tr><td>CGST 9%</td><td>699.00</td></tr><tr><td>SGST 9%</td><td>62.91</td></tr><tr><td>Previous balance</td><td>62.91</td></tr><tr><td>Adjustment</td><td>0.00</td></tr><tr><td></td><td>-1.18</td></tr></table>\n\nAmount due: ₹ 823.64 Pay by: 03/01/2027\n\nServices are suspended if the invoice is unpaid 7 days after the pay-by date. A reactivation fee of ₹ 100.00 applies.\n\nPay on the Tarang app, by UPI to the ID printed on your welcome letter, or at partner stores.\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 34.47,
+   "prompt_tokens": 2839,
+   "new_tokens": 376
+  }
+ }
+}

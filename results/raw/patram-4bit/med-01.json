@@ -1,0 +1,24 @@
+{
+ "id": "med-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Jeevan Jyoti Medical Store\",\n  \"about\": \"Cash memo for medical store purchase\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-21\",\n  \"time\": \"18:42\",\n  \"place\": null,\n  \"amount\": 486.00\n}\n```",
+   "seconds": 9.08,
+   "prompt_tokens": 2785,
+   "new_tokens": 90
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Jeevan Jyoti Medical Store\",\n  \"about\": \"Cash memo for medicines and strips\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-21\",\n  \"time\": \"18:42\",\n  \"place\": null,\n  \"amount\": 486.00\n}\n```",
+   "seconds": 9.08,
+   "prompt_tokens": 2785,
+   "new_tokens": 90
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.12,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  }
+ }
+}

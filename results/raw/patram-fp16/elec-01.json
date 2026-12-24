@@ -1,0 +1,30 @@
+{
+ "id": "elec-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Sabarmati Urban Power Ltd\",\n  \"about\": \"Electricity bill for December 2026\",\n  \"addressee\": \"Sunita Devi\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-05\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 1840.0\n}\n```",
+   "seconds": 13.08,
+   "prompt_tokens": 2785,
+   "new_tokens": 87
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Sabarmati Urban Power Ltd\",\n  \"about\": \"Electricity bill for December 2026\",\n  \"addressee\": \"Sunita Devi\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-05\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 1840.0\n}\n```",
+   "seconds": 9.95,
+   "prompt_tokens": 2785,
+   "new_tokens": 87
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 3.89,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<img alt=\"Sabarmati Urban Power Ltd logo\"/>\n\nSabarmati Urban Power Ltd\n\nRegd. Office: Urja Bhavan, Ring Road, Chandanpur 480 001 · Helpline 1912\n\nELECTRICITY BILL / बिजली बिल\n\nBill Month: DEC-2026\n\nConsumer No. / उपभोक्ता क्रमांक: 3104 5567 218\n\nBill Date / बिल दिनांक: 18/12/2026\n\nMeter No.: MX-447193\n\nBill No.: SUP/26-27/0098841\n\nTariff: LT-1 Domestic\n\nSanctioned Load: 2 kW\n\nName and address / नाम और पता\n\nSunita Devi\n\nH. No. 42, Gali No. 3, Shastri Nagar\n\nChandanpur 480 004\n\nMobile: 55501 23467\n\n<table><tr><th>Reading</th><th>Previous (17/11/2026)</th><th>Present (17/12/2026)</th><th>Units</th></tr><tr><td>kWh</td><td>8,412</td><td>8,638</td><td>226</td></tr><tr><th colspan=\"3\">Charges</th><th>Amount (₹)</th></tr><tr><td>Energy charges (226 units)</td><td></td><td></td><td>1,243.00</td></tr><tr><td>Fixed charges</td><td></td><td></td><td>180.00</td></tr><tr><td>Electricity duty</td><td></td><td></td><td>149.16</td></tr><tr><td>Fuel adjustment</td><td></td><td></td><td>40.24</td></tr><tr><td>Current bill</td><td></td><td></td><td>1,612.40</td></tr><tr><td>Arrears from last bill</td><td></td><td></td><td>228.00</td></tr><tr><td>Rounding</td><td></td><td></td><td>-0.40</td></tr></table>\n\nTotal amount payable / कुल देय राशि: ₹ 1,840.00\n\nDue date / देय तिथि: 05/01/2027\n\nAmount payable after due date: ₹ 1,865.00 (includes late payment surcharge of ₹ 25.00).\n\nकृपया देय तिथि से पहले भुगतान करें। समय पर भुगतान न करने पर कनेक्शन काटा जा सकता है।\n\nLast payment received: ₹ 1,455.00 on 02/12/2026. Pay at any collection centre, by UPI or on the Sabarmati Urban Power app.\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 60.97,
+   "prompt_tokens": 2452,
+   "new_tokens": 730
+  }
+ }
+}

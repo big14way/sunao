@@ -1,0 +1,15 @@
+{
+ "key": "X51005568885",
+ "answers": {
+  "company": "EVERGREEN LIGHT SDN BHD",
+  "date": "10/07/2017",
+  "address": "NO.7-1, JALAN PUTERI 7/11, BANDAR PUTERI, 47100 PUCHONG, BELANGOR",
+  "total": "56.00"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"EVERGREEN LIGHT SDN BHD\",\n    \"date\": \"10/07/2017\",\n    \"address\": \"NO.7-1, JALAN PUTERI 7/11, BANDAR PUTERI, 47100 PUCHONG, SELANGOR\",\n    \"total\": \"56.00\"\n}\n```",
+  "seconds": 8.39,
+  "prompt_tokens": 2683,
+  "new_tokens": 81
+ }
+}

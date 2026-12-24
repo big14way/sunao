@@ -1,0 +1,24 @@
+{
+ "id": "loan-04",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Sahyadri People's Bank\",\n  \"about\": \"Loan repayment reminder\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-30\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 6.86,
+   "prompt_tokens": 2013,
+   "new_tokens": 79
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Sahyadri People's Bank\",\n  \"about\": \"Loan repayment reminder\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-30\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 6.88,
+   "prompt_tokens": 2013,
+   "new_tokens": 79
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [\n    \"Overdue EMI\",\n    \"Cheque return charges\",\n    \"Total to be paid now\",\n    \"Pay on or before\"\n  ],\n  \"cut_off\": \"right\"\n}",
+   "seconds": 4.88,
+   "prompt_tokens": 1811,
+   "new_tokens": 47
+  }
+ }
+}

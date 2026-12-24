@@ -1,0 +1,24 @@
+{
+ "id": "info-03",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"District Social Welfare Office, Narmadapur\",\n  \"about\": \"Sanction of scholarship for students with disabilities 2026-27\",\n  \"addressee\": \"Fatima Sheikh\",\n  \"action\": \"none\",\n  \"date\": \"2026-12-21\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": null\n}\n```",
+   "seconds": 6.18,
+   "prompt_tokens": 1341,
+   "new_tokens": 89
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"District Social Welfare Office, Narmadapur\",\n  \"about\": \"Sanction of scholarship for students with disabilities\",\n  \"addressee\": \"Fatima Sheikh\",\n  \"action\": \"none\",\n  \"date\": \"2026-12-21\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 0\n}",
+   "seconds": 8.52,
+   "prompt_tokens": 2785,
+   "new_tokens": 81
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 1.93,
+   "prompt_tokens": 1139,
+   "new_tokens": 12
+  }
+ }
+}

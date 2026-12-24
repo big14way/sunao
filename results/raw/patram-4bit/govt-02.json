@@ -1,0 +1,24 @@
+{
+ "id": "govt-02",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"District Disability Rehabilitation Centre, Sehore\",\n  \"about\": \"Disability assessment call letter\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-13\",\n  \"time\": \"10:00\",\n  \"place\": \"Room No. 5, Eye Department, District Hospital, Sehore\",\n  \"amount\": null\n}",
+   "seconds": 9.54,
+   "prompt_tokens": 2785,
+   "new_tokens": 97
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"District Disability Rehabilitation Centre, Sehore\",\n  \"about\": \"Disability assessment call letter\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-13\",\n  \"time\": \"10:00\",\n  \"place\": \"Room No. 5, Eye Department, District Hospital, Sehore\",\n  \"amount\": null\n}",
+   "seconds": 9.53,
+   "prompt_tokens": 2785,
+   "new_tokens": 97
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.15,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  }
+ }
+}

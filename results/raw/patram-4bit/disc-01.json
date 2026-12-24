@@ -1,0 +1,24 @@
+{
+ "id": "disc-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Doab Power Distribution Ltd\",\n  \"about\": \"Notice of disconnection for non-payment of electricity dues\",\n  \"addressee\": \"Harpreet Kaur\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-08\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 4310\n}\n```",
+   "seconds": 6.05,
+   "prompt_tokens": 1341,
+   "new_tokens": 86
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Doab Power Distribution Ltd\",\n  \"about\": \"Notice of disconnection for non-payment of electricity dues\",\n  \"addressee\": \"Harpreet Kaur\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-08\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 4310\n}\n```",
+   "seconds": 8.9,
+   "prompt_tokens": 2785,
+   "new_tokens": 86
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 1.93,
+   "prompt_tokens": 1139,
+   "new_tokens": 12
+  }
+ }
+}

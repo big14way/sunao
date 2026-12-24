@@ -1,0 +1,15 @@
+{
+ "key": "X51005663307",
+ "answers": {
+  "company": "LA STATIONERY SDN BHD",
+  "date": "09/02/2018",
+  "address": "NO.8, JALAN 46/26, TAMAN SRI RAMPAI, 53300 KUALA LUMPUR.",
+  "total": "56.80"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"LA STATIONERY SDN BHD (640899-P)\",\n    \"date\": \"09/02/2018 09:21:19 AM\",\n    \"address\": \"NO.8, JALAN 46/26, TAMAN SRI RAMPAL, 53300 KUALA LUMPUR.\",\n    \"total\": \"56.80\"\n}\n```",
+  "seconds": 11.16,
+  "prompt_tokens": 2989,
+  "new_tokens": 88
+ }
+}

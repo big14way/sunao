@@ -1,0 +1,30 @@
+{
+ "id": "govt-05",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Suraksha Kavach Life Insurance\",\n  \"about\": \"Documents required to process hospitalisation claim\",\n  \"addressee\": \"Bhaskar Rao\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-09\",\n  \"time\": null,\n  \"place\": \"Claims Department, 4th Floor, Trade Centre, Chandanpur\",\n  \"amount\": 62300.00\n}\n```",
+   "seconds": 12.64,
+   "prompt_tokens": 3172,
+   "new_tokens": 102
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Suraksha Kavach Life Insurance\",\n  \"about\": \"Documents required to process your hospitalisation claim\",\n  \"addressee\": \"Bhaskar Rao\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-09\",\n  \"time\": null,\n  \"place\": \"Claims Department, 4th Floor, Trade Centre, Chandanpur\",\n  \"amount\": 62300.00\n}\n```",
+   "seconds": 12.69,
+   "prompt_tokens": 3172,
+   "new_tokens": 103
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.93,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "Claims Department\n4th Floor, Trade Centre, Chandanpur 480 001\n\nSuraksha Kavach Life Insurance\n\n<b>Subject: Documents required to process your hospitalisation claim</b>\n\nClaim No.: HC/2026/CHP/118204\n\nPolicy No.: SK 7741 2290 05\n\nDate: 25 December 2026\n\nTo,\nBhaskar Rao\nPlot 61, Sector 9, Vidya Nagar\nChandanpur 480 006\n\nDear Mr. Rao,\n\nWe have received your claim for hospitalisation from 02/12/2026 to 06/12/2026. The claimed amount is ₹ 62,300.00. To process the claim we need the following documents, which were not enclosed:\n\n1. Discharge summary in original, signed by the treating doctor\n2. Final hospital bill with break-up and payment receipt\n3. Cancelled cheque of the policyholder's bank account\n\nPlease submit these documents within 15 days of this letter, that is by 9 January 2027, at our Claims Department, 4th Floor, Trade Centre, Chandanpur, or send them by registered post to the same address.\n\nIf the documents are not received by this date, the claim will be closed as 'documents not submitted'. A closed claim can be re-opened on request within 90 days.\n\nYours sincerely,\nManager, Claims\nSuraksha Kavach Life Insurance\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 30.11,
+   "prompt_tokens": 2839,
+   "new_tokens": 323
+  }
+ }
+}

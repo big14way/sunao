@@ -1,0 +1,15 @@
+{
+ "key": "X51005763999",
+ "answers": {
+  "company": "SEGI CASH & CARRY SDN. BHD.",
+  "date": "06 JAN 2018",
+  "address": "PT17920 SEK U9, SHAH ALAM",
+  "total": "674.00"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"Segi Cash & Carry Sdn. Bhd.\",\n    \"date\": \"06 Jan 2018 05:21pm\",\n    \"address\": \"Pt17920 Sek U9, Shah Alam\",\n    \"total\": \"674.00\"\n}\n```",
+  "seconds": 9.11,
+  "prompt_tokens": 2989,
+  "new_tokens": 63
+ }
+}

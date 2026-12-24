@@ -1,0 +1,15 @@
+{
+ "key": "X51005724552",
+ "answers": {
+  "company": "KEDAI PAPAN YEW CHUAN",
+  "date": "21/03/2018",
+  "address": "LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.",
+  "total": "68.90"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"KEDAI PAPAN YEW CHUAN\",\n    \"date\": \"21/03/2018\",\n    \"address\": \"LOT 276 JALAN BANTING 43800 DENGKIL, SELANGOR.\",\n    \"total\": \"68.90\"\n}\n```",
+  "seconds": 9.77,
+  "prompt_tokens": 2989,
+  "new_tokens": 71
+ }
+}

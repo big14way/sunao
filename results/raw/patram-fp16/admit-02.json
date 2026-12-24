@@ -1,0 +1,30 @@
+{
+ "id": "admit-02",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"State Teacher Eligibility Test Cell\",\n  \"about\": \"Hall ticket for Teacher Eligibility Test, Paper II\",\n  \"addressee\": \"Lakshmi Narayanan\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-24\",\n  \"time\": \"13:15\",\n  \"place\": \"St. Anne's Composite PU College, Fort Road, Tirumalpet\",\n  \"amount\": null\n}\n```",
+   "seconds": 11.93,
+   "prompt_tokens": 2785,
+   "new_tokens": 105
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"State Teacher Eligibility Test Cell\",\n  \"about\": \"Hall ticket for Teacher Eligibility Test, Paper II\",\n  \"addressee\": \"Lakshmi Narayanan\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-24\",\n  \"time\": \"13:15\",\n  \"place\": \"St. Anne's Composite PU College, Fort Road, Tirumalpet\",\n  \"amount\": null\n}\n```",
+   "seconds": 11.92,
+   "prompt_tokens": 2785,
+   "new_tokens": 105
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.35,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<img alt=\"State Teacher Eligibility Test Cell logo, featuring a stylized 'T' inside a circle.\"/>\n\nState Teacher Eligibility Test Cell\n\nShiksha Sankul, Tirumalpet 571 101\n\nHALL TICKET - TEACHER ELIGIBILITY TEST, PAPER II\n\n<img alt=\"Placeholder box for affixing a recent photograph.\"/>\n\nAffix recent\nphotograph\n\n<table><tr><td>Hall Ticket No.</td><td>TET2-5540291</td></tr><tr><td>Candidate</td><td>Lakshmi Narayanan</td></tr><tr><td>Father's Name</td><td>K. Narayanan</td></tr><tr><td>Medium</td><td>English</td></tr><tr><td>Exam Date</td><td>24-01-2027</td></tr><tr><td>Session</td><td>Afternoon (Shift 2)</td></tr><tr><td>Reporting Time</td><td>01:15 PM</td></tr><tr><td>Exam Time</td><td>02:30 PM to 05:00 PM</td></tr><tr><td>Venue</td><td>St. Anne's Composite PU College, Fort Road, Tirumalpet</td></tr></table>\n\nEntry closes 30 minutes before the exam time. Late candidates will not be admitted.\n\n1. Carry this hall ticket with a photo identity card in original.\n2. Paper I candidates of the morning session must leave the campus before Shift 2 reporting begins.\n3. Electronic devices of any kind are prohibited.\n\nMember Secretary\nState Teacher Eligibility Test Cell\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 32.82,
+   "prompt_tokens": 2452,
+   "new_tokens": 377
+  }
+ }
+}

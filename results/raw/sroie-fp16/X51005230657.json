@@ -1,0 +1,15 @@
+{
+ "key": "X51005230657",
+ "answers": {
+  "company": "CROSS CHANNEL NETWORK SDN. BHD.",
+  "date": "31/12/2017",
+  "address": "47, JALAN MERANTI 1, SEK. 3, BANDAR UTAMA BATANG KALI, 44300 BATANG KALI, SELANGOR.",
+  "total": "7.95"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"CROSS CHANNEL NETWORK SDN. BHD.\",\n    \"date\": \"31/12/2017 10:33:59 AM\",\n    \"address\": \"47, JALAN MERANTI 1, SEK. 3, BANDAR UTAMA BATANG KALI, 44300 BATANG KALI, SELANGOR.\",\n    \"total\": \"10.00\"\n}\n```",
+  "seconds": 8.01,
+  "prompt_tokens": 1277,
+  "new_tokens": 95
+ }
+}

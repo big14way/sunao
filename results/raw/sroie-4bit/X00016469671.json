@@ -1,0 +1,15 @@
+{
+ "key": "X00016469671",
+ "answers": {
+  "company": "OJC MARKETING SDN BHD",
+  "date": "02/01/2019",
+  "address": "NO 2 & 4, JALAN BAYU 4, BANDAR SERI ALAM, 81750 MASAI, JOHOR",
+  "total": "170.00"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"OJC MARKETING SDN BHD\",\n    \"date\": \"02/01/2019 2:47:14 PM\",\n    \"address\": \"NO 2 & 4, JALAN BAYU 4, BANDAR SERI ALAM, 81750 MASAI, JOHOR\",\n    \"total\": \"170.00\"\n}\n```",
+  "seconds": 5.89,
+  "prompt_tokens": 1061,
+  "new_tokens": 88
+ }
+}

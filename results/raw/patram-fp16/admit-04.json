@@ -1,0 +1,30 @@
+{
+ "id": "admit-04",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"REGIONAL TRANSPORT OFFICE, CHANDANPUR\",\n  \"about\": \"Learner's Licence Test Appointment\",\n  \"addressee\": \"Bhaskar Rao\",\n  \"action\": \"none\",\n  \"date\": \"2027-01-08\",\n  \"time\": \"11:30\",\n  \"place\": \"Counter 4, Regional Transport Office, Transport Nagar\",\n  \"amount\": 0\n}\n```",
+   "seconds": 11.6,
+   "prompt_tokens": 2785,
+   "new_tokens": 101
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"REGIONAL TRANSPORT OFFICE, CHANDANPUR\",\n  \"about\": \"Learner's Licence Test Appointment\",\n  \"addressee\": \"Bhaskar Rao\",\n  \"action\": \"none\",\n  \"date\": \"2027-01-08\",\n  \"time\": \"11:30\",\n  \"place\": \"Counter 4, Regional Transport Office, Transport Nagar\",\n  \"amount\": 0\n}\n```",
+   "seconds": 11.58,
+   "prompt_tokens": 2785,
+   "new_tokens": 101
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.36,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "-----\n<b>REGIONAL TRANSPORT OFFICE, CHANDANPUR</b>\nTRANSPORT NAGAR, CHANDANPUR 480 009\n-----\n\n<b>APPOINTMENT SLIP - LEARNER'S LICENCE TEST</b>\n\nAPPLICATION NO : LL/CHP/2026/0077418      PRINTED ON : 22/12/2026\n\nAPPLICANT\nBhaskar Rao\nPlot 61, Sector 9, Vidya Nagar\nChandanpur 480 006\n\n-----\n<b>TEST DATE : 08/01/2027      REPORT AT : 11:30 AM</b>\n<b>PLACE : COUNTER 4, REGIONAL TRANSPORT OFFICE, TRANSPORT NAGAR</b>\n-----\n\n<table><tr><th><b>FEE</b></th><th><b>RS.</b></th><th><b>STATUS</b></th></tr><tr><td>LEARNER'S LICENCE FEE</td><td>150.00</td><td>PAID ONLINE 22/12/2026</td></tr><tr><td>TEST FEE</td><td>50.00</td><td>PAID ONLINE 22/12/2026</td></tr><tr><td>TOTAL</td><td>200.00</td><td>PAID - NOTHING DUE</td></tr></table>\n\nBRING: THIS SLIP, ORIGINAL AGE AND ADDRESS PROOF, MEDICAL CERTIFICATE (FORM 1A) IF ABOVE 40 YEARS.\nIF YOU MISS THE SLOT YOU MUST BOOK A NEW APPOINTMENT ONLINE. NO ENTRY WITHOUT THIS SLIP.\n\nSynthetic test document made for the Suhao evaluation set. Not a real notice",
+   "seconds": 32.44,
+   "prompt_tokens": 2452,
+   "new_tokens": 372
+  }
+ }
+}

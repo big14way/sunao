@@ -1,0 +1,30 @@
+{
+ "id": "coll-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"FastDak Couriers\",\n  \"about\": \"parcel delivery attempt missed due to closed premises\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"collect\",\n  \"date\": \"2026-12-30\",\n  \"time\": null,\n  \"place\": \"FastDak Subhash Nagar Hub, Opp. Petrol Pump\",\n  \"amount\": 1299.00\n}\n```",
+   "seconds": 8.41,
+   "prompt_tokens": 1341,
+   "new_tokens": 99
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"FastDak Couriers\",\n  \"about\": \"parcel delivery attempt missed\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"collect\",\n  \"date\": \"2026-12-30\",\n  \"time\": null,\n  \"place\": \"FastDak Subhash Nagar Hub, Opp. Petrol Pump\",\n  \"amount\": 1299.00\n}\n```",
+   "seconds": 11.08,
+   "prompt_tokens": 2785,
+   "new_tokens": 95
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}\n```",
+   "seconds": 2.56,
+   "prompt_tokens": 1139,
+   "new_tokens": 20
+  },
+  "plain": {
+   "text": "FastDak Couriers\n\nSubhash Nagar Hub, Chandanpur\n\nHub phone 0755 555 0108\n\nWE MISSED YOU\n\nAMB No: FD 7741 0992 2281\n\nDate of visit: 23-12-2026, 3:40 PM\n\nTo,\n\nMohammed Irfan\n\nShop No. 7, Sadar Bazaar, Chandanpur\n\nWe came to deliver your parcel but the premises were closed.\n\nThis was our second attempt.\n\n<b>COLLECT FROM : FASTDAK SUBHASH NAGAR HUB, OPP. PETROL PUMP</b>\n\n<b>COLLECT BY : 30-12-2026</b>\n\n<b>CASH ON DELIVERY : ₹ 1,299.00</b>\n\nBring this card and a photo ID. After 30-12-2026 the parcel will be returned to the sender.\n\nSender: Kisan Tools Online. Weight 2/4 kg. To ask for one more delivery attempt, call the hub.\n\nDelivery staff code 4418\n\nSynthetic not document made for the courier evaluation set, but a real one.",
+   "seconds": 17.41,
+   "prompt_tokens": 1008,
+   "new_tokens": 238
+  }
+ }
+}

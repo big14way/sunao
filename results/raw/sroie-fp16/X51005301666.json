@@ -1,0 +1,15 @@
+{
+ "key": "X51005301666",
+ "answers": {
+  "company": "LIGHTROOM GALLERY SDN BHD",
+  "date": "20/11/2017",
+  "address": "NO: 28, JALAN ASTANA 1C, BANDAR BUKIT RAJA, 41050 KLANG SELANGOR D.E, MALAYSIA",
+  "total": "278.80"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"LIGHTROOM GALLERY SDN BHD\",\n    \"date\": \"20/11/2017\",\n    \"address\": \"No: 28, JALAN ASTANA 1C, BANDAR BUKIT RAJA, 41050 KLANG SELANGOR D. E, MALAYSIA\",\n    \"total\": \"278.80\"\n}\n```",
+  "seconds": 10.99,
+  "prompt_tokens": 2989,
+  "new_tokens": 86
+ }
+}

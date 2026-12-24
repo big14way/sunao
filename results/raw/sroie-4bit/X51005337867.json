@@ -1,0 +1,15 @@
+{
+ "key": "X51005337867",
+ "answers": {
+  "company": "OLD TOWN KOPITAM SND BHD",
+  "date": "22 MAR 18",
+  "address": "SRI RAMPAI",
+  "total": "30.25"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"OLDTOWN WHITE COFFEE\",\n    \"date\": \"22 Mar 18\",\n    \"address\": \"Old Town Kopitiam Sdn Bhd (716269-X) Sri Rampai\",\n    \"total\": \"30.25\"\n}\n```",
+  "seconds": 6.41,
+  "prompt_tokens": 2189,
+  "new_tokens": 62
+ }
+}

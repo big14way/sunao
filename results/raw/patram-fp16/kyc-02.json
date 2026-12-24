@@ -1,0 +1,30 @@
+{
+ "id": "kyc-02",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Bank of Aravalli\",\n  \"about\": \"KYC update karane ke sambandh mein\",\n  \"addressee\": \"Fatima Sheikh\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-20\",\n  \"time\": null,\n  \"place\": \"Station Road Branch\",\n  \"amount\": null\n}\n```",
+   "seconds": 11.36,
+   "prompt_tokens": 3172,
+   "new_tokens": 86
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Bank of Aravalli\",\n  \"about\": \"KYC update karane ke sambandh mein\",\n  \"addressee\": \"Fatima Sheikh\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-20\",\n  \"time\": null,\n  \"place\": \"Station Road Branch\",\n  \"amount\": null\n}\n```",
+   "seconds": 11.31,
+   "prompt_tokens": 3172,
+   "new_tokens": 86
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.91,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "Bank of Aravalli\n\nStation Road Branch\nOpp. Railway Station, Narmadapur 461 001\n\n<b>Vishay: KYC update karane ke sambandh mein</b>\n\nPatra kramank: BOA/NMP/KYC/1127\n\nDinank: 19.12.2026\n\nPrati,\nFatima Sheikh\nMakaan No. 14, Idgah Road\nNarmadapur 461 001\n\nPriya Grahak,\n\nAapke bachat khata sankhya 6031 0045 7782 ka KYC update hona baaki hai. RBI ke niradesh ke anusaar har khatadharak ko samay samay par apna KYC update karana zaroori hai.\n\nKripya 20 January 2027 tak apne pehchan patra aur pate ke praman ki photocopy tatha ek naya photo hamari Station Road Branch mein jama karein.\n\nIs tithi tak dastavez jama na hone par aapke khate se len-den rok diya jayega. KYC update ke liye koi shulk nahin hai.\n\nYadi aap dastavez pehle hi jama kar chuke hain to is patra par dhyani na dein.\n\nBhavdiya,\nShakha Prabandhak\nBank of Aravalli, Station Road Branch, Narmadapur\n\nSynthetic test document made for the Sunao evaluation set. Not a real document.",
+   "seconds": 30.74,
+   "prompt_tokens": 2839,
+   "new_tokens": 330
+  }
+ }
+}

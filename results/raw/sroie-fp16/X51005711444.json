@@ -1,0 +1,15 @@
+{
+ "key": "X51005711444",
+ "answers": {
+  "company": "RESTORAN WAN SHENG",
+  "date": "21-03-2018",
+  "address": "NO.2, JALAN TEMENGGUNG 19/9, SEKSYEN 9, BANDAR MAHKOTA CHERAS, 43200 CHERAS, SELANGOR",
+  "total": "4.80"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"RESTORAN WAN SHENG\",\n    \"date\": \"21-03-2018 11:42:20\",\n    \"address\": \"No.2, Jalan Temenggung 19/9, Seksyen 9, Bandar Mahkota Cheras, 43200 Cheras, Selangor\",\n    \"total\": \"4.80\"\n}\n```",
+  "seconds": 11.11,
+  "prompt_tokens": 2892,
+  "new_tokens": 89
+ }
+}

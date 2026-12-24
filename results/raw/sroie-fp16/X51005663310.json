@@ -1,0 +1,15 @@
+{
+ "key": "X51005663310",
+ "answers": {
+  "company": "LIM SENG THO HARDWARE TRADING",
+  "date": "09/02/2018",
+  "address": "NO 7, SIMPANG OFF BATU VILLAGE, JALAN IPOH BATU 5, 51200 KUALA LUMPUR MALAYSIA",
+  "total": "8.40"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"LIM SENG THO HARDWARE TRADING\",\n    \"date\": \"09/02/2018 10:05\",\n    \"address\": \"No 7, Simpang Off Batu Village, Jalan Ipoh Batu 5, 51200 Kuala Lumpur MALAYSIA\",\n    \"total\": \"8.40\"\n}\n```",
+  "seconds": 10.59,
+  "prompt_tokens": 2892,
+  "new_tokens": 83
+ }
+}

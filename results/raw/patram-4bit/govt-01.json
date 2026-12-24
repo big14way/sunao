@@ -1,0 +1,24 @@
+{
+ "id": "govt-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Office of the Tehsildar, Rampur Kalan\",\n  \"about\": \"Mutation of agricultural land\",\n  \"addressee\": \"Harpreet Kaur\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-11\",\n  \"time\": \"11:00\",\n  \"place\": \"Court Room No. 2, Tehsil Office, Rampur Kalan\",\n  \"amount\": null\n}\n```",
+   "seconds": 6.92,
+   "prompt_tokens": 1341,
+   "new_tokens": 103
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Office of the Tehsildar, Rampur Kalan\",\n  \"about\": \"Mutation of agricultural land\",\n  \"addressee\": \"Harpreet Kaur\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-11\",\n  \"time\": \"11:00\",\n  \"place\": \"Court Room No. 2, Tehsil Office, Rampur Kalan\",\n  \"amount\": null\n}",
+   "seconds": 9.65,
+   "prompt_tokens": 2785,
+   "new_tokens": 99
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 1.93,
+   "prompt_tokens": 1139,
+   "new_tokens": 12
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "ptax-04",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Nagar Palika Parishad Devgarh\",\n  \"about\": \"Property tax demand\",\n  \"addressee\": \"Kavita Patil\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-22\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}\n```",
+   "seconds": 10.24,
+   "prompt_tokens": 2785,
+   "new_tokens": 84
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Nagar Palika Parishad Devgarh\",\n  \"about\": \"Property tax demand\",\n  \"addressee\": \"Kavita Patil\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-22\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}\n```",
+   "seconds": 10.23,
+   "prompt_tokens": 2785,
+   "new_tokens": 84
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [\n    \"कुल देय राशि / Total payable:\"\n  ],\n  \"cut_off\": \"none\"\n}\n```",
+   "seconds": 6.55,
+   "prompt_tokens": 2583,
+   "new_tokens": 40
+  },
+  "plain": {
+   "text": "<img alt=\"Nagar Palika Parishad Devgarh logo, featuring a stylized 'N' inside a circle.\"/>\n\nNagar Palika Parishad Devgarh\n\nनगर पालिका परिषद देवगढ़\nराजस्व शाखा / Revenue Section\n\n<u>संपत्ति कर मांग पत्र / PROPERTY TAX DEMAND</u>\n\nक्रमांक / No. NPP/DEV/SK/2026/802\n\nदिनांक / Date: 18.12.2026\n\nप्रति / To,\n\nKavita Patil\n\nWard No. 6, Near Hanuman Mandir\n\nDevgarh 464 228\n\nसंपत्ति क्रमांक / Property No.: W06/00342 वर्ष / Year: 2026-27\n\nआपकी संपत्ति पर वर्ष 2026-27 का संपत्ति कर बकाया है। You are requested to pay the property tax due on your property for the year 2026-27.\n\nकुल देय राशि / Total payable:\n\nजमा करने की अंतिम तिथि / Last date for payment: 22.01.2027\n\nअंतिम तिथि तक कर जमा न करने पर नियमानुसार अधिभार लगाया जाएगा।\n\nPayment may be made at the Nagar Palika cash counter or online.\n\nमुख्य नगर पालिका अधिकारी / Chief Municipal Officer\nNagar Palika Parishad Devgarh\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 40.23,
+   "prompt_tokens": 2452,
+   "new_tokens": 469
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "key": "X51005705759",
+ "answers": {
+  "company": "MYDIN MART SRI MUDA",
+  "date": "1/08/2017",
+  "address": "4-20, JALAN RIA 25/62 TAMAN SRI MUDA SEKSYEN 25, 40400 SHAH ALAM SELANGOR",
+  "total": "109.90"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"MYDIN\",\n    \"date\": \"1/08/2017 03:56:06PM\",\n    \"address\": \"4-20, Jalan Ria 25/62 Taman Sri Muda Seksyen 25, 40400 Shah Alam Selangor\",\n    \"total\": \"109.90\"\n}\n```",
+  "seconds": 9.03,
+  "prompt_tokens": 2989,
+  "new_tokens": 80
+ }
+}

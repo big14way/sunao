@@ -1,0 +1,15 @@
+{
+ "key": "X51005587261",
+ "answers": {
+  "company": "CHOP YEW LIAN",
+  "date": "23/03/17",
+  "address": "LOT PT 5121, PER. KLANG, SEK. 27 40000 SHAH ALAM, SELANGOR",
+  "total": "30.00"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"CHOP YEW LIAN\",\n    \"date\": \"23/03/17\",\n    \"address\": \"LOT PT 5121, Per. Klang, Sek. 27 40000 Shah Alam, Selangor\",\n    \"total\": \"30.00\"\n}\n```",
+  "seconds": 8.96,
+  "prompt_tokens": 2683,
+  "new_tokens": 69
+ }
+}

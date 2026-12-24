@@ -1,0 +1,30 @@
+{
+ "id": "admit-03",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Narmada Valley University\",\n  \"about\": \"Admit card for B.A. III Semester (Private) examination\",\n  \"addressee\": \"Fatima Sheikh\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-12\",\n  \"time\": \"09:15\",\n  \"place\": \"Block C, Government Science College, Narmadapur\",\n  \"amount\": null\n}\n```",
+   "seconds": 12.36,
+   "prompt_tokens": 3172,
+   "new_tokens": 99
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Narmada Valley University\",\n  \"about\": \"Admit card for B.A. III Semester (Private) examination\",\n  \"addressee\": \"Fatima Sheikh\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-12\",\n  \"time\": \"09:15\",\n  \"place\": \"Block C, Government Science College, Narmadapur\",\n  \"amount\": null\n}\n```",
+   "seconds": 12.36,
+   "prompt_tokens": 3172,
+   "new_tokens": 99
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}",
+   "seconds": 5.24,
+   "prompt_tokens": 2970,
+   "new_tokens": 16
+  },
+  "plain": {
+   "text": "<img alt=\"Narmada Valley University logo\"/>\n\nNarmada Valley University\n\nनर्मदा बेली विश्वविद्यालय\n\nExamination Section, University Road, Narmadapur\n\nप्रवेश पत्र / ADMIT CARD - B.A. III SEMESTER (PRIVATE), DEC 2026\n\n<img alt=\"Placeholder box for recent photograph\"/>\n\nAffix recent\nphotograph\n\n<table><tr><td>अनुक्रमांक / Roll No.</td><td>3260118</td></tr><tr><td>नाम / Name</td><td>Fatima Sheikh</td></tr><tr><td>नामांकन क्र. / Enrolment No.</td><td>NVU/21/BA/04417</td></tr><tr><td>विषय / Paper</td><td>Hindi Literature - Paper II (Practical / Viva)</td></tr><tr><td>परीक्षा तिथि / Date of Exam</td><td>12-01-2027</td></tr><tr><td>रिपोर्टिंग समय / Reporting Time</td><td>9.15 a.m.</td></tr><tr><td>परीक्षा समय / Exam Time</td><td>10.00 a.m. to 1.00 p.m.</td></tr><tr><td>परीक्षा केंद्र / Exam Centre</td><td>Block C, Government Science College, Narmadapur</td></tr></table>\n\nपरीक्षार्थी प्रवेश पत्र एवं पहचान पत्र साथ लाएं। बिना प्रवेश पत्र के परीक्षा में बैठने की अनुमति नहीं होगी।\n\n1. Admit card is valid only with the signature of the Centre Superintendent.\n2. Examination fee of ₹ 1,150.00 has been received on 02/11/2026.\n\nपरीक्षा नियंत्रक / Controller of Examinations\nNarmada Valley University\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 50.58,
+   "prompt_tokens": 2839,
+   "new_tokens": 570
+  }
+ }
+}

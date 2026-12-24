@@ -1,0 +1,30 @@
+{
+ "id": "govt-02",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"District Disability Rehabilitation Centre, Sehore\",\n  \"about\": \"Call letter for disability assessment\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-13\",\n  \"time\": \"10:00\",\n  \"place\": \"Room No. 5, Eye Department, District Hospital, Sehore\",\n  \"amount\": null\n}\n```",
+   "seconds": 11.63,
+   "prompt_tokens": 2785,
+   "new_tokens": 101
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"District Disability Rehabilitation Centre, Sehore\",\n  \"about\": \"Call letter for disability assessment\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-13\",\n  \"time\": \"10:00\",\n  \"place\": \"Room No. 5, Eye Department, District Hospital, Sehore\",\n  \"amount\": null\n}\n```",
+   "seconds": 11.64,
+   "prompt_tokens": 2785,
+   "new_tokens": 101
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.37,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<img alt=\"Logo of District Disability Rehabilitation Centre, Sehore, featuring a stylized 'D' inside a circle.\"/>\n\nDistrict Disability Rehabilitation Centre, Sehore\n\nDepartment of Social Justice, Collectorate Campus, Sehore\n\n<b><u>CALL LETTER FOR DISABILITY ASSESSMENT (UDID CARD)</u></b>\n\nNo. DDRC/SEH/UDID/2026/1193\n\nDate: 23/12/2026\n\nTo,\nMeenakshi Iyer\n23, Teachers Colony, Near Bus Stand\nSehore 466 001\n\nApplication No. UDID/MP/SEH/00077120, received on 02/12/2026. Type of disability applied for: Low vision.\n\nYou are called for assessment by the Medical Board on 13/01/2027 at 10:00 AM at Room No. 5, Eye Department, District Hospital, Sehore.\n\n1. Bring this letter, two passport-size photographs and your identity proof in original.\n2. Bring all earlier medical records and spectacles, if any.\n3. One attendant may come with you. No fee is charged for the assessment.\n\nIf you cannot come on this date, the next Medical Board will sit on 10/02/2027. Applications of persons who miss two Boards are closed.\n\nSd/-\nNodal Officer\nDistrict Disability Rehabilitation Centre, Sehore\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 27.8,
+   "prompt_tokens": 2452,
+   "new_tokens": 313
+  }
+ }
+}

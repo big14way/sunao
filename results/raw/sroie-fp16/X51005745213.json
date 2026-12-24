@@ -1,0 +1,15 @@
+{
+ "key": "X51005745213",
+ "answers": {
+  "company": "MUN HENG ELECTRICAL & HARDWARE SUPPLY",
+  "date": "01/02/2018",
+  "address": "NO.52, JALAN BULAN U5/BT, BANDAR PINGGLRAN SUBANG, SUNGAL BULOH, 40150 SHAH ALAM, SEL.",
+  "total": "7.00"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"MUN HENG ELECTRICAL & HARDWARE SUPPLY\",\n    \"date\": \"01/02/2018\",\n    \"address\": \"No.52, Jalan Bulan US/8T, Bandar Pinggiran Subang, Sungai Buloh, 40150 Shah Alam, Sel.\",\n    \"total\": \"7.00\"\n}\n```",
+  "seconds": 9.48,
+  "prompt_tokens": 2343,
+  "new_tokens": 85
+ }
+}

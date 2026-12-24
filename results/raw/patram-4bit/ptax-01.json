@@ -1,0 +1,24 @@
+{
+ "id": "ptax-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Chandanpur Municipal Corporation\",\n  \"about\": \"Property tax demand notice\",\n  \"addressee\": \"Joseph D'Souza\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-15\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 5280.0\n}",
+   "seconds": 9.22,
+   "prompt_tokens": 3172,
+   "new_tokens": 78
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Chandanpur Municipal Corporation\",\n  \"about\": \"Property tax demand notice\",\n  \"addressee\": \"Joseph D'Souza\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-15\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 5280.0\n}",
+   "seconds": 9.23,
+   "prompt_tokens": 3172,
+   "new_tokens": 78
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.71,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  }
+ }
+}

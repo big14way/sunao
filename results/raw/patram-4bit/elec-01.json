@@ -1,0 +1,24 @@
+{
+ "id": "elec-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Sabarmati Urban Power Ltd\",\n  \"about\": \"Electricity bill for December 2026\",\n  \"addressee\": \"Sunita Devi\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-05\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 1840.0\n}\n```",
+   "seconds": 8.97,
+   "prompt_tokens": 2785,
+   "new_tokens": 87
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Sabarmati Urban Power Ltd\",\n  \"about\": \"Electricity bill for December 2026\",\n  \"addressee\": \"Sunita Devi\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-05\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 1840.0\n}\n```",
+   "seconds": 9.2,
+   "prompt_tokens": 2785,
+   "new_tokens": 87
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.46,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  }
+ }
+}

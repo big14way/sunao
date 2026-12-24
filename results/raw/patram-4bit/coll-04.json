@@ -1,0 +1,24 @@
+{
+ "id": "coll-04",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Nidaan Diagnostics\",\n  \"about\": \"Sample receipt for lab tests\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-27\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 8.38,
+   "prompt_tokens": 2785,
+   "new_tokens": 79
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Nidaan Diagnostics\",\n  \"about\": \"Sample receipt for lab tests\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-27\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 8.37,
+   "prompt_tokens": 2785,
+   "new_tokens": 79
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"BALANCE DUE\"], \"cut_off\": \"none\"}",
+   "seconds": 4.43,
+   "prompt_tokens": 2583,
+   "new_tokens": 17
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "key": "X51005677333",
+ "answers": {
+  "company": "SYARIKAT PERNIAGAAN GIN KEE",
+  "date": "31/01/2018",
+  "address": "NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.",
+  "total": "101.76"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"SYARIKAT PERNIAGAAN GIN KEE\",\n    \"date\": \"31/01/2018\",\n    \"address\": \"NO 290, JALAN AIR PANAS, SETAPAK, 53200, KUALA LUMPUR.\",\n    \"total\": \"101.76\"\n}\n```",
+  "seconds": 10.43,
+  "prompt_tokens": 2989,
+  "new_tokens": 79
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "elec-04",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Doab Power Distribution Ltd\",\n  \"about\": \"Electricity bill for the billing period\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-17\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 2215.0\n}",
+   "seconds": 8.37,
+   "prompt_tokens": 2785,
+   "new_tokens": 81
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Doab Power Distribution Ltd\",\n  \"about\": \"Electricity bill for the billing period\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"pay\",\n  \"date\": \"UNREADABLE\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 2215.0\n}",
+   "seconds": 8.28,
+   "prompt_tokens": 2785,
+   "new_tokens": 78
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"due date\"], \"cut_off\": \"none\"}",
+   "seconds": 4.3,
+   "prompt_tokens": 2583,
+   "new_tokens": 15
+  }
+ }
+}

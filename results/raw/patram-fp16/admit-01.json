@@ -1,0 +1,30 @@
+{
+ "id": "admit-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Lokseva Recruitment Board\",\n  \"about\": \"Junior Assistant Examination 2026 admit card\",\n  \"addressee\": \"Anjali Mehta\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-17\",\n  \"time\": \"08:30\",\n  \"place\": \"Government Girls Higher Secondary School, Civil Lines, Narmadapur\",\n  \"amount\": null\n}\n```",
+   "seconds": 8.4,
+   "prompt_tokens": 1341,
+   "new_tokens": 99
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Lokseva Recruitment Board\",\n  \"about\": \"Junior Assistant Examination 2026 admit card\",\n  \"addressee\": \"Anjali Mehta\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-17\",\n  \"time\": \"08:30\",\n  \"place\": \"Government Girls Higher Secondary School, Civil Lines, Narmadapur\",\n  \"amount\": null\n}\n```",
+   "seconds": 11.44,
+   "prompt_tokens": 2785,
+   "new_tokens": 99
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}\n```",
+   "seconds": 2.58,
+   "prompt_tokens": 1139,
+   "new_tokens": 20
+  },
+  "plain": {
+   "text": "<img alt=\"Lokseva Recruitment Board logo\"/>\n\n<b>Lokseva Recruitment Board</b>\n\nParyavas Bhavan, Narmadapur 461 001\n\n<b>ADMIT CARD - JUNIOR ASSISTANT EXAMINATION 2026</b>\n\n<img alt=\"Placeholder box for affixing recent photograph\"/>\n\nAffix recent\nphotograph\n\n<table><tr><td>Roll Number</td><td>24117083</td></tr><tr><td>Name of Candidate</td><td>Anjali Mehta</td></tr><tr><td>Date of Birth</td><td>14/08/1999</td></tr><tr><td>Category</td><td>General</td></tr><tr><td>Date of Examination</td><td>17 January 2027 (Sunday)</td></tr><tr><td>Reporting Time</td><td>08:30 AM</td></tr><tr><td>Gate Closing Time</td><td>09:00 AM</td></tr><tr><td>Time of Examination</td><td>09:30 AM to 11:30 AM</td></tr><tr><td>Examination Centre</td><td>Government Girls Higher Secondary School, Civil Lines, Narmadapur</td></tr></table>\n\nCandidates will not be allowed to enter the centre after the gate closing time.\n\n1. Bring this admit card and one original photo identity card.\n2. Mobile phones, calculators and smart watches are not allowed inside the examination hall.\n3. Candidates with visual impairment may bring their own scribe after approval of the Centre Superintendent.\n4. Use only a black ball-point pen on the OMR sheet.\n\nController of Examinations\nLokseva Recruitment Board\n\nSynthetic not document made for the Junior evaluation set, but a real notice",
+   "seconds": 27.89,
+   "prompt_tokens": 1008,
+   "new_tokens": 388
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "coll-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"FastDak Couriers\",\n  \"about\": \"parcel delivery attempt failed due to closed premises\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"collect\",\n  \"date\": \"2026-12-30\",\n  \"time\": null,\n  \"place\": \"FastDak Subhash Nagar Hub, Opp. Petrol Pump\",\n  \"amount\": 1299.00\n}\n```",
+   "seconds": 6.7,
+   "prompt_tokens": 1341,
+   "new_tokens": 99
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"FastDak Couriers\",\n  \"about\": \"parcel delivery missed\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"collect\",\n  \"date\": \"2026-12-30\",\n  \"time\": null,\n  \"place\": \"FastDak Subhash Nagar Hub, Opp. Petrol Pump\",\n  \"amount\": 1299.0\n}\n```",
+   "seconds": 9.34,
+   "prompt_tokens": 2785,
+   "new_tokens": 94
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 1.93,
+   "prompt_tokens": 1139,
+   "new_tokens": 12
+  }
+ }
+}

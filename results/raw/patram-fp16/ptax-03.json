@@ -1,0 +1,30 @@
+{
+ "id": "ptax-03",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Chandanpur Municipal Corporation\",\n  \"about\": \"Arrears of property tax\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 114905.0\n}\n```",
+   "seconds": 10.25,
+   "prompt_tokens": 2785,
+   "new_tokens": 84
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Chandanpur Municipal Corporation\",\n  \"about\": \"Arrears of property tax\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 114905.0\n}\n```",
+   "seconds": 10.23,
+   "prompt_tokens": 2785,
+   "new_tokens": 84
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.35,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<img alt=\"Chandanpur Municipal Corporation logo, a stylized 'C' inside a circle.\"/>\n\nChandanpur Municipal Corporation\n\nRevenue Department (Property Tax), Zone 1 Office, Sadar Bazaar, Chandanpur\n\n<u>NOTICE OF ARREARS OF PROPERTY TAX</u>\n\nNotice No. CMC/PT/Z1/ARR/2026/00291\n\nDate: 12/12/2026\n\nTo,\nMohammed Irfan\nShop-cum-Residence 7, Sadar Bazaar\nChandanpur 480 001\n\nProperty ID: Z1-W02-000733. Use: Commercial (shop) with residence above.\n\n<table><tr><th>Year</th><th>Tax (₹)</th><th>Interest (₹)</th><th>Total (₹)</th></tr><tr><td>2024-25</td><td>31,200.00</td><td>7,488.00</td><td>38,688.00</td></tr><tr><td>2025-26</td><td>33,600.00</td><td>4,032.00</td><td>37,632.00</td></tr><tr><td>2026-27</td><td>38,585.00</td><td>0.00</td><td>38,585.00</td></tr></table>\n\nTotal arrears to be paid: ₹ 1,14,905.00 (Rupees one lakh fourteen thousand nine hundred five only)\n\nTo be paid on or before: 10/01/2027\n\nIf the arrears are not paid by the above date, a warrant of attachment of the property will be issued under Section 175 of the Municipal Corporation Act without further notice.\n\nSd/-\nRevenue Officer, Zone 1\nChandanpur Municipal Corporation\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 36.5,
+   "prompt_tokens": 2452,
+   "new_tokens": 422
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "ptax-03",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Chandanpur Municipal Corporation\",\n  \"about\": \"Arrears of property tax\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 114905.0\n}",
+   "seconds": 8.46,
+   "prompt_tokens": 2785,
+   "new_tokens": 80
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Chandanpur Municipal Corporation\",\n  \"about\": \"Arrears of property tax\",\n  \"addressee\": \"Mohammed Irfan\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 114905.0\n}",
+   "seconds": 8.46,
+   "prompt_tokens": 2785,
+   "new_tokens": 80
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.12,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  }
+ }
+}

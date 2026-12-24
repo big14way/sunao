@@ -1,0 +1,30 @@
+{
+ "id": "med-02",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Arogya Sagar Hospital\",\n  \"about\": \"Interim bill for in-patient Debashish Roy\",\n  \"addressee\": \"Debashish Roy\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-28\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 8400.0\n}\n```",
+   "seconds": 11.6,
+   "prompt_tokens": 3172,
+   "new_tokens": 90
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Arogya Sagar Hospital\",\n  \"about\": \"Interim bill for in-patient charges\",\n  \"addressee\": \"Debashish Roy\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-28\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 8400.0\n}\n```",
+   "seconds": 11.36,
+   "prompt_tokens": 3172,
+   "new_tokens": 87
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.92,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<img alt=\"Arogya Sagar Hospital logo\"/>\n\nArogya Sagar Hospital\n\nBypass Road, Narmadapur 461 001 - Billing desk: Ground floor, Counter 2\n\nINTERIM BILL (IN-PATIENT)\n\nPatient: Debashish Roy\nWard / Bed: General Ward B - 14\nConsultant: Dr. A. Bhargava\n\nDate: 26/12/2026\n\nIP No.: IP/26/004418\nAdmitted on: 22/12/2026\nExpected discharge: 28/12/2026\n\n<table><tr><th>Particulars</th><th>Amount (₹)</th></tr><tr><td>Bed charges (4 days)</td><td>4,800.00</td></tr><tr><td>Doctor visits</td><td>3,200.00</td></tr><tr><td>Investigations</td><td>4,650.00</td></tr><tr><td>Medicines and consumables</td><td>5,150.00</td></tr><tr><td>Nursing charges</td><td>600.00</td></tr><tr><td>Total till 26/12/2026</td><td>18,400.00</td></tr><tr><td>Advance paid on 22/12/2026</td><td>-10,000.00</td></tr></table>\n\nBalance to be paid: ₹ 8,400.00\n\nTo be cleared at the billing desk before discharge on 28/12/2026\n\nThis is an interim bill. Charges after 26/12/2026 will be added in the final bill.\n\nPayment by cash, card or UPI at Counter 2. Insurance desk is open on working days.\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 37.4,
+   "prompt_tokens": 2839,
+   "new_tokens": 411
+  }
+ }
+}

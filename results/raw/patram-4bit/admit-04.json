@@ -1,0 +1,24 @@
+{
+ "id": "admit-04",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"REGIONAL TRANSPORT OFFICE, CHANDANPUR\",\n  \"about\": \"Learner's licence test appointment\",\n  \"addressee\": \"Bhaskar Rao\",\n  \"action\": \"none\",\n  \"date\": \"2027-01-08\",\n  \"time\": \"11:30\",\n  \"place\": \"Counter 4, Regional Transport Office, Transport Nagar\",\n  \"amount\": null\n}\n```",
+   "seconds": 9.69,
+   "prompt_tokens": 2785,
+   "new_tokens": 100
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"REGIONAL TRANSPORT OFFICE, CHANDANPUR\",\n  \"about\": \"Learner's Licence Test Appointment\",\n  \"addressee\": \"Bhaskar Rao\",\n  \"action\": \"none\",\n  \"date\": \"2027-01-08\",\n  \"time\": \"11:30\",\n  \"place\": \"Counter 4, Regional Transport Office, Transport Nagar\",\n  \"amount\": 0\n}\n```",
+   "seconds": 9.74,
+   "prompt_tokens": 2785,
+   "new_tokens": 101
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.12,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  }
+ }
+}

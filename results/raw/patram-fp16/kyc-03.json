@@ -1,0 +1,30 @@
+{
+ "id": "kyc-03",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Sahyadri People's Bank\",\n  \"about\": \"Re-KYC of your account - final reminder\",\n  \"addressee\": \"Debashish Roy\",\n  \"action\": \"submit\",\n  \"date\": \"2026-12-31\",\n  \"time\": null,\n  \"place\": \"Market Yard Branch, Wadgaon\",\n  \"amount\": 1204.55\n}\n```",
+   "seconds": 8.29,
+   "prompt_tokens": 1341,
+   "new_tokens": 97
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Sahyadri People's Bank\",\n  \"about\": \"Re-KYC of your account - final reminder\",\n  \"addressee\": \"Debashish Roy\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-31\",\n  \"time\": null,\n  \"place\": \"Market Yard Branch, Wadgaon\",\n  \"amount\": 1204.55\n}\n```",
+   "seconds": 11.31,
+   "prompt_tokens": 2785,
+   "new_tokens": 97
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}\n```",
+   "seconds": 2.57,
+   "prompt_tokens": 1139,
+   "new_tokens": 20
+  },
+  "plain": {
+   "text": "Sahyadri People's Bank\n\nMarket Yard Branch\nShivaji Path, Wadgaon 412 108\nTel: 02114 555 0142\n\n<b>Sub: Re-KYC of your account - final reminder</b>\n\nRef. No. SPB/MY/RKYC/2026-27/0931\n\nDate: 23/12/2026\n\nTo,\nDebashish Roy\nFlat 3, Sai Krupa Society, Station Road\nWadgaon 412 106\n\nDear Sir / Madam,\n\n<table><tr><th>Customer ID</th><th>Account No.</th><th>Balance as on 22/12/2026</th></tr><tr><td>CIF 70041862</td><td>118 220 4409 61</td><td>₹ 1,204.55</td></tr></table>\n\nYour account is due for Re-KYC since 30/09/2026. This is our final reminder. Kindly submit the Re-KYC form with your officially valid documents at Market Yard Branch, Wadgaon latest by 31/01/2027.\n\nFrom 01/02/2027 withdrawals from accounts where Re-KYC is pending will not be allowed. The form is available at the branch free of cost.\n\nYours faithfully,\nFor Sahyadri People's Bank\nBranch Manager\n\nSynthetic not document made for the Bank evaluation set, but a real note",
+   "seconds": 22.87,
+   "prompt_tokens": 1008,
+   "new_tokens": 315
+  }
+ }
+}

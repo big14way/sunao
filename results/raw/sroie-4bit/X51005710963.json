@@ -1,0 +1,15 @@
+{
+ "key": "X51005710963",
+ "answers": {
+  "company": "TS TOOLS HARDWARE & MACHINERY SDN BHD",
+  "date": "21/03/2018",
+  "address": "59, JALAN BANDAR SATU, PUSAT BANDAR PUCHONG 47160, PUCHONG, SELANGOR",
+  "total": "7.40"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"TS TOOLS HARDWARE & MACHINERY SDN BHD\",\n    \"date\": \"21/03/2018\",\n    \"address\": \"59, JALAN BANDAR SATU, PUSAT BANDAR PUCHONG 47160, PUCHONG, SELANGOR\",\n    \"total\": \"7.40\"\n}\n```",
+  "seconds": 9.34,
+  "prompt_tokens": 2989,
+  "new_tokens": 85
+ }
+}

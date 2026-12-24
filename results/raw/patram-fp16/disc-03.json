@@ -1,0 +1,30 @@
+{
+ "id": "disc-03",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Vindhya Vidyut Vitaran Nigam Ltd\",\n  \"about\": \"Notice for payment of arrears\",\n  \"addressee\": \"Kavita Patil\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-14\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 10.54,
+   "prompt_tokens": 2785,
+   "new_tokens": 88
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Vindhya Vidyut Vitaran Nigam Ltd\",\n  \"about\": \"Notice for payment of arrears\",\n  \"addressee\": \"Kavita Patil\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-14\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}\n```",
+   "seconds": 10.85,
+   "prompt_tokens": 2785,
+   "new_tokens": 92
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"An amount of\"], \"cut_off\": \"none\"}",
+   "seconds": 4.66,
+   "prompt_tokens": 2583,
+   "new_tokens": 16
+  },
+  "plain": {
+   "text": "<img alt=\"Vindhya Vidyut Vitaran Nigam Ltd logo, a stylized 'V' inside a circle.\"/>\n\nVindhya Vidyut Vitaran Nigam Ltd\n\nविध्य विद्युत वितरण निगम लिमिटेड\n\nकार्यालय कनिष्ठ अभियंता / Office of the Junior Engineer, Devgarh (Rural)\n\n<b><u>बकाया राशि जमा करने हेतु सूचना / NOTICE FOR PAYMENT OF ARREARS</u></b>\n\nक्रमांक / No. VVVN/DEV/2026/1184\n\nदिनांक / Date: 26.12.2026\n\nप्रति / To,\n\nKavita Patil\n\nWard No. 6, Near Hanuman Mandir\n\nDevgarh 464 228\n\nIVRS No. N2418 019 305\n\nआपके विद्युत कनेक्शन पर बकाया राशि जमा नहीं की गई है।\n\nAn amount of [REDACTED] is outstanding on your electricity connection. Please deposit it at the distribution centre or online on or before 14/01/2027.\n\nनिर्धारित तिथि तक राशि जमा न करने पर आपका कनेक्शन बिना किसी पूर्व सूचना के काट दिया जाएगा।\n\nIf the amount is not paid by the above date, your connection will be disconnected under Section 56 of the Electricity Act, 2003.\n\nकनिष्ठ अभियंता / Junior Engineer\n\nVindhya Vidyut Vitaran Nigam Ltd, Devgarh\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 43.77,
+   "prompt_tokens": 2452,
+   "new_tokens": 511
+  }
+ }
+}

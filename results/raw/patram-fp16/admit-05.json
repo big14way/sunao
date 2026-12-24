@@ -1,0 +1,30 @@
+{
+ "id": "admit-05",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Lokseva Recruitment Board\",\n  \"about\": \"Typing skill test admission\",\n  \"addressee\": \"Harpreet Kaur\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-19\",\n  \"time\": \"UNREADABLE\",\n  \"place\": \"Computer Lab 2, Government Polytechnic, Itarsi Road, Narmadapur\",\n  \"amount\": null\n}",
+   "seconds": 11.26,
+   "prompt_tokens": 2785,
+   "new_tokens": 97
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Lokseva Recruitment Board\",\n  \"about\": \"Typing skill test admit card\",\n  \"addressee\": \"Harpreet Kaur\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-19\",\n  \"time\": null,\n  \"place\": \"Computer Lab 2, Government Polytechnic, Itarsi Road, Narmadapur\",\n  \"amount\": null\n}",
+   "seconds": 11.12,
+   "prompt_tokens": 2785,
+   "new_tokens": 95
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"Reporting Time\"], \"cut_off\": \"none\"}",
+   "seconds": 4.59,
+   "prompt_tokens": 2583,
+   "new_tokens": 15
+  },
+  "plain": {
+   "text": "<img alt=\"Lokseva Recruitment Board logo\"/>\n\n<b>Lokseva Recruitment Board</b>\n\nParyavas Bhavan, Narmadapur 461 001\n\n<b>ADMIT CARD - TYPING SKILL TEST (STENO-TYPIST 2026)</b>\n\n<img alt=\"Placeholder box for affixing a recent photograph\"/>\n\nAffix recent\nphotograph\n\n<table><tr><td>Roll Number</td><td>51200346</td></tr><tr><td>Name of Candidate</td><td>Harpreet Kaur</td></tr><tr><td>Date of Birth</td><td>02/03/1997</td></tr><tr><td>Language of Test</td><td>English</td></tr><tr><td>Date of Skill Test</td><td>19 January 2027</td></tr><tr><td>Batch</td><td>B-3</td></tr><tr><td>Reporting Time</td><td>10:00 AM</td></tr><tr><td>Duration of Test</td><td>10 minutes typing, after a 5 minute trial</td></tr><tr><td>Venue</td><td>Computer Lab 2, Government Polytechnic, Itarsi Road, Narmadapur</td></tr></table>\n\nCandidates of a batch will be admitted only at the reporting time of that batch.\n\n1. Bring this admit card and one original photo identity card.\n2. Keyboards will be provided by the Board. Personal keyboards are not allowed.\n3. Candidates who qualified in the written examination held on 15 November 2026 alone are called.\n\nController of Examinations\nLokseva Recruitment Board\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 33.37,
+   "prompt_tokens": 2452,
+   "new_tokens": 384
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "fee-02",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Suraksha Kavach Life Insurance\",\n  \"about\": \"Premium due notice\",\n  \"addressee\": \"Lakshmi Narayanan\",\n  \"action\": \"pay\",\n  \"date\": \"2027-02-27\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 12638.0\n}",
+   "seconds": 8.57,
+   "prompt_tokens": 2785,
+   "new_tokens": 82
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Suraksha Kavach Life Insurance\",\n  \"about\": \"Premium due notice\",\n  \"addressee\": \"Lakshmi Narayanan\",\n  \"action\": \"pay\",\n  \"date\": \"2027-02-27\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 12638.0\n}",
+   "seconds": 8.56,
+   "prompt_tokens": 2785,
+   "new_tokens": 82
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.13,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  }
+ }
+}

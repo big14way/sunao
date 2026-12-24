@@ -1,0 +1,30 @@
+{
+ "id": "med-03",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Arogya Sagar Hospital\",\n  \"about\": \"Follow-up appointment for eye examination\",\n  \"addressee\": \"Sunita Devi\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-09\",\n  \"time\": \"10:15\",\n  \"place\": \"OPD ROOM 12, FIRST FLOOR\",\n  \"amount\": 200\n}\n```",
+   "seconds": 12.06,
+   "prompt_tokens": 3172,
+   "new_tokens": 95
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Arogya Sagar Hospital\",\n  \"about\": \"Follow-up appointment for eye examination\",\n  \"addressee\": \"Sunita Devi\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-09\",\n  \"time\": \"10:15\",\n  \"place\": \"OPD ROOM 12, FIRST FLOOR\",\n  \"amount\": 200\n}\n```",
+   "seconds": 12.04,
+   "prompt_tokens": 3172,
+   "new_tokens": 95
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.91,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "Arogya Sagar Hospital\n\nBypass Road, Narmadapur 461 001\nOUT-PATIENT DEPARTMENT\n\nFOLLOW-UP APPOINTMENT\n\nUID: ASH-0091337\n\nName: Sunita Devi Age/Sex: 58 / F\n\nDept: Eye (Ophthalmology) Doctor: Dr. R. Menon\n\nNEXT VISIT : 09/01/2027 (Saturday)\n\nTIME : 10:15 AM\n\nPLACE : OPD ROOM 12, FIRST FLOOR\n\nConsultation fee for follow-up: ₹ 200.00, to be paid at the registration counter before seeing the doctor.\n\nToday's visit: 19/12/2026. Fee paid today ₹ 400.00 (receipt 771204).\n\nPlease bring this slip and your earlier prescriptions. Come 15 minutes early for the eye pressure test.\n\nSynthetic test document made for the Sunita evaluation set. Not a real notice.",
+   "seconds": 20.15,
+   "prompt_tokens": 2839,
+   "new_tokens": 202
+  }
+ }
+}

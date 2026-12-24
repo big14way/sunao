@@ -1,0 +1,24 @@
+{
+ "id": "admit-02",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"State Teacher Eligibility Test Cell\",\n  \"about\": \"Teacher Eligibility Test, Paper II\",\n  \"addressee\": \"Lakshmi Narayanan\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-24\",\n  \"time\": \"13:15\",\n  \"place\": \"St. Anne's Composite PU College, Fort Road, Tirumalpet\",\n  \"amount\": null\n}\n```",
+   "seconds": 9.82,
+   "prompt_tokens": 2785,
+   "new_tokens": 102
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"State Teacher Eligibility Test Cell\",\n  \"about\": \"Teacher Eligibility Test, Paper II\",\n  \"addressee\": \"Lakshmi Narayanan\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-24\",\n  \"time\": \"13:15\",\n  \"place\": \"St. Anne's Composite PU College, Fort Road, Tirumalpet\",\n  \"amount\": null\n}\n```",
+   "seconds": 9.81,
+   "prompt_tokens": 2785,
+   "new_tokens": 102
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.13,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  }
+ }
+}

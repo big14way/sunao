@@ -1,0 +1,24 @@
+{
+ "id": "med-03",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Arogya Sagar Hospital\",\n  \"about\": \"Follow-up appointment\",\n  \"addressee\": \"Sunita Devi\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-09\",\n  \"time\": \"10:15\",\n  \"place\": \"OPD ROOM 12, FIRST FLOOR\",\n  \"amount\": 200\n}\n```",
+   "seconds": 10.13,
+   "prompt_tokens": 3172,
+   "new_tokens": 92
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Arogya Sagar Hospital\",\n  \"about\": \"Follow-up appointment\",\n  \"addressee\": \"Sunita Devi\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-09\",\n  \"time\": \"10:15\",\n  \"place\": \"OPD ROOM 12, FIRST FLOOR\",\n  \"amount\": 200\n}\n```",
+   "seconds": 10.11,
+   "prompt_tokens": 3172,
+   "new_tokens": 92
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.7,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  }
+ }
+}

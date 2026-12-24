@@ -1,0 +1,15 @@
+{
+ "key": "X51005715006",
+ "answers": {
+  "company": "GM RACK ENTERPRISE",
+  "date": "20/03/2018",
+  "address": "LOT 7F-7.02/7.03, KWCJALAN GELUGOR. JALAN KENANGA ,55200 KUALA LUMPUR.",
+  "total": "160.00"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"GM Rack Enterprise\",\n    \"date\": \"20/03/2018 5:10:20 PM\",\n    \"address\": \"Lot 7F-7.02/7.03 , KWCJalan Gelugor . Jalan Kenanga ,55200 Kuala Lumpur.\",\n    \"total\": \"160.00\"\n}\n```",
+  "seconds": 6.96,
+  "prompt_tokens": 1277,
+  "new_tokens": 80
+ }
+}

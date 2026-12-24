@@ -1,0 +1,15 @@
+{
+ "key": "X51005719863",
+ "answers": {
+  "company": "SEN LEE HEONG RESTAURANT",
+  "date": "12-01-2018",
+  "address": "G-0-1 ,M.AVENUE NO.1 ,JLN 1/38A, SEGAMBUT BAHAGIA,51200, K.LUMPUL",
+  "total": "77.40"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"SEN LEE HEONG RESTAURANT\",\n    \"date\": \"12-01-2018\",\n    \"address\": \"G-0-1,M.AVENUE NO.1,JLN 1/38A, SEGAMBUT BAHAGIA,51200,K.LUMPUL\",\n    \"total\": \"77.40\"\n}\n```",
+  "seconds": 10.14,
+  "prompt_tokens": 2683,
+  "new_tokens": 84
+ }
+}

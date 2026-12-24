@@ -1,0 +1,15 @@
+{
+ "key": "X51005582745",
+ "answers": {
+  "company": "MODERN DEPOT SDN BHD",
+  "date": "04/12/2016",
+  "address": "NO.19, PT18685, JALAN JAMBU MELAKA 2, JINJANG SELATAN, KEPONG.",
+  "total": "150.00"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"MODERN DEPOT SDN BHD\",\n    \"date\": \"04/12/2016\",\n    \"address\": \"NO.19, PT18685, JALAN JAMBU MELAKA 2, JINJANG SELATAN, KEPONG.\",\n    \"total\": \"150.00\"\n}\n```",
+  "seconds": 10.61,
+  "prompt_tokens": 2989,
+  "new_tokens": 81
+ }
+}

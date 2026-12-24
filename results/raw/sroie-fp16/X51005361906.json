@@ -1,0 +1,15 @@
+{
+ "key": "X51005361906",
+ "answers": {
+  "company": "TED HENG STATIONERY & BOOKS",
+  "date": "27/01/2018",
+  "address": "NO. 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN",
+  "total": "27.35"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"TEO HENG STATIONERY & BOOKS\",\n    \"date\": \"27/01/2018\",\n    \"address\": \"NO. 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN\",\n    \"total\": \"27.35\"\n}\n```",
+  "seconds": 10.35,
+  "prompt_tokens": 2892,
+  "new_tokens": 80
+ }
+}

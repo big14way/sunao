@@ -1,0 +1,15 @@
+{
+ "key": "X51006311714",
+ "answers": {
+  "company": "GUARDIAN HEALTH AND BEAUTY SDN BHD",
+  "date": "01/01/18",
+  "address": "SOLARIS MOUNT KIARA NO.8 & 10, GF SOLARIS MOUNT KUARA JLN SOLARIS 5",
+  "total": "22.45"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"Guardian Health And Beauty Sdn Bhd\",\n    \"date\": \"01/01/18\",\n    \"address\": \"NO.8 & 10, GF SOLARIS MOUNT KUARA JLN SOLARIS 5\",\n    \"total\": \"22.45\"\n}\n```",
+  "seconds": 9.1,
+  "prompt_tokens": 2683,
+  "new_tokens": 71
+ }
+}

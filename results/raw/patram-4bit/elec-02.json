@@ -1,0 +1,24 @@
+{
+ "id": "elec-02",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"KAVERI GRID ELECTRICITY SUPPLY CO.\",\n  \"about\": \"L.T. BILL FOR DECEMBER 2026\",\n  \"addressee\": \"Lakshmi Narayanan\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-11\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 3427.0\n}\n```",
+   "seconds": 10.78,
+   "prompt_tokens": 3172,
+   "new_tokens": 96
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"KAVERI GRID ELECTRICITY SUPPLY CO.\",\n  \"about\": \"L.T. BILL FOR DECEMBER 2026\",\n  \"addressee\": \"Lakshmi Narayanan\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-11\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 3427.0\n}\n```",
+   "seconds": 10.4,
+   "prompt_tokens": 3172,
+   "new_tokens": 96
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.62,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  }
+ }
+}

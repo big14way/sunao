@@ -1,0 +1,15 @@
+{
+ "key": "X51005433556",
+ "answers": {
+  "company": "YHM AEON TEBRAU CITY",
+  "date": "11/03/2018",
+  "address": "S117, SECOND FLOOR, AEON TEBRAU CITY, 1, JALAN DESA TEBRAU, TAMAN DESA TEBRAU, 81100 JOHOR BAHRU, JOHOR.",
+  "total": "49.70"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"YHM Aeon Tebrau City\",\n    \"date\": \"11/03/2018\",\n    \"address\": \"S117, Second Floor, Aeon Tebrau City, 1, Jalan Desa Tebrau, Taman Desa Tebrau, 81100 Johor Bahru, Johor.\",\n    \"total\": \"49.70\"\n}\n```",
+  "seconds": 11.18,
+  "prompt_tokens": 2892,
+  "new_tokens": 90
+ }
+}

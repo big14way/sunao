@@ -1,0 +1,15 @@
+{
+ "key": "X51005684949",
+ "answers": {
+  "company": "WESTERN EASTERN STATIONERY SDN. BHD",
+  "date": "26-02-2018",
+  "address": "42-46, JLN SULTAN AZLAN SHAH 51200 KUALA LUMPUR",
+  "total": "7.42"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"WESTERN EASTERN STATIONERY SDN. BHD\",\n    \"date\": \"26-02-2018\",\n    \"address\": \"42-46, JLN SULTAN AZLAN SHAH 51200 KUALA LUMPUR\",\n    \"total\": \"RM7.42\"\n}\n```",
+  "seconds": 6.28,
+  "prompt_tokens": 1061,
+  "new_tokens": 75
+ }
+}

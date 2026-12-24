@@ -1,0 +1,15 @@
+{
+ "key": "X51005724623",
+ "answers": {
+  "company": "KEDA PAPAN YEW CHJAN",
+  "date": "08/03/2018",
+  "address": "LOT 276 JALAN BANTING 800 DEN SELANGOR.",
+  "total": "312.70"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"KEDAI APAN YEW CH JAN\",\n    \"date\": \"08/03/2018\",\n    \"address\": \"LOT 276 JALAN BANTING 43800 DENGKUI SELANGOR.\",\n    \"total\": \"312.70\"\n}\n```",
+  "seconds": 8.27,
+  "prompt_tokens": 2989,
+  "new_tokens": 68
+ }
+}

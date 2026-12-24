@@ -1,0 +1,15 @@
+{
+ "key": "X51005719889",
+ "answers": {
+  "company": "HENG KEE DELIGHTS BAK KUT TEH.",
+  "date": "04/01/2018",
+  "address": "NO31 , JALAN 3/62A , BANDAR MENJALARA KEPONG. 52100 KUALA LUMPUR",
+  "total": "42.00"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"HENG KEE DELIGHTS BAK KUT TEH.\",\n    \"date\": \"04/01/2018 7:42:10 AM\",\n    \"address\": \"NO31, JALAN 3/62A, BANDAR MENJALARA KEPOONG. 52100 KUALA LUMPUR\",\n    \"total\": \"RM 42.00\"\n}\n```",
+  "seconds": 9.91,
+  "prompt_tokens": 2989,
+  "new_tokens": 94
+ }
+}

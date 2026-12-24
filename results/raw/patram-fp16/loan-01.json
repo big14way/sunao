@@ -1,0 +1,30 @@
+{
+ "id": "loan-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Sahyadri People's Bank\",\n  \"about\": \"Overdue instalment in your personal loan\",\n  \"addressee\": \"Kavita Patil\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-31\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 6375.0\n}\n```",
+   "seconds": 11.6,
+   "prompt_tokens": 3172,
+   "new_tokens": 89
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Sahyadri People's Bank\",\n  \"about\": \"Overdue instalment in your personal loan\",\n  \"addressee\": \"Kavita Patil\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-31\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 6375.0\n}\n```",
+   "seconds": 11.57,
+   "prompt_tokens": 3172,
+   "new_tokens": 89
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.94,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "Sahyadri People's Bank\n\nRetail Loans Cell\nShivaji Path, Wadgaon 412 106\n\n<b>Sub: Overdue instalment in your personal loan</b>\n\nRef. No. SPB/RLC/OD/2026/4471\n\nDate: 16/12/2026\n\nTo,\n\nKavita Patil\n\nAt Post Malwadi, Tal. Wadgaon\n\nDist. Pune 412 106\n\nDear Customer,\n\nLoan Account No. PL 5520 0091 337. The instalment of ₹ 6,250.00 that was due on 05/12/2026 has not been received in your loan account.\n\n<table><tr><th>Particulars</th><th>Amount (₹)</th></tr><tr><td>Instalment due on 05/12/2026</td><td>6,250.00</td></tr><tr><td>Late payment charge</td><td>125.00</td></tr><tr><td>Total overdue</td><td>6,375.00</td></tr></table>\n\nPlease pay ₹ 6,375.00 on or before 31/12/2026 at any branch or through net banking. Your next instalment of ₹ 6,250.00 falls due on 05/01/2027.\n\nDelay in payment is reported to credit information companies and affects your credit score.\n\nYours faithfully,\nManager, Retail Loans Cell\nSahyadri People's Bank\n\nSynthetic test document made for the Sunab evaluation set. Not a real notice.",
+   "seconds": 31.88,
+   "prompt_tokens": 2839,
+   "new_tokens": 345
+  }
+ }
+}

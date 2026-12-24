@@ -1,0 +1,15 @@
+{
+ "key": "X51005442322",
+ "answers": {
+  "company": "GRAND COMPANIONS SDN BHD",
+  "date": "03 MAR 19",
+  "address": "LOT G112, AEON MALL TEBRAU CITY NO 1 JALAN DESA TEBRAU 81100 JOHOR BAHRU",
+  "total": "269.40"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"TONY ROMA'S AEON TE BRAU CITY\",\n    \"date\": \"03 Mar 18\",\n    \"address\": \"LOT G112, AEON MALL TE BRAU CITY NO 1 JALAN DESA TE BRAU 81100 JOHOR BAHRU\",\n    \"total\": \"269.40\"\n}\n```",
+  "seconds": 8.92,
+  "prompt_tokens": 2892,
+  "new_tokens": 81
+ }
+}

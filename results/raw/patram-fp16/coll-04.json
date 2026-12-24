@@ -1,0 +1,30 @@
+{
+ "id": "coll-04",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Nidaan Diagnostics\",\n  \"about\": \"Sample receipt for medical tests\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-27\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 9.8,
+   "prompt_tokens": 2785,
+   "new_tokens": 79
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Nidaan Diagnostics\",\n  \"about\": \"Sample receipt for medical tests\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-27\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 9.77,
+   "prompt_tokens": 2785,
+   "new_tokens": 79
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [\n    \"BALANCE DUE\"\n  ],\n  \"cut_off\": \"none\"\n}\n```",
+   "seconds": 5.61,
+   "prompt_tokens": 2583,
+   "new_tokens": 29
+  },
+  "plain": {
+   "text": "Nidaan Diagnostics\n\nNear District Hospital, Sehore 466 001\n\nSAMPLE RECEIPT\n\nLab No: ND/2612/0418 Date: 26-12-2026 08:10\n\nPatient: Meenakshi Iyer Age/Sex: 61 / F\n\nRef. by: Dr. S. Kulkarni\n\n<table><tr><th>Test</th><th>Rs.</th></tr><tr><td>HbA1c</td><td>450.00</td></tr><tr><td>Lipid profile</td><td>600.00</td></tr><tr><td>Serum creatinine</td><td>200.00</td></tr><tr><td>Total</td><td>1,250.00</td></tr><tr><td>Paid (advance)</td><td>900.00</td></tr></table>\n\n<b>BALANCE DUE :</b> [REDACTED]\n\nREPORT READY : 27-12-2026 after 5:00 PM\n\nCOLLECT AT : LAB RECEPTION\n\nBalance to be paid when you collect the report. Reports are also sent by SMS link to the registered mobile after full payment.\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 25.09,
+   "prompt_tokens": 2452,
+   "new_tokens": 281
+  }
+ }
+}

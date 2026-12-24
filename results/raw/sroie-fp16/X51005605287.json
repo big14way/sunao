@@ -1,0 +1,15 @@
+{
+ "key": "X51005605287",
+ "answers": {
+  "company": "AEON CO. (M) BHD",
+  "date": "14/03/2018",
+  "address": "3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR",
+  "total": "12.25"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"AEON CO. (M) BHD\",\n    \"date\": \"14/03/2018\",\n    \"address\": \"3RD FLR, AEON TAMAN MALURI SC JLN JEJAKA, TAMAN MALURI CHERAS, 55100 KUALA LUMPUR\",\n    \"total\": \"12.25\"\n}\n```",
+  "seconds": 8.82,
+  "prompt_tokens": 2037,
+  "new_tokens": 85
+ }
+}

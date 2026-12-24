@@ -1,0 +1,24 @@
+{
+ "id": "disc-04",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Sabarmati Urban Power Ltd\",\n  \"about\": \"Reminder before disconnection of supply\",\n  \"addressee\": \"Bhaskar Rao\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-22\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 6.89,
+   "prompt_tokens": 1968,
+   "new_tokens": 80
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Sabarmati Urban Power Ltd\",\n  \"about\": \"Reminder before disconnection of supply\",\n  \"addressee\": \"Bhaskar Rao\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-22\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 6.87,
+   "prompt_tokens": 1968,
+   "new_tokens": 80
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [],\n  \"cut_off\": \"bottom\"\n}",
+   "seconds": 3.07,
+   "prompt_tokens": 1766,
+   "new_tokens": 16
+  }
+ }
+}

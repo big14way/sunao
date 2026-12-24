@@ -1,0 +1,15 @@
+{
+ "key": "X51005742110",
+ "answers": {
+  "company": "YONG CEN ENTERPRISE",
+  "date": "06/01/2018",
+  "address": "9, JALAN SUBANG JASA 3, 40150 SHAH ALAM, SELANGOR.",
+  "total": "65.70"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"YONG CEN ENTERPRISE\",\n    \"date\": \"06/01/2018\",\n    \"address\": \"9, JALAN SUBANG JASA 3, 40150 SHAH ALAM, SELANGOR.\",\n    \"total\": \"65.70\"\n}\n```",
+  "seconds": 6.52,
+  "prompt_tokens": 2037,
+  "new_tokens": 70
+ }
+}

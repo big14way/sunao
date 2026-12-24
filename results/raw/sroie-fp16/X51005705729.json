@@ -1,0 +1,15 @@
+{
+ "key": "X51005705729",
+ "answers": {
+  "company": "ASO ELECTRICAL TRADING SDN BHD",
+  "date": "13/10/2017",
+  "address": "NO 31G, JALAN SEPADU C 25/C, SECTION 25, TAMAN INDUSTRIES, AXIS 40400 SHAH ALAM, SELANGOR.",
+  "total": "94.60"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"ASO ELECTRICAL TRADING SDN BHD\",\n    \"date\": \"13/10/2017\",\n    \"address\": \"NO 31G, JALAN SEPADU C 25/C, SECTION 25, TAMAN INDUSTRIES, AXIS 40400 SHAH ALAM, SELANGOR.\",\n    \"total\": \"94.60\"\n}\n```",
+  "seconds": 10.53,
+  "prompt_tokens": 2683,
+  "new_tokens": 89
+ }
+}

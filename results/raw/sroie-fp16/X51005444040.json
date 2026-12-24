@@ -1,0 +1,15 @@
+{
+ "key": "X51005444040",
+ "answers": {
+  "company": "BENS INDEPENDENT GROCER SDN. BHD",
+  "date": "09/03/18",
+  "address": "LOT 6, JALAN BATAI, PLAZA BATAI, DAMANSARA HEIGHTS 50490, KUALA LUMPUR",
+  "total": "133.70"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"BENS INDEPENDENT GROCER SDN. BHD\",\n    \"date\": \"09/03/18\",\n    \"address\": \"Lot 6, Jalan Batai, Plaza Batai, Damansara Heights 50490, Kuala Lumpur\",\n    \"total\": \"133.70\"\n}\n```",
+  "seconds": 9.58,
+  "prompt_tokens": 2683,
+  "new_tokens": 77
+ }
+}

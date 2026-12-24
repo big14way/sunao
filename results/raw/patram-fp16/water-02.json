@@ -1,0 +1,30 @@
+{
+ "id": "water-02",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"NAGAR PALIKA PARISHAD DEVGARH\",\n  \"about\": \"Water tax bill for the quarter\",\n  \"addressee\": \"Harpreet Kaur\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-15\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 760.0\n}\n```",
+   "seconds": 7.85,
+   "prompt_tokens": 1341,
+   "new_tokens": 91
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"NAGAR PALIKA PARISHAD DEVGARH\",\n  \"about\": \"JAL KAR BILL / WATER TAX BILL\",\n  \"addressee\": \"UPBHOKTA KA NAAM\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-15\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 760.0\n}\n```",
+   "seconds": 11.2,
+   "prompt_tokens": 2785,
+   "new_tokens": 96
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}\n```",
+   "seconds": 2.57,
+   "prompt_tokens": 1139,
+   "new_tokens": 20
+  },
+  "plain": {
+   "text": "-----\n<b>NAGAR PALIKA PARISHAD DEVGARH</b>\nJAL PRADAYA SHAKHA (WATER SUPPLY SECTION)\n-----\n\n<b>JAL KAR BILL / WATER TAX BILL</b>\n\nNAL CONNECTION NO : W09/W/0771\n\nBILL NO : 4418\n\nDINANK : 16/12/2026\n\nUPBHOKTA KA NAAM\nHarpreet Kaur\nWard 9, Gurudwara Gall\nDevgarh 464 228\n\n<table><tr><th>VIVARAN</th><th>RASHI RS.</th></tr><tr><td>JAL KAR OCT-2026</td><td>190.00</td></tr><tr><td>JAL KAR NOV-2026</td><td>190.00</td></tr><tr><td>JAL KAR DEC-2026</td><td>190.00</td></tr><tr><td>PICHHLA BAKAYA</td><td>150.00</td></tr><tr><td>ADHIBHAR (SURCHARGE)</td><td>40.00</td></tr></table><table><tr><td><b>KUL DEY RASHI</b></td><td><b>: RS. 760.00</b></td></tr><tr><td><b>ANTIM TITHI</b></td><td><b>: 15/01/2027</b></td></tr></table>\n\nANTIM TITHI KE BAAD 10 PRATISHT ADHIBHAR DEY NOGA. BHUGTAN NAGAR PALIKA KE CASH COUNTER PAR KAREIN.\nTEEN MAAH SE ADHIK BAKAYA HONE PAR NAL CONNECTION KAAT DIYA JAYEGA.\n\nRAJASVA NIRIKSHAM\nNAGAR PALIKA PARISHAD DEVGARH\n\nSynthetic not document made for the form evaluation set, but a real note",
+   "seconds": 31.48,
+   "prompt_tokens": 1008,
+   "new_tokens": 439
+  }
+ }
+}

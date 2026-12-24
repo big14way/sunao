@@ -1,0 +1,30 @@
+{
+ "id": "govt-04",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"SARASWATI GYAN MANDIR HIGHER SECONDARY SCHOOL\",\n  \"about\": \"Scholarship application returned incomplete\",\n  \"addressee\": \"Debashish Roy\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-05\",\n  \"time\": null,\n  \"place\": \"SCHOOL OFFICE, ROOM 3\",\n  \"amount\": 3000\n}\n```",
+   "seconds": 11.71,
+   "prompt_tokens": 2785,
+   "new_tokens": 102
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"SARASWATI GYAN MANDIR HIGHER SECONDARY SCHOOL\",\n  \"about\": \"Scholarship application returned incomplete\",\n  \"addressee\": \"Debashish Roy\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-05\",\n  \"time\": null,\n  \"place\": \"SCHOOL OFFICE, ROOM 3\",\n  \"amount\": 3000\n}\n```",
+   "seconds": 11.69,
+   "prompt_tokens": 2785,
+   "new_tokens": 102
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.38,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "<b>SARASWATI GYAN MANDIR HIGHER SECONDARY SCHOOL</b>\n\nSTATION ROAD, WADGAON 412 106\n\nSCHOLARSHIP CELL\n\n<b>DEFICIENCY MEMO - POST MATRIC SCHOLARSHIP 2026-27</b>\n\nMEMO NO : SGM/SCH/26-27/057\n\nDATE : 18/12/2026\n\nTO\n\nDebashish Roy (parent of Ananya Roy, Class XI-B)\nFlat 3, Sai Krupa Society, Station Road\nWadgaon 412 106\n\nAPPLICATION ID : PMS2627/WDG/0019442\n\nTHE SCHOLARSHIP APPLICATION OF YOUR WARD HAS BEEN RETURNED BY THE DISTRICT OFFICE AS INCOMPLETE. THE FOLLOWING DOCUMENTS ARE MISSING:\n\n1. INCOME CERTIFICATE OF PARENT ISSUED AFTER 01/04/2026\n2. FIRST PAGE OF THE STUDENT'S BANK PASSBOOK\n3. CLASS X MARK SHEET (SELF-ATTESTED COPY)\n\n<b>SUBMIT THE ABOVE DOCUMENTS AT : SCHOOL OFFICE, ROOM 3</b>\n\n<b>LAST DATE : 05/01/2027</b>\n\nAPPLICATIONS NOT COMPLETED BY THE LAST DATE WILL BE REJECTED BY THE PORTAL AND CANNOT BE RE-OPENED. SCHOLARSHIP AMOUNT FOR THE YEAR IS RS. 3,000.00, PAID BY THE DEPARTMENT DIRECTLY INTO THE STUDENT'S ACCOUNT.\n\nSCHOLARSHIP IN-CHARGE\nSARASWATI GYAN MANDIR HIGHER SECONDARY SCHOOL\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice",
+   "seconds": 31.87,
+   "prompt_tokens": 2452,
+   "new_tokens": 364
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "kyc-03",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Sahyadri People's Bank\",\n  \"about\": \"Re-KYC of your account - final reminder\",\n  \"addressee\": \"Debashish Roy\",\n  \"action\": \"submit\",\n  \"date\": \"2026-12-31\",\n  \"time\": null,\n  \"place\": \"Market Yard Branch, Wadgaon\",\n  \"amount\": 1204.55\n}\n```",
+   "seconds": 6.59,
+   "prompt_tokens": 1341,
+   "new_tokens": 97
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Sahyadri People's Bank\",\n  \"about\": \"Re-KYC of your account - final reminder\",\n  \"addressee\": \"Debashish Roy\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-31\",\n  \"time\": null,\n  \"place\": \"Market Yard Branch, Wadgaon\",\n  \"amount\": 1204.55\n}",
+   "seconds": 9.23,
+   "prompt_tokens": 2785,
+   "new_tokens": 93
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 1.93,
+   "prompt_tokens": 1139,
+   "new_tokens": 12
+  }
+ }
+}

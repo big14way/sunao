@@ -1,0 +1,24 @@
+{
+ "id": "loan-02",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"SAKHI SAHYOG MICROFINANCE\",\n  \"about\": \"Installment demand slip\",\n  \"addressee\": \"Sunita Devi\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-06\",\n  \"time\": \"11:00\",\n  \"place\": null,\n  \"amount\": 1150.0\n}\n```",
+   "seconds": 9.02,
+   "prompt_tokens": 2785,
+   "new_tokens": 89
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"SAKHI SAHYOG MICROFINANCE\",\n  \"about\": \"Installment demand slip\",\n  \"addressee\": \"Sunita Devi\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-06\",\n  \"time\": \"11:00\",\n  \"place\": null,\n  \"amount\": 1150.0\n}\n```",
+   "seconds": 9.03,
+   "prompt_tokens": 2785,
+   "new_tokens": 89
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.13,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  }
+ }
+}

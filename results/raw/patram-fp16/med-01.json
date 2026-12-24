@@ -1,0 +1,30 @@
+{
+ "id": "med-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Jeevan Jyoti Medical Store\",\n  \"about\": \"Cash memo for medical supplies\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-21\",\n  \"time\": \"18:42\",\n  \"place\": null,\n  \"amount\": 486.00\n}\n```",
+   "seconds": 10.63,
+   "prompt_tokens": 2785,
+   "new_tokens": 89
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Jeevan Jyoti Medical Store\",\n  \"about\": \"Cash memo for medicines and glucose strips\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-21\",\n  \"time\": \"18:42\",\n  \"place\": null,\n  \"amount\": 486.00\n}\n```",
+   "seconds": 10.8,
+   "prompt_tokens": 2785,
+   "new_tokens": 91
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}\n```",
+   "seconds": 4.98,
+   "prompt_tokens": 2583,
+   "new_tokens": 20
+  },
+  "plain": {
+   "text": "Jeevan Jyoti Medical Store\n\nShop 4, Hospital Road, Sehore 466 001\n\nD.L. No. 20B/SH/1184 GSTIN 23AAAAA0000A1Z5\n\nCASH MEMO\n\nBill No: JJ/26-27/11842 Date: 21-12-2026 18:42\n\nPatient: Meenakshi Iyer\n\nDoctor: Dr. S. Kulkarni\n\n<table><tr><th>Item</th><th>Qty</th><th>MRP</th><th>Amt</th></tr><tr><td>Metformin 500 mg tab</td><td>30</td><td>2.10</td><td>63.00</td></tr><tr><td>Telmisartan 40 mg tab</td><td>30</td><td>6.80</td><td>204.00</td></tr><tr><td>Atorvastatin 10 mg tab</td><td>15</td><td>9.40</td><td>141.00</td></tr><tr><td>Glucometer strips (25)</td><td>1</td><td>110.00</td><td>110.00</td></tr><tr><td>Sub total</td><td></td><td>518.00</td><td></td></tr><tr><td>Discount (6%)</td><td></td><td>-31.08</td><td></td></tr><tr><td>Round off</td><td></td><td>-0.92</td><td></td></tr></table>\n\n<b>NET AMOUNT ₹ 486.00</b>\n\n<b>PAID BY UPI - THANK YOU</b>\n\nGoods once sold will not be taken back. Medicines to be taken only as advised by your doctor.\n\nPharmacist\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice",
+   "seconds": 37.74,
+   "prompt_tokens": 2452,
+   "new_tokens": 438
+  }
+ }
+}

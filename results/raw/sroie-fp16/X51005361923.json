@@ -1,0 +1,15 @@
+{
+ "key": "X51005361923",
+ "answers": {
+  "company": "SWC ENTERPRISE SDN BHD",
+  "date": "02/01/2018",
+  "address": "8 & 10, JALAN IJOK PERMAI 1, PUSAT NIAGA IJOK PERMAI, 48000 IJOK, SELANGOR.",
+  "total": "4.20"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"SWC ENTERPRISE SDN BHD\",\n    \"date\": \"02/01/2018\",\n    \"address\": \"8 & 10, Jalan Ijok Permai 1, Pusat Niaga Ijok Permai, 48000 Ijok, Selangor.\",\n    \"total\": \"4.20\"\n}\n```",
+  "seconds": 10.69,
+  "prompt_tokens": 2892,
+  "new_tokens": 84
+ }
+}

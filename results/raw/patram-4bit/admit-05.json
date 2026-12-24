@@ -1,0 +1,24 @@
+{
+ "id": "admit-05",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Lokseva Recruitment Board\",\n  \"about\": \"Typing skill test admission\",\n  \"addressee\": \"Harpreet Kaur\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-19\",\n  \"time\": \"UNREADABLE\",\n  \"place\": \"Computer Lab 2, Government Polytechnic, Itarsi Road, Narmadapur\",\n  \"amount\": null\n}",
+   "seconds": 9.49,
+   "prompt_tokens": 2785,
+   "new_tokens": 97
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Lokseva Recruitment Board\",\n  \"about\": \"Typing skill test admission\",\n  \"addressee\": \"Harpreet Kaur\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-19\",\n  \"time\": \"UNREADABLE\",\n  \"place\": \"Computer Lab 2, Government Polytechnic, Itarsi Road, Narmadapur\",\n  \"amount\": null\n}",
+   "seconds": 9.51,
+   "prompt_tokens": 2785,
+   "new_tokens": 97
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"Reporting Time\"], \"cut_off\": \"none\"}",
+   "seconds": 4.3,
+   "prompt_tokens": 2583,
+   "new_tokens": 15
+  }
+ }
+}

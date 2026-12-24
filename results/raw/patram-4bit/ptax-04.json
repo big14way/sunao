@@ -1,0 +1,24 @@
+{
+ "id": "ptax-04",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Nagar Palika Parishad Devgarh\",\n  \"about\": \"Property tax demand\",\n  \"addressee\": \"Kavita Patil\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-22\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 8.45,
+   "prompt_tokens": 2785,
+   "new_tokens": 80
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Nagar Palika Parishad Devgarh\",\n  \"about\": \"Property tax demand\",\n  \"addressee\": \"Kavita Patil\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-22\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 8.45,
+   "prompt_tokens": 2785,
+   "new_tokens": 80
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [\"कुल देय राशि / Total payable:\"],\n  \"cut_off\": \"none\"\n}",
+   "seconds": 5.4,
+   "prompt_tokens": 2583,
+   "new_tokens": 33
+  }
+ }
+}

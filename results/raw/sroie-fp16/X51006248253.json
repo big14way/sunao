@@ -1,0 +1,15 @@
+{
+ "key": "X51006248253",
+ "answers": {
+  "company": "DREAM ARTS",
+  "date": "29/03/2018",
+  "address": "L 2-047, LEVEL 2, VIVACITY MEGAMALL, JALAN WAN ALWI, 93350 KUCHING",
+  "total": "15.00"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"Dream Arts\",\n    \"date\": \"29/03/2018 07:35:38 PM\",\n    \"address\": \"L 2-047, LEVEL 2, VIVACITY MEGAMALL, JALAN WAN ALWI, 93350 KUCHING\",\n    \"total\": \"15.00\"\n}\n```",
+  "seconds": 9.1,
+  "prompt_tokens": 2343,
+  "new_tokens": 80
+ }
+}

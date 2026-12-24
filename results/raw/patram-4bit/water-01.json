@@ -1,0 +1,24 @@
+{
+ "id": "water-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Chandanpur Jal Board\",\n  \"about\": \"Water and Sewerage Bill\",\n  \"addressee\": \"Anjali Mehta\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-07\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 400.0\n}\n```",
+   "seconds": 9.57,
+   "prompt_tokens": 3172,
+   "new_tokens": 83
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Chandanpur Jal Board\",\n  \"about\": \"Water and Sewerage Bill\",\n  \"addressee\": \"Anjali Mehta\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-07\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 400.0\n}",
+   "seconds": 9.28,
+   "prompt_tokens": 3172,
+   "new_tokens": 79
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.69,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  }
+ }
+}

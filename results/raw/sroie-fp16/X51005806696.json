@@ -1,0 +1,15 @@
+{
+ "key": "X51005806696",
+ "answers": {
+  "company": "IMAGE PRINTEC (M) SDN BHD",
+  "date": "23/02/2018",
+  "address": "NO. 12A-G, JALAN WANGSA DELIMA 11, D'WANGSA WANGSA MAJU, 53300 KUALA LUMPUR.",
+  "total": "7.20"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"IMAGE PRINTEC (M) SDN BHD\",\n    \"date\": \"23/02/2018 7:44:16\",\n    \"address\": \"No. 12A-G, Jalan Wangsa Delima 11, D'wangsa Wangsa Maju, 53300 Kuala Lumpur.\",\n    \"total\": \"7.65\"\n}\n```",
+  "seconds": 8.31,
+  "prompt_tokens": 1697,
+  "new_tokens": 86
+ }
+}

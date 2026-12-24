@@ -1,0 +1,15 @@
+{
+ "key": "X51005447844",
+ "answers": {
+  "company": "RESTAURANT JIAWEI JIAWEI HOUSE",
+  "date": "23/2/2018",
+  "address": "13, JLN TASIK UTAMA 8 MEDAN NIAGA DAMAI SG BESI",
+  "total": "110.00"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"RESTAURANT JIAWEI\",\n    \"date\": \"23/2/2018 20:04:08\",\n    \"address\": \"13, JLN IASIK UTAMA 8 MEDAN NIAGA DAMAI SG BESI 57000 KL\",\n    \"total\": \"RM 110.00\"\n}\n```",
+  "seconds": 8.46,
+  "prompt_tokens": 2683,
+  "new_tokens": 82
+ }
+}

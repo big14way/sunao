@@ -1,0 +1,30 @@
+{
+ "id": "disc-04",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Sabarmati Urban Power Ltd\",\n  \"about\": \"Reminder before disconnection of supply\",\n  \"addressee\": \"Bhaskar Rao\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-22\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": null\n}\n```",
+   "seconds": 8.3,
+   "prompt_tokens": 1968,
+   "new_tokens": 81
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Sabarmati Urban Power Ltd\",\n  \"about\": \"Reminder before disconnection of supply\",\n  \"addressee\": \"Bhaskar Rao\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-22\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": null\n}\n```",
+   "seconds": 8.28,
+   "prompt_tokens": 1968,
+   "new_tokens": 81
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [],\n  \"cut_off\": \"bottom\"\n}",
+   "seconds": 3.27,
+   "prompt_tokens": 1766,
+   "new_tokens": 16
+  },
+  "plain": {
+   "text": "Sabarmati Urban Power Ltd\n\nRecovery Cell, Urja Bhavan\nRing Road, Chandanpur 480 001\nHelpline 1912\n\n<b>Subject: Reminder before disconnection of supply</b>\n\nRef: SUP/REC/DN/26-27/20418\n\nDate: 22 December 2026\n\nTo,\n\nBhaskar Rao\n\nPlot 61, Sector 9, Vidya Nagar\n\nChandanpur 480 006\n\nDear Consumer,\n\nConsumer No. 3104 2209 874. Our records show that your electricity bills for October and November 2026 have not been paid. We request you to treat this letter as a reminder.\n\nWe understand that a payment can be missed. You may pay at any collection centre, by UPI, or on the Sabarmati Urban Power app. If you have paid in the last three days, please ignore this letter.",
+   "seconds": 15.79,
+   "prompt_tokens": 1635,
+   "new_tokens": 190
+  }
+ }
+}

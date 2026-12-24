@@ -1,0 +1,24 @@
+{
+ "id": "med-02",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Arogya Sagar Hospital\",\n  \"about\": \"Interim bill for in-patient Debashish Roy\",\n  \"addressee\": \"Debashish Roy\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-28\",\n  \"time\": null,\n  \"place\": \"billing desk\",\n  \"amount\": 8400.0\n}\n```",
+   "seconds": 10.12,
+   "prompt_tokens": 3172,
+   "new_tokens": 92
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Arogya Sagar Hospital\",\n  \"about\": \"Interim bill for Debashish Roy\",\n  \"addressee\": \"Debashish Roy\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-28\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 8400.0\n}",
+   "seconds": 9.54,
+   "prompt_tokens": 3172,
+   "new_tokens": 83
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.69,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  }
+ }
+}

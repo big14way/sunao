@@ -1,0 +1,15 @@
+{
+ "key": "X51005200931",
+ "answers": {
+  "company": "PERNIAGAAN ZHENG HUI",
+  "date": "09/02/2018",
+  "address": "NO.59 JALAN PERMAS 9/5 BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU",
+  "total": "436.20"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"PERNIAGAAN ZHENG HUI\",\n    \"date\": \"09/02/2018\",\n    \"address\": \"NO.59 JALAN PERMAS 9/6 BANDAR BARU PERMAS JAYA 81750 JOHOR BAHRU\",\n    \"total\": \"436.20\"\n}\n```",
+  "seconds": 8.11,
+  "prompt_tokens": 2505,
+  "new_tokens": 81
+ }
+}

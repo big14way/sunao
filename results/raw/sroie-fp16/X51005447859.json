@@ -1,0 +1,15 @@
+{
+ "key": "X51005447859",
+ "answers": {
+  "company": "PASARAYA BORONG PINTAR SDN BHD",
+  "date": "14/02/2018",
+  "address": "NO 19-G& 19-1& 19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI",
+  "total": "1.45"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"PASARAYA BORONG PINTAR SDN BHD\",\n    \"date\": \"14/02/2018\",\n    \"address\": \"NO 19-G&19-1&19-2 JALAN TASIK UTAMA 4, MEDAN NIAGA TASIK DAMAI\",\n    \"total\": \"1.45\"\n}\n```",
+  "seconds": 10.3,
+  "prompt_tokens": 2683,
+  "new_tokens": 86
+ }
+}

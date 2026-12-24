@@ -1,0 +1,24 @@
+{
+ "id": "fee-04",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"SHANTI KUNJ CO-OPERATIVE HOUSING SOCIETY LTD\",\n  \"about\": \"Maintenance bill for the quarter\",\n  \"addressee\": \"Anjali Mehta\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 4500.0\n}\n```",
+   "seconds": 10.25,
+   "prompt_tokens": 3172,
+   "new_tokens": 94
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"SHANTI KUNJ CO-OPERATIVE HOUSING SOCIETY LTD\",\n  \"about\": \"Maintenance bill for the quarter\",\n  \"addressee\": \"Anjali Mehta\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 4500.0\n}\n```",
+   "seconds": 10.25,
+   "prompt_tokens": 3172,
+   "new_tokens": 94
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.69,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  }
+ }
+}

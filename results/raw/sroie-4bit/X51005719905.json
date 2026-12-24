@@ -1,0 +1,15 @@
+{
+ "key": "X51005719905",
+ "answers": {
+  "company": "SAINT HEART PASTRY",
+  "date": "25/03/2018",
+  "address": "29,JLN SJ 17, TMN SELAYANG JAYA, 68100 BATU CAVES, SELANGOR",
+  "total": "8.20"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"SAINT HEART PASTRY\",\n    \"date\": \"25/03/2018\",\n    \"address\": \"29,JLN SJ 17, TMN SELAYANG JAYA, 68100 BATU CAVES, SELANGOR\",\n    \"total\": \"8.20\"\n}\n```",
+  "seconds": 8.67,
+  "prompt_tokens": 2989,
+  "new_tokens": 75
+ }
+}

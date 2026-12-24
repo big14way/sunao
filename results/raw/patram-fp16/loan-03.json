@@ -1,0 +1,30 @@
+{
+ "id": "loan-03",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Bank of Aravalli\",\n  \"about\": \"Notice before auction of gold ornaments pledged with the Bank\",\n  \"addressee\": \"Ramesh Kumar Yadav\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 48920.0\n}\n```",
+   "seconds": 11.55,
+   "prompt_tokens": 3172,
+   "new_tokens": 89
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Bank of Aravalli\",\n  \"about\": \"Notice before auction of gold ornaments pledged with the Bank\",\n  \"addressee\": \"Ramesh Kumar Yadav\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 48920.0\n}\n```",
+   "seconds": 11.54,
+   "prompt_tokens": 3172,
+   "new_tokens": 89
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.91,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "plain": {
+   "text": "Bank of Aravalli\n\nSarafa Bazaar Branch\nNarmadapur 461 001\n\n<b>Subject: Notice before auction of gold ornaments pledged with the Bank</b>\n\nRef: BOA/SB/GL/2026/318\n\nDate: 20.12.2026\n\nREGISTERED POST\n\nTo,\n\nRamesh Kumar Yadav\nWard 11, Kisan Mohalla\nNarmadapur 461 001\n\nDear Sir,\n\nGold Loan Account No. GL 6031 2200 518, sanctioned on 14.12.2025 for Rs. 45,000/-. The loan fell due for repayment on 14.12.2026 and remains unpaid in spite of our reminders.\n\n<b>Particulars</b><table><tr><th></th><th><b>Amount (Rs.)</b></th></tr><tr><td>Principal</td><td>45,000.00</td></tr><tr><td>Interest up to 20.12.2026</td><td>3,690.00</td></tr><tr><td>Notice charges</td><td>230.00</td></tr><tr><td>Total dues</td><td>48,920.00</td></tr></table>\n\nYou are requested to repay the total dues of Rs. 48,920/- with further interest on or before 10 January 2027 and take back your ornaments.\n\nIf the dues are not repaid by that date, the pledged ornaments will be sold by public auction on 18 January 2027 at the branch premises and the proceeds adjusted against the loan.\n\nYours faithfully,\nBranch Manager\nBank of Aravalli, Sarafa Bazaar Branch\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 35.08,
+   "prompt_tokens": 2839,
+   "new_tokens": 384
+  }
+ }
+}

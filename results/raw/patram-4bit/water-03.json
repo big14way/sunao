@@ -1,0 +1,24 @@
+{
+ "id": "water-03",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Chandanpur Jal Board\",\n  \"about\": \"Water and Sewerage Bill\",\n  \"addressee\": \"Bhaskar Rao\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-11\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 940.0\n}",
+   "seconds": 8.42,
+   "prompt_tokens": 2785,
+   "new_tokens": 79
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Chandanpur Jal Board\",\n  \"about\": \"Water and Sewerage Bill\",\n  \"addressee\": \"Bhaskar Rao\",\n  \"action\": \"pay\",\n  \"date\": \"2026-11-12\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 940.0\n}",
+   "seconds": 8.41,
+   "prompt_tokens": 2785,
+   "new_tokens": 79
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"Due date\"], \"cut_off\": \"none\"}",
+   "seconds": 4.31,
+   "prompt_tokens": 2583,
+   "new_tokens": 15
+  }
+ }
+}

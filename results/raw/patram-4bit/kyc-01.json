@@ -1,0 +1,24 @@
+{
+ "id": "kyc-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Suvarna Rekha Bank\",\n  \"about\": \"Periodic KYC update of savings account\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-15\",\n  \"time\": null,\n  \"place\": \"Gandhi Chowk Branch, Sehore\",\n  \"amount\": null\n}",
+   "seconds": 10.1,
+   "prompt_tokens": 3172,
+   "new_tokens": 91
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Suvarna Rekha Bank\",\n  \"about\": \"Periodic update of KYC in your savings account\",\n  \"addressee\": \"Meenakshi Iyer\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-15\",\n  \"time\": null,\n  \"place\": \"Gandhi Chowk Branch, Sehore\",\n  \"amount\": null\n}",
+   "seconds": 10.24,
+   "prompt_tokens": 3172,
+   "new_tokens": 93
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.69,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  }
+ }
+}

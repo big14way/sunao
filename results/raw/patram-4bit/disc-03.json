@@ -1,0 +1,24 @@
+{
+ "id": "disc-03",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Vindhya Vidyut Vitaran Nigam Ltd\",\n  \"about\": \"Payment of arrears on electricity connection\",\n  \"addressee\": \"Kavita Patil\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-14\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 8.96,
+   "prompt_tokens": 2785,
+   "new_tokens": 89
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Vindhya Vidyut Vitaran Nigam Ltd\",\n  \"about\": \"Payment of arrears on electricity connection\",\n  \"addressee\": \"Kavita Patil\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-14\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 8.98,
+   "prompt_tokens": 2785,
+   "new_tokens": 89
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"An amount of\"], \"cut_off\": \"none\"}",
+   "seconds": 4.37,
+   "prompt_tokens": 2583,
+   "new_tokens": 16
+  }
+ }
+}

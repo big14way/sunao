@@ -1,0 +1,15 @@
+{
+ "key": "X51006008206",
+ "answers": {
+  "company": "DEWINA HOST SDN BHD",
+  "date": "2018/03/27",
+  "address": "LOT SATMZ 23, MEZZANINE LEVEL SATELLITE BUILDING KUALA LUMPUR INTERNATIONAL AIRPORT",
+  "total": "RM63.90"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"Burger King\",\n    \"date\": \"2018/03/27 23:38:45\",\n    \"address\": \"Lot SATMZ 23, Mezzanine Level Satellite Building Kuala Lumpur International Airport Dewina Host Sdn Bhd (434286-P)\",\n    \"total\": \"RM70.00\"\n}\n```",
+  "seconds": 8.24,
+  "prompt_tokens": 2037,
+  "new_tokens": 77
+ }
+}

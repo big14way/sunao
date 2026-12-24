@@ -1,0 +1,24 @@
+{
+ "id": "kyc-04",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Suvarna Rekha Bank\",\n  \"about\": \"Nominee and KYC details missing in your account\",\n  \"addressee\": \"Sunita Devi\",\n  \"action\": \"submit\",\n  \"date\": \"2026-12-18\",\n  \"time\": null,\n  \"place\": \"Civil Lines Branch, Sehore\",\n  \"amount\": null\n}",
+   "seconds": 8.99,
+   "prompt_tokens": 2785,
+   "new_tokens": 89
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Suvarna Rekha Bank\",\n  \"about\": \"Nominee and KYC details missing in your account\",\n  \"addressee\": \"Sunita Devi\",\n  \"action\": \"submit\",\n  \"date\": \"2026-12-18\",\n  \"time\": null,\n  \"place\": \"Civil Lines Branch, Sehore\",\n  \"amount\": null\n}",
+   "seconds": 9.0,
+   "prompt_tokens": 2785,
+   "new_tokens": 89
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"address proof\"], \"cut_off\": \"none\"}",
+   "seconds": 4.31,
+   "prompt_tokens": 2583,
+   "new_tokens": 15
+  }
+ }
+}

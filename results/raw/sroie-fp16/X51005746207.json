@@ -1,0 +1,15 @@
+{
+ "key": "X51005746207",
+ "answers": {
+  "company": "SUPER SEVEN CASH & CARRY SDN BHD",
+  "date": "21-03-2018",
+  "address": "NO. 1 JALAN EURO 1 OFF JALAN BATU TIGA SUNGAI BULOH SEKSYEN U3 SHAH ALAM, 40150",
+  "total": "RM18.30"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"SUPER SEVEN CASH & CARRY SDN BHD\",\n    \"date\": \"21-03-2018\",\n    \"address\": \"NO. 1 Jalan Euro 1 Off Jalan Batu Tiga Sungai Buloh Seksyen U3 Shah Alam,40150\",\n    \"total\": \"RM18.30\"\n}\n```",
+  "seconds": 10.69,
+  "prompt_tokens": 2989,
+  "new_tokens": 82
+ }
+}

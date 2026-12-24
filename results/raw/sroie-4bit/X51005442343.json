@@ -1,0 +1,15 @@
+{
+ "key": "X51005442343",
+ "answers": {
+  "company": "YONG TAT HARDWARE TRADING",
+  "date": "13/03/2018",
+  "address": "NO 4,JALAN PERJIRANAN 10, TAMAN AIR BIRU, 81700 PASIR GUDANG, JOHOR.",
+  "total": "72.00"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"YONG TAT HARDWARE TRADING\",\n    \"date\": \"13/03/2018\",\n    \"address\": \"NO 4,JALAN PERJIRANAN 10, TAMAN AIR BIRU, 81700 PASIR GUDANG, JOHOR.\",\n    \"total\": \"102.00\"\n}\n```",
+  "seconds": 8.93,
+  "prompt_tokens": 2892,
+  "new_tokens": 81
+ }
+}

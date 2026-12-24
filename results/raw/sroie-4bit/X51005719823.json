@@ -1,0 +1,15 @@
+{
+ "key": "X51005719823",
+ "answers": {
+  "company": "AA PHARMACY",
+  "date": "29/01/2018",
+  "address": "NO.47, JALAN 3/36, BUKIT SRI BINTANG, KEPONG 52100, KUALA LUMPUR",
+  "total": "46.20"
+ },
+ "call": {
+  "text": "```json\n{\n    \"company\": \"AA PHARMACY\",\n    \"date\": \"29/01/2018\",\n    \"address\": \"NO.47, JALAN 3/36, BUKIT SRI BINTANG, KEFONG 52100, KUALA LUMPUR\",\n    \"total\": \"46.20\"\n}\n```",
+  "seconds": 8.91,
+  "prompt_tokens": 2989,
+  "new_tokens": 78
+ }
+}
