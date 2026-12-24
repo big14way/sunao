@@ -88,10 +88,11 @@ def score(mode: str, raw_root: Path):
     for rule, per_key in counts.items():
         result[rule] = {}
         total = [0, 0, 0]
-        for k, (right, given, wanted) in list(per_key.items()) + [("all four", None)]:
+        for k in list(per_key) + ["all four"]:
             if k == "all four":
                 right, given, wanted = total
             else:
+                right, given, wanted = per_key[k]
                 total = [total[0] + right, total[1] + given, total[2] + wanted]
             p, r = (right / given if given else 0), (right / wanted if wanted else 0)
             result[rule][k] = {"precision": round(100 * p, 1), "recall": round(100 * r, 1),
