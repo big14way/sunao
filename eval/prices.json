@@ -1,0 +1,8 @@
+{
+  "gpu_hour_usd": 0.35,
+  "gpu": "NVIDIA T4, 16 GB, on demand",
+  "source": "https://cloud.google.com/compute/gpus-pricing",
+  "read_on": "2026-12-24",
+  "note": "Price of the GPU alone; the virtual machine it is attached to is charged separately. A setting that needs two T4s is charged for two.",
+  "inr_per_usd": 95
+}

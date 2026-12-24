@@ -1,0 +1,282 @@
+#!/usr/bin/env python3
+"""The whole evaluation in one script.
+
+    python eval/run_eval.py                    # score the saved model outputs and print every table (no GPU)
+    python eval/run_eval.py --run 4bit fp16    # first run Patram 1.5 on this machine's GPU, then score
+    python eval/run_eval.py --run 4bit --plain # also have Patram read each page out in full, for the comparison
+
+Model outputs are saved under results/raw/<system>/<notice>.json exactly as the model wrote them.
+Scoring always starts from those files, so the tables can be reprinted on a laptop, and a fresh
+GPU run overwrites them.
+"""
+import argparse
+import json
+import platform
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from sunao import prompts  # noqa: E402
+from sunao.notice import CHECKED, combine  # noqa: E402
+from sunao.parse import parse_check, parse_fields  # noqa: E402
+from sunao.score import (FIELDS, RIGHT, SILENT, WARNED, field_table, median, pct, score_read_aloud,  # noqa: E402
+                         score_reading, table)
+from sunao.speech import speak  # noqa: E402
+
+DATA = ROOT / "data" / "notices"
+RAW = ROOT / "results" / "raw"
+PRICES = json.loads((ROOT / "eval" / "prices.json").read_text())
+
+
+def notices(split: str) -> list:
+    labels = json.loads((DATA / "labels.json").read_text())
+    return [n for n in labels if split == "all" or n["split"] == split]
+
+
+# ------------------------------------------------------------------ running the systems
+
+def run_patram(mode: str, items: list, plain: bool):
+    import torch
+    import transformers
+    from PIL import Image
+
+    from sunao.patram import Patram
+    from sunao.weights import MANIFEST, fetch
+
+    folder = fetch()
+    out = RAW / f"patram-{mode}"
+    out.mkdir(parents=True, exist_ok=True)
+    reader = Patram(folder, mode)
+    for i, notice in enumerate(items, 1):
+        image = Image.open(DATA / notice["file"])
+        calls = {"fields": reader.ask(image, prompts.FIELDS, 320)}
+        for field in CHECKED:
+            calls[field] = reader.ask(image, prompts.CHECK[field], 24)
+        if plain:
+            calls["plain"] = reader.ask(image, prompts.PLAIN_OCR, 1400)
+        (out / f"{notice['id']}.json").write_text(json.dumps({"id": notice["id"], "mode": mode, "calls": calls},
+                                                             indent=1, ensure_ascii=False))
+        took = sum(calls[k]["seconds"] for k in ["fields", *CHECKED])
+        print(f"[{mode}] {i}/{len(items)} {notice['id']}: {took:.1f}s", flush=True)
+    run = {
+        "mode": mode, "model": MANIFEST["repo"], "revision": MANIFEST["revision"], "load_seconds": reader.load_seconds,
+        "gpus": [torch.cuda.get_device_name(i) for i in range(torch.cuda.device_count())],
+        "gpus_used": 1 if mode == "4bit" else torch.cuda.device_count(), "peak_gb": reader.peak_gb(),
+        "torch": torch.__version__, "transformers": transformers.__version__, "python": platform.python_version(),
+        "finished": time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime()),
+    }
+    previous = out / "_run.json"
+    if previous.exists():  # keep the record of other splits run earlier with the same settings
+        run["earlier"] = json.loads(previous.read_text()).get("finished")
+    previous.write_text(json.dumps(run, indent=1))
+    del reader
+    import gc
+    gc.collect()
+    torch.cuda.empty_cache()
+
+
+def run_tesseract(items: list):
+    """Plain OCR, top to bottom: what a general text-reading app gives a blind person today."""
+    if not shutil.which("tesseract"):
+        print("tesseract is not installed, the plain-OCR comparison is skipped (apt-get install tesseract-ocr tesseract-ocr-hin)")
+        return
+    langs = subprocess.run(["tesseract", "--list-langs"], capture_output=True, text=True).stdout.split()
+    lang = "eng+hin" if "hin" in langs else "eng"
+    out = RAW / "tesseract"
+    out.mkdir(parents=True, exist_ok=True)
+    for notice in items:
+        start = time.time()
+        done = subprocess.run(["tesseract", str(DATA / notice["file"]), "stdout", "-l", lang], capture_output=True,
+                              text=True)
+        (out / f"{notice['id']}.json").write_text(json.dumps(
+            {"id": notice["id"], "text": done.stdout, "seconds": round(time.time() - start, 2), "lang": lang},
+            indent=1, ensure_ascii=False))
+    version = subprocess.run(["tesseract", "--version"], capture_output=True, text=True).stdout.splitlines()[0]
+    (out / "_run.json").write_text(json.dumps({"version": version, "lang": lang}, indent=1))
+    print(f"tesseract ({lang}): {len(items)} notices", flush=True)
+
+
+# ------------------------------------------------------------------ scoring
+
+def load(system: str, items: list) -> dict:
+    found = {}
+    for notice in items:
+        p = RAW / system / f"{notice['id']}.json"
+        if p.exists():
+            found[notice["id"]] = json.loads(p.read_text())
+    return found
+
+
+def reading_from(raw: dict, second_look: bool) -> dict:
+    fields = parse_fields(raw["calls"]["fields"]["text"])
+    checks = {f: parse_check(f, raw["calls"][f]["text"]) for f in CHECKED} if second_look else {}
+    reading = combine(fields, checks)
+    reading["speech"] = speak(reading)
+    return reading
+
+
+def totals(scores: list):
+    got = [o for s in scores for o in s["outcomes"].values() if o is not None]
+    return len(got), got.count(RIGHT), got.count(WARNED), got.count(SILENT)
+
+
+def report(split: str) -> str:
+    items = notices(split)
+    by_id = {n["id"]: n for n in items}
+    out = [f"# Sunao evaluation, {split} set: {len(items)} notices",
+           f"{sum(bool(n['unreadable']) for n in items)} of them have a field covered or cut off; "
+           f"looks: " + ", ".join(f"{k} {sum(n['look'] == k for n in items)}" for k in sorted({n['look'] for n in items}))]
+    summary = {"split": split, "notices": len(items), "systems": {}}
+
+    scored = {}
+    for mode in ("fp16", "4bit"):
+        raw = load(f"patram-{mode}", items)
+        if len(raw) < len(items):
+            out.append(f"\n(no saved outputs for Patram 1.5 {mode} on all {len(items)} notices: {len(raw)} found)")
+            continue
+        run = json.loads((RAW / f"patram-{mode}" / "_run.json").read_text())
+        for second_look in (True, False):
+            scores = [score_reading(by_id[i], reading_from(raw[i], second_look)) for i in by_id]
+            scored[(mode, second_look)] = scores
+        scores = scored[(mode, True)]
+        name = {"fp16": "full weights (float16)", "4bit": "4-bit weights"}[mode]
+        out.append(f"\n## Sunao on Patram 1.5, {name}\n")
+        out.append(field_table(scores))
+        n, right, warned, silent = totals(scores)
+        n0, right0, warned0, silent0 = totals(scored[(mode, False)])
+        out.append(f"\nWithout the second look: right {pct(right0, n0)}, warned aloud {pct(warned0, n0)}, "
+                   f"silent error {pct(silent0, n0)}.")
+        hidden = [(s, f) for s in scores for f in by_id[s['id']]["unreadable"]]
+        said = sum(s["outcomes"][f] == RIGHT for s, f in hidden)
+        out.append(f"Covered or cut-off fields where Sunao said it could not read them: {pct(said, len(hidden))}.")
+        leak = sum(len(s["leaks"]) for s in scores)
+        private = sum(len(by_id[s["id"]]["private"]) for s in scores)
+        out.append(f"Private details spoken: {leak} of {private} printed on the pages.")
+        out.append(f"Seconds of speech until the instruction has been heard (median, at 160 words a minute): "
+                   f"{median([s['instruction_seconds'] for s in scores])}; whole message: "
+                   f"{median([s['total_seconds_spoken'] for s in scores])}.")
+
+        secs = [sum(raw[i]["calls"][k]["seconds"] for k in ["fields", *CHECKED]) for i in by_id]
+        first = [raw[i]["calls"]["fields"]["seconds"] for i in by_id]
+        mean = sum(secs) / len(secs)
+        price = PRICES["gpu_hour_usd"] * run["gpus_used"]
+        cost = mean * 1000 / 3600 * price
+        out.append(f"\nSpeed on {run['gpus_used']} x {run['gpus'][0]} ({mode}): {mean:.1f} s a page with the second look "
+                   f"({60 / mean:.1f} pages a minute), {sum(first) / len(first):.1f} s for the main reading alone; "
+                   f"slowest page {max(secs):.1f} s; peak GPU memory {run['peak_gb']} GB; "
+                   f"${cost:.2f} (Rs {cost * PRICES['inr_per_usd']:.0f}) per 1,000 pages at ${price:.2f} an hour.")
+        summary["systems"][f"patram-{mode}"] = {
+            "all_fields": dict(zip(["n", "right", "warned", "silent"], [n, right, warned, silent])),
+            "without_second_look": dict(zip(["n", "right", "warned", "silent"], [n0, right0, warned0, silent0])),
+            "per_field": {f: {k: [s["outcomes"][f] for s in scores].count(k) for k in (RIGHT, WARNED, SILENT)} for f in FIELDS},
+            "private_spoken": leak, "private_printed": private, "seconds_per_page": round(mean, 2),
+            "pages_per_minute": round(60 / mean, 2), "usd_per_1000_pages": round(cost, 3), "gpus_used": run["gpus_used"],
+            "gpu": run["gpus"][0], "peak_gb": run["peak_gb"],
+            "instruction_seconds_median": median([s["instruction_seconds"] for s in scores]),
+        }
+
+    if ("fp16", True) in scored and ("4bit", True) in scored:
+        out.append("\n## What 4-bit weights cost in accuracy\n")
+        rows = []
+        for f in FIELDS + ["all fields"]:
+            cells = []
+            for mode in ("fp16", "4bit"):
+                got = [o for s in scored[(mode, True)] for k, o in s["outcomes"].items() if o is not None and f in (k, "all fields")]
+                cells += [pct(got.count(RIGHT), len(got)), pct(got.count(SILENT), len(got))]
+            rows.append([f] + cells)
+        out.append(table(rows, ["field", "right, full", "silent error, full", "right, 4-bit", "silent error, 4-bit"]))
+
+    # the page read out top to bottom
+    aloud = {}
+    tess = load("tesseract", items)
+    if len(tess) == len(items):
+        aloud["Tesseract OCR read out"] = {i: tess[i]["text"] for i in by_id}
+    for mode in ("fp16", "4bit"):
+        raw = load(f"patram-{mode}", items)
+        if len(raw) == len(items) and all("plain" in r["calls"] for r in raw.values()):
+            aloud[f"Patram 1.5 ({mode}) plain OCR read out"] = {i: raw[i]["calls"]["plain"]["text"] for i in by_id}
+            break
+    if aloud:
+        out.append("\n## Against reading the page out from top to bottom\n")
+        rows = []
+        for name, texts in aloud.items():
+            res = [score_read_aloud(by_id[i], texts[i]) for i in by_id]
+            needing = [r for r in res if r["heard"]]
+            private = sum(len(by_id[r["id"]]["private"]) for r in res)
+            rows.append([name, pct(sum(r["complete"] for r in needing), len(needing)),
+                         median([r["instruction_seconds"] for r in res if r["complete"]]),
+                         median([r["total_seconds_spoken"] for r in res]),
+                         f"{sum(len(r['leaks']) for r in res)} of {private}"])
+            summary["systems"][name] = {"complete": sum(r["complete"] for r in needing), "needing": len(needing),
+                                        "instruction_seconds_median": rows[-1][2], "private_spoken": sum(len(r["leaks"]) for r in res)}
+        for mode in ("fp16", "4bit"):
+            if (mode, True) in scored:
+                scores = scored[(mode, True)]
+                need = [(s, by_id[s["id"]]) for s in scores]
+                complete = sum(all(s["outcomes"][f] == RIGHT for f in ("date", "amount")
+                                   if n["truth"][f] is not None and f not in n["unreadable"])
+                               for s, n in need if any(n["truth"][f] is not None and f not in n["unreadable"] for f in ("date", "amount")))
+                needing = sum(any(n["truth"][f] is not None and f not in n["unreadable"] for f in ("date", "amount")) for s, n in need)
+                private = sum(len(n["private"]) for s, n in need)
+                rows.append([f"Sunao on Patram 1.5 ({mode})", pct(complete, needing),
+                             median([s["instruction_seconds"] for s in scores]),
+                             median([s["total_seconds_spoken"] for s in scores]),
+                             f"{sum(len(s['leaks']) for s in scores)} of {private}"])
+        out.append(table(rows, ["what the listener gets", "date and amount both heard correctly",
+                                "seconds until heard (median)", "seconds of speech (median)", "private details spoken"]))
+        out.append("\nFor the read-out rows, a value counts as heard when the printed date or amount appears in the "
+                   "text; the listener still has to pick it out from the other dates and amounts on the page.")
+
+    best = scored.get(("fp16", True)) or scored.get(("4bit", True))
+    if best:
+        out.append("\n## By how the page was captured, and by kind of notice (all fields)\n")
+        for key in ("look", "type"):
+            rows = []
+            for value in sorted({n[key] for n in items}):
+                part = [s for s in best if by_id[s["id"]][key] == value]
+                n, right, warned, silent = totals(part)
+                rows.append([value, len(part), pct(right, n), pct(warned, n), pct(silent, n)])
+            out.append(table(rows, [key, "notices", "right", "warned aloud", "silent error"]) + "\n")
+        out.append("## Every silent error\n")
+        mode = "fp16" if ("fp16", True) in scored else "4bit"
+        raw = load(f"patram-{mode}", items)
+        rows = []
+        for s in best:
+            notice = by_id[s["id"]]
+            reading = reading_from(raw[s["id"]], True)
+            for f, o in s["outcomes"].items():
+                if o == SILENT:
+                    want = "cannot be read (covered or cut off)" if f in notice["unreadable"] else notice["truth"][f]
+                    rows.append([s["id"], notice["look"], f, str(reading["fields"].get(f)), str(want)])
+        out.append(table(rows, ["notice", "look", "field", "Sunao said", "the page says"]) if rows else "None.")
+
+    (ROOT / "results").mkdir(exist_ok=True)
+    (ROOT / "results" / f"summary-{split}.json").write_text(json.dumps(summary, indent=1, ensure_ascii=False) + "\n")
+    text = "\n".join(out) + "\n"
+    (ROOT / "results" / f"report-{split}.md").write_text(text)
+    return text
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--run", nargs="+", choices=["4bit", "fp16"], help="run Patram 1.5 on this machine's GPU first")
+    ap.add_argument("--split", default="test", choices=["test", "dev", "all"])
+    ap.add_argument("--plain", action="store_true", help="with --run: also save Patram's plain reading of each page")
+    ap.add_argument("--only", nargs="+", help="with --run: only these notice ids")
+    args = ap.parse_args()
+    if args.run:
+        items = [n for n in notices(args.split) if not args.only or n["id"] in args.only]
+        run_tesseract(items)
+        for i, mode in enumerate(args.run):
+            run_patram(mode, items, plain=args.plain and i == 0)
+    for split in (["dev", "test"] if args.split == "all" else [args.split]):
+        print(report(split))
+
+
+if __name__ == "__main__":
+    main()
