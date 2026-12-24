@@ -1,0 +1,91 @@
+{
+  "official_revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+  "source": "militresearch/Patram1.5-7B@f2a0fab6b61f0287dff59ce60b3ece0f7ea6ec3a",
+  "runs": [
+    {
+      "label": "4-bit (NF4) language model, float16 vision, one T4",
+      "answers": [
+        {
+          "question": "ocr3-dates",
+          "prompt_tokens": 2855,
+          "new_tokens": 30,
+          "seconds": 10.12,
+          "tokens_per_second": 2.96,
+          "answer": "{\"amount\": \"4842.00\", \"due_date\": \"2015-07-15\", \"units_consumed\": 696}"
+        },
+        {
+          "question": "spoken-order",
+          "prompt_tokens": 2890,
+          "new_tokens": 41,
+          "seconds": 5.74,
+          "tokens_per_second": 7.15,
+          "answer": "This paper was sent by ABC Distribution Company Limited, New Delhi. The amount that must be paid is Rs. 4842.00. The payment is due by 15.07.15."
+        },
+        {
+          "question": "abstain",
+          "prompt_tokens": 2841,
+          "new_tokens": 76,
+          "seconds": 7.78,
+          "tokens_per_second": 9.77,
+          "answer": "The form does not contain the applicant's date of birth. The \"Date of Birth\" field (item 5) is left blank, and the only date\u2011of\u2011birth entry on the page is the empty placeholder format \"DD | MM | YYYY\" in the verification section, which is not filled in. So no actual date of birth is provided in this document."
+        }
+      ],
+      "load_seconds": 30.3,
+      "peak_gb_after_load": [
+        7.12,
+        0.0
+      ],
+      "peak_gb_after_answers": [
+        7.97,
+        0.0
+      ]
+    },
+    {
+      "label": "float16 across two T4s",
+      "answers": [
+        {
+          "question": "ocr3-dates",
+          "prompt_tokens": 2855,
+          "new_tokens": 39,
+          "seconds": 6.42,
+          "tokens_per_second": 6.07,
+          "answer": "```json\n{\n  \"amount\": 4842.00,\n  \"due_date\": \"2015-07-15\",\n  \"units_consumed\": 696\n}\n```"
+        },
+        {
+          "question": "spoken-order",
+          "prompt_tokens": 2890,
+          "new_tokens": 40,
+          "seconds": 6.33,
+          "tokens_per_second": 6.32,
+          "answer": "This paper was sent by ABC Distribution Company Limited, New Delhi. The amount to be paid is Rs. 4842.00. The payment is due by 15.07.15."
+        },
+        {
+          "question": "abstain",
+          "prompt_tokens": 2841,
+          "new_tokens": 82,
+          "seconds": 9.64,
+          "tokens_per_second": 8.5,
+          "answer": "The form does not contain the applicant's date of birth. This is a blank, unfilled Aadhaar enrolment/correction/update template, so the \"Date of Birth\" field (shown in section 5 as \"Date of Birth: | DD | MM | YYYY |\" with Declared/Verified checkboxes) is empty, and no date of birth has been entered anywhere else on the document."
+        }
+      ],
+      "load_seconds": 13.8,
+      "peak_gb_after_load": [
+        7.31,
+        8.22
+      ],
+      "peak_gb_after_answers": [
+        8.54,
+        9.66
+      ]
+    }
+  ],
+  "download_seconds": 60.0,
+  "files_checked": 24,
+  "files_not_matching_official": [],
+  "gpus": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "torch": "2.11.0+cu130",
+  "total_seconds": 263.0
+}
