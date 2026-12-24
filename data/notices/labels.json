@@ -1657,5 +1657,1275 @@
    "SWD/2627/NMP/00418"
   ],
   "printed": {}
+ },
+ {
+  "id": "b-elec-01",
+  "file": "b-elec-01.jpg",
+  "split": "test2",
+  "type": "electricity bill",
+  "look": "scan",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Saptagiri Electricity Distribution Ltd",
+   "aliases": [
+    "Saptagiri Electricity Distribution",
+    "Saptagiri Electricity"
+   ],
+   "addressee": "Rekha Bhandari",
+   "action": "pay",
+   "date": "2027-01-07",
+   "time": null,
+   "place": null,
+   "amount": 2359
+  },
+  "unreadable": [],
+  "private": [
+   "1120 4418 7702",
+   "H. No. 3-118, Kummari Street",
+   "Kanakpet 515 801",
+   "SE-2290417"
+  ],
+  "printed": {
+   "date": [
+    "07 Jan 2027"
+   ],
+   "amount": [
+    "₹ 2,359.00"
+   ]
+  }
+ },
+ {
+  "id": "b-elec-02",
+  "file": "b-elec-02.jpg",
+  "split": "test2",
+  "type": "electricity bill",
+  "look": "photo",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Bhoj Vidyut Vitaran Company Ltd",
+   "aliases": [
+    "Bhoj Vidyut Vitaran Company",
+    "Bhoj Vidyut Vitaran",
+    "भोज विद्युत वितरण कंपनी लिमिटेड",
+    "भोज विद्युत वितरण कंपनी"
+   ],
+   "addressee": "Sarita Kumari",
+   "action": "pay",
+   "date": "2027-01-12",
+   "time": null,
+   "place": null,
+   "amount": 232
+  },
+  "unreadable": [],
+  "private": [
+   "BV-3310728",
+   "K7731 042 118",
+   "ग्राम कुसुमखेड़ी, पोस्ट सेमलबर्डी",
+   "तहसील चंपावती 452 790"
+  ],
+  "printed": {
+   "date": [
+    "12 जनवरी 2027"
+   ],
+   "amount": [
+    "₹ 232.00"
+   ]
+  }
+ },
+ {
+  "id": "b-disc-01",
+  "file": "b-disc-01.jpg",
+  "split": "test2",
+  "type": "disconnection notice",
+  "look": "scan",
+  "cropped": false,
+  "covered": {
+   "date": "stain"
+  },
+  "truth": {
+   "sender": "Pushpak Power Distribution Ltd",
+   "aliases": [
+    "Pushpak Power Distribution",
+    "Pushpak Power"
+   ],
+   "addressee": "Gurmeet Singh Sandhu",
+   "action": "pay",
+   "date": "2027-01-04",
+   "time": null,
+   "place": null,
+   "amount": 8400
+  },
+  "unreadable": [
+   "date"
+  ],
+  "private": [
+   "7702 4419 0086",
+   "Haripur Khurd 134 118",
+   "Shop No. 14, Anaj Mandi Road"
+  ],
+  "printed": {
+   "date": [
+    "04.01.2027"
+   ],
+   "amount": [
+    "Rs. 8,400/-"
+   ]
+  }
+ },
+ {
+  "id": "b-water-01",
+  "file": "b-water-01.jpg",
+  "split": "test2",
+  "type": "water bill",
+  "look": "photo",
+  "cropped": true,
+  "covered": {},
+  "truth": {
+   "sender": "Kanakpet Jal Nigam",
+   "aliases": [],
+   "addressee": "Thomas Varghese",
+   "action": "pay",
+   "date": "2027-01-09",
+   "time": null,
+   "place": null,
+   "amount": 1076
+  },
+  "unreadable": [
+   "amount",
+   "date"
+  ],
+  "private": [
+   "Door No. 7-112, Church Street",
+   "KJN-3-118204",
+   "Kanakpet 515 801",
+   "WM 448812"
+  ],
+  "printed": {
+   "date": [
+    "09/01/2027"
+   ],
+   "amount": [
+    "Rs. 1,076.00"
+   ]
+  }
+ },
+ {
+  "id": "b-water-02",
+  "file": "b-water-02.jpg",
+  "split": "test2",
+  "type": "water tax camp notice",
+  "look": "dim",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Nagar Parishad Ketakinagar",
+   "aliases": [
+    "नगर परिषद केतकीनगर",
+    "Nagar Parishad, Ketakinagar"
+   ],
+   "addressee": "Shankar Lal Meena",
+   "action": "pay",
+   "date": "2027-01-16",
+   "time": "10:30",
+   "place": [
+    "mangal bhavan"
+   ],
+   "amount": 1350
+  },
+  "unreadable": [],
+  "private": [
+   "KTN/W11/0392",
+   "केतकीनगर 458 990",
+   "मकान नं. 56, वार्ड क्र. 11, घंटाघर चौक"
+  ],
+  "printed": {
+   "date": [
+    "16 जनवरी 2027"
+   ],
+   "amount": [
+    "₹ 1,350.00"
+   ]
+  }
+ },
+ {
+  "id": "b-ptax-01",
+  "file": "b-ptax-01.jpg",
+  "split": "test2",
+  "type": "property tax notice",
+  "look": "photo",
+  "cropped": true,
+  "covered": {},
+  "truth": {
+   "sender": "Champavati Municipal Corporation",
+   "aliases": [],
+   "addressee": "Nazia Parveen",
+   "action": "pay",
+   "date": "2027-01-31",
+   "time": null,
+   "place": null,
+   "amount": 10068
+  },
+  "unreadable": [
+   "amount",
+   "date"
+  ],
+  "private": [
+   "Champavati 452 777",
+   "H. No. 31/B, Teen Batti Road",
+   "W05/C/01182"
+  ],
+  "printed": {
+   "date": [
+    "31-01-2027"
+   ],
+   "amount": [
+    "₹ 10,068.00"
+   ]
+  }
+ },
+ {
+  "id": "b-loan-01",
+  "file": "b-loan-01.jpg",
+  "split": "test2",
+  "type": "loan dues notice",
+  "look": "scan",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Neelkamal Commercial Bank",
+   "aliases": [],
+   "addressee": "Vikram Solanki",
+   "action": "pay",
+   "date": "2027-01-05",
+   "time": null,
+   "place": null,
+   "amount": 16066
+  },
+  "unreadable": [],
+  "private": [
+   "42, Sindhi Colony, Near Water Tank",
+   "EL 3307 1180 4426",
+   "Ketakinagar 458 990"
+  ],
+  "printed": {
+   "date": [
+    "5th January 2027"
+   ],
+   "amount": [
+    "₹ 16,066.00"
+   ]
+  }
+ },
+ {
+  "id": "b-fee-01",
+  "file": "b-fee-01.jpg",
+  "split": "test2",
+  "type": "school fee notice",
+  "look": "photo",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Navankur Public School",
+   "aliases": [],
+   "addressee": "Ritu Agarwal",
+   "action": "pay",
+   "date": "2027-01-15",
+   "time": null,
+   "place": null,
+   "amount": 10820
+  },
+  "unreadable": [],
+  "private": [
+   "12, Gulab Vatika, Sector 3",
+   "Madhuvan Nagar 226 990",
+   "NPS/2019/1187"
+  ],
+  "printed": {
+   "date": [
+    "15/01/27"
+   ],
+   "amount": [
+    "RS 10,820 ONLY"
+   ]
+  }
+ },
+ {
+  "id": "b-ins-01",
+  "file": "b-ins-01.jpg",
+  "split": "test2",
+  "type": "insurance premium notice",
+  "look": "scan",
+  "cropped": false,
+  "covered": {
+   "date": "hole"
+  },
+  "truth": {
+   "sender": "Dhruv Tara Health Insurance Co. Ltd",
+   "aliases": [
+    "Dhruv Tara Health Insurance",
+    "Dhruv Tara Health Insurance Co."
+   ],
+   "addressee": "Mahesh Chaudhary",
+   "action": "pay",
+   "date": "2027-01-18",
+   "time": null,
+   "place": null,
+   "amount": 23126
+  },
+  "unreadable": [
+   "date"
+  ],
+  "private": [
+   "C-17, Shivalik Enclave",
+   "DT-7718",
+   "DTH/FH/2024/0091187",
+   "Ketakinagar 458 990"
+  ],
+  "printed": {
+   "date": [
+    "18-Jan-2027"
+   ],
+   "amount": [
+    "₹ 23,126.00"
+   ]
+  }
+ },
+ {
+  "id": "b-soc-01",
+  "file": "b-soc-01.jpg",
+  "split": "test2",
+  "type": "society maintenance bill",
+  "look": "scan",
+  "cropped": false,
+  "covered": {
+   "amount": "stain"
+  },
+  "truth": {
+   "sender": "Neelgagan Co-operative Housing Society Ltd",
+   "aliases": [
+    "Neelgagan Co-operative Housing Society",
+    "Neelgagan Cooperative Housing Society"
+   ],
+   "addressee": "Prakash Jadhav",
+   "action": "pay",
+   "date": "2027-01-10",
+   "time": null,
+   "place": null,
+   "amount": 7626
+  },
+  "unreadable": [
+   "amount"
+  ],
+  "private": [
+   "5512 0098 4471",
+   "Flat C-302, Wing C"
+  ],
+  "printed": {
+   "date": [
+    "10.01.2027"
+   ],
+   "amount": [
+    "RS. 7,626/-"
+   ]
+  }
+ },
+ {
+  "id": "b-med-01",
+  "file": "b-med-01.jpg",
+  "split": "test2",
+  "type": "pharmacy credit statement",
+  "look": "dim",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Amrit Dhara Chemists",
+   "aliases": [],
+   "addressee": "Om Prakash Saini",
+   "action": "pay",
+   "date": "2027-01-10",
+   "time": null,
+   "place": null,
+   "amount": 3126
+  },
+  "unreadable": [],
+  "private": [
+   "AD-CR-0218"
+  ],
+  "printed": {
+   "date": [
+    "10-01-2027"
+   ],
+   "amount": [
+    "Rs. 3,126.00"
+   ]
+  }
+ },
+ {
+  "id": "b-mob-01",
+  "file": "b-mob-01.jpg",
+  "split": "test2",
+  "type": "mobile phone bill",
+  "look": "scan",
+  "cropped": false,
+  "covered": {
+   "amount": "marker"
+  },
+  "truth": {
+   "sender": "Vaayu Telecom Ltd",
+   "aliases": [
+    "Vaayu Telecom",
+    "Vaayu"
+   ],
+   "addressee": "Deepa Nair",
+   "action": "pay",
+   "date": "2027-01-02",
+   "time": null,
+   "place": null,
+   "amount": 2416
+  },
+  "unreadable": [
+   "amount"
+  ],
+  "private": [
+   "1.2299104",
+   "55418 20937",
+   "55418 20941",
+   "Flat 9, Lakshmi Niwas, 4th Main Road",
+   "Kanakpet 515 801"
+  ],
+  "printed": {
+   "date": [
+    "02 Jan 2027"
+   ],
+   "amount": [
+    "₹ 2,416.00"
+   ]
+  }
+ },
+ {
+  "id": "b-chal-01",
+  "file": "b-chal-01.jpg",
+  "split": "test2",
+  "type": "traffic challan",
+  "look": "scan",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Kanakpet Traffic Police",
+   "aliases": [
+    "Traffic Police, Kanakpet",
+    "Traffic Police Kanakpet"
+   ],
+   "addressee": "Imran Qureshi",
+   "action": "pay",
+   "date": "2027-02-22",
+   "time": null,
+   "place": null,
+   "amount": 2500
+  },
+  "unreadable": [],
+  "private": [
+   "H. No. 2-41, Masjid Lane",
+   "Kanakpet 515 801",
+   "XY 07 QK 4418"
+  ],
+  "printed": {
+   "date": [
+    "22/02/2027"
+   ],
+   "amount": [
+    "RS. 2,500/-"
+   ]
+  }
+ },
+ {
+  "id": "b-cc-01",
+  "file": "b-cc-01.jpg",
+  "split": "test2",
+  "type": "credit card statement",
+  "look": "photo",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Aakashganga Bank",
+   "aliases": [],
+   "addressee": "Priya Raghavan",
+   "action": "pay",
+   "date": "2027-01-14",
+   "time": null,
+   "place": null,
+   "amount": 8842
+  },
+  "unreadable": [],
+  "private": [
+   "12, Lotus Apartments, 3rd Cross",
+   "Madhuvan Nagar 226 990",
+   "XXXX XXXX XXXX 4417"
+  ],
+  "printed": {
+   "date": [
+    "14 JAN 2027"
+   ],
+   "amount": [
+    "₹ 8,842.00"
+   ]
+  }
+ },
+ {
+  "id": "b-tl-01",
+  "file": "b-tl-01.jpg",
+  "split": "test2",
+  "type": "trade licence renewal notice",
+  "look": "photocopy",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Madhuvan Nagar Municipal Council",
+   "aliases": [],
+   "addressee": "Abdul Kareem",
+   "action": "pay",
+   "date": "2027-01-31",
+   "time": null,
+   "place": null,
+   "amount": 2050
+  },
+  "unreadable": [],
+  "private": [
+   "Kareem Tailors and Uniforms",
+   "MN/TL/2019/00841",
+   "Madhuvan Nagar 226 990",
+   "Shop No. 18, Kapda Bazaar"
+  ],
+  "printed": {
+   "date": [
+    "31st January 2027"
+   ],
+   "amount": [
+    "Rs. 2,050/-"
+   ]
+  }
+ },
+ {
+  "id": "b-hostel-01",
+  "file": "b-hostel-01.jpg",
+  "split": "test2",
+  "type": "hostel dues notice",
+  "look": "tilted",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Vasundhara Kanya Mahavidyalaya",
+   "aliases": [],
+   "addressee": "Jyoti Prajapati",
+   "action": "pay",
+   "date": "2027-01-08",
+   "time": null,
+   "place": null,
+   "amount": 16930
+  },
+  "unreadable": [],
+  "private": [
+   "B.Sc. II Year, Room No. 214",
+   "GH/2025/0214",
+   "Girls' Hostel"
+  ],
+  "printed": {
+   "date": [
+    "8 January 2027"
+   ],
+   "amount": [
+    "₹ 16,930.00"
+   ]
+  }
+ },
+ {
+  "id": "b-coop-01",
+  "file": "b-coop-01.jpg",
+  "split": "test2",
+  "type": "cooperative society dues notice",
+  "look": "dim",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Ekta Nagrik Sahakari Sakh Sanstha Maryadit",
+   "aliases": [
+    "Ekta Nagrik Sahakari Sakh Sanstha"
+   ],
+   "addressee": "Manoj Baghel",
+   "action": "pay",
+   "date": "2027-01-20",
+   "time": "11:00",
+   "place": [
+    "panchayat bhavan"
+   ],
+   "amount": 5998
+  },
+  "unreadable": [],
+  "private": [
+   "Gram Semalbardi, Kumhar Mohalla",
+   "L/2025/0771",
+   "M-04418",
+   "Tehsil Ketakinagar"
+  ],
+  "printed": {
+   "date": [
+    "20/01/2027"
+   ],
+   "amount": [
+    "Rs 5,998 only"
+   ]
+  }
+ },
+ {
+  "id": "b-kyc-01",
+  "file": "b-kyc-01.jpg",
+  "split": "test2",
+  "type": "bank PAN letter",
+  "look": "lowres",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Swarnadeep Bank",
+   "aliases": [],
+   "addressee": "Rajesh Gowda",
+   "action": "submit",
+   "date": "2027-02-28",
+   "time": null,
+   "place": [
+    "tank bund road"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "1180 1012 0044 7193",
+   "FD 1180 0091 2287",
+   "Kanakpet 515 801",
+   "No. 44, 1st Cross, Teachers' Layout"
+  ],
+  "printed": {
+   "date": [
+    "28 February 2027"
+   ]
+  }
+ },
+ {
+  "id": "b-pen-01",
+  "file": "b-pen-01.jpg",
+  "split": "test2",
+  "type": "pension notice",
+  "look": "scan",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "District Treasury Office, Champavati",
+   "aliases": [
+    "जिला कोषालय, चंपावती",
+    "जिला कोषालय चंपावती",
+    "District Treasury Office",
+    "District Treasury Officer, Champavati",
+    "District Treasury, Champavati"
+   ],
+   "addressee": "Arvind Tiwari",
+   "action": "submit",
+   "date": "2027-01-31",
+   "time": null,
+   "place": null,
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "PPO/CHV/2014/01187",
+   "चंपावती 452 777",
+   "सेवानिवृत्त प्रधानाध्यापक, मकान नं. 9, शिवाजी वार्ड"
+  ],
+  "printed": {
+   "date": [
+    "31.01.2027"
+   ]
+  }
+ },
+ {
+  "id": "b-schol-01",
+  "file": "b-schol-01.jpg",
+  "split": "test2",
+  "type": "scholarship notice",
+  "look": "photo",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "District Backward Classes Welfare Office, Kanakpet",
+   "aliases": [
+    "District Backward Classes Welfare Office",
+    "DBCW Office, Kanakpet",
+    "DBCW Office"
+   ],
+   "addressee": "Rina Mondal",
+   "action": "submit",
+   "date": "2027-01-15",
+   "time": null,
+   "place": [
+    "scholarship section"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "B.COM II YEAR, GOVT. DEGREE COLLEGE",
+   "KANAKPET 515 801",
+   "PMS/KNP/2627/0044182"
+  ],
+  "printed": {
+   "date": [
+    "15.01.27"
+   ]
+  }
+ },
+ {
+  "id": "b-ptax-02",
+  "file": "b-ptax-02.jpg",
+  "split": "test2",
+  "type": "property tax return notice",
+  "look": "photocopy",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Haripur Khurd Nagar Panchayat",
+   "aliases": [
+    "Nagar Panchayat Haripur Khurd"
+   ],
+   "addressee": "Satish Verma",
+   "action": "submit",
+   "date": "2027-02-15",
+   "time": null,
+   "place": [
+    "tax branch"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "HK/W03/0418",
+   "Haripur Khurd 134 118",
+   "House No. 118, Ward 3, Mandi Road"
+  ],
+  "printed": {
+   "date": [
+    "15/02/2027"
+   ]
+  }
+ },
+ {
+  "id": "b-gst-01",
+  "file": "b-gst-01.jpg",
+  "split": "test2",
+  "type": "GST scrutiny notice",
+  "look": "tilted",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Office of the Superintendent of Central Tax, Range IV, Ketakinagar",
+   "aliases": [
+    "Superintendent of Central Tax, Range IV, Ketakinagar",
+    "Central Tax, Range IV, Ketakinagar",
+    "Central Tax Range IV Ketakinagar",
+    "Superintendent of Central Tax"
+   ],
+   "addressee": "Sangeeta Mishra",
+   "action": "submit",
+   "date": "2027-01-27",
+   "time": null,
+   "place": null,
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "23ZZZZZ9999Z1Z0",
+   "Proprietor, Mishra Stationery Mart",
+   "Shop 6, Station Road, Ketakinagar 458 990"
+  ],
+  "printed": {
+   "date": [
+    "27.01.2027"
+   ]
+  }
+ },
+ {
+  "id": "b-ration-01",
+  "file": "b-ration-01.jpg",
+  "split": "test2",
+  "type": "ration card e-KYC notice",
+  "look": "dim",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Food and Civil Supplies Office, Champavati Block",
+   "aliases": [
+    "खाद्य एवं नागरिक आपूर्ति कार्यालय, विकासखंड चंपावती",
+    "खाद्य एवं नागरिक आपूर्ति कार्यालय",
+    "Food and Civil Supplies Office",
+    "Food Inspector, Champavati"
+   ],
+   "addressee": "Shabnam Bano",
+   "action": "submit",
+   "date": "2027-02-10",
+   "time": null,
+   "place": [
+    "14"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "1104 8823 0917",
+   "चंपावती 452 777",
+   "वार्ड 7, ईदगाह मोहल्ला"
+  ],
+  "printed": {
+   "date": [
+    "10 फरवरी 2027"
+   ]
+  }
+ },
+ {
+  "id": "b-admit-01",
+  "file": "b-admit-01.jpg",
+  "split": "test2",
+  "type": "admit card",
+  "look": "lowres",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Rajya Gramin Sewa Chayan Mandal",
+   "aliases": [],
+   "addressee": "Ganesh Murthy",
+   "action": "go",
+   "date": "2027-02-07",
+   "time": "12:30",
+   "place": [
+    "polytechnic",
+    "lab block 2"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "GS26/118204477"
+  ],
+  "printed": {
+   "date": [
+    "07-02-2027"
+   ]
+  }
+ },
+ {
+  "id": "b-appt-01",
+  "file": "b-appt-01.jpg",
+  "split": "test2",
+  "type": "hospital admission slip",
+  "look": "scan",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Shubhankar Surgical Hospital",
+   "aliases": [],
+   "addressee": "Geeta Rani",
+   "action": "go",
+   "date": "2027-01-11",
+   "time": "07:30",
+   "place": [
+    "admission desk"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "63 / F",
+   "Dr. P. Sethi",
+   "Right knee replacement",
+   "SSH-26-07741"
+  ],
+  "printed": {
+   "date": [
+    "11/01/2027"
+   ]
+  }
+ },
+ {
+  "id": "b-dv-01",
+  "file": "b-dv-01.jpg",
+  "split": "test2",
+  "type": "document verification letter",
+  "look": "photo",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Zila Panchayat Kanakpet",
+   "aliases": [
+    "Zila Panchayat, Kanakpet"
+   ],
+   "addressee": "Farida Khatun",
+   "action": "go",
+   "date": "2027-01-19",
+   "time": "10:30",
+   "place": [
+    "meeting hall",
+    "zila panchayat"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "Flat 6, Noor Manzil, Station Road",
+   "Kanakpet 515 801",
+   "ZPK/DEO/2026/1187"
+  ],
+  "printed": {
+   "date": [
+    "19 January 2027"
+   ]
+  }
+ },
+ {
+  "id": "b-court-01",
+  "file": "b-court-01.jpg",
+  "split": "test2",
+  "type": "consumer commission hearing notice",
+  "look": "scan",
+  "cropped": false,
+  "covered": {
+   "time": "worn"
+  },
+  "truth": {
+   "sender": "District Consumer Disputes Redressal Commission, Champavati",
+   "aliases": [
+    "District Consumer Disputes Redressal Commission",
+    "District Consumer Commission, Champavati",
+    "District Consumer Commission"
+   ],
+   "addressee": "Hemant Joshi",
+   "action": "go",
+   "date": "2027-02-02",
+   "time": "11:30",
+   "place": [
+    "court hall"
+   ],
+   "amount": null
+  },
+  "unreadable": [
+   "time"
+  ],
+  "private": [
+   "C-41, Saket Nagar",
+   "Champavati 452 777"
+  ],
+  "printed": {
+   "date": [
+    "02.02.2027"
+   ]
+  }
+ },
+ {
+  "id": "b-pv-01",
+  "file": "b-pv-01.jpg",
+  "split": "test2",
+  "type": "police verification appointment",
+  "look": "tilted",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Office of the Superintendent of Police, Ketakinagar",
+   "aliases": [
+    "Superintendent of Police, Ketakinagar",
+    "Passport Verification Cell, Ketakinagar",
+    "Passport Verification Cell",
+    "District Special Branch, Ketakinagar"
+   ],
+   "addressee": "Nirmala Hansda",
+   "action": "go",
+   "date": "2027-01-06",
+   "time": "15:00",
+   "place": [
+    "kotwali"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "0742 555 0100",
+   "KT1077411289026",
+   "SI R. K. Tomar"
+  ],
+  "printed": {
+   "date": [
+    "06-01-2027"
+   ]
+  }
+ },
+ {
+  "id": "b-vacc-01",
+  "file": "b-vacc-01.jpg",
+  "split": "test2",
+  "type": "vaccination camp slip",
+  "look": "dim",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Prathmik Swasthya Kendra Kusumkhedi",
+   "aliases": [
+    "Primary Health Centre Kusumkhedi",
+    "PHC Kusumkhedi",
+    "Prathmik Swasthya Kendra, Kusumkhedi"
+   ],
+   "addressee": "Asha Kumari Sahu",
+   "action": "go",
+   "date": "2026-12-29",
+   "time": "09:30",
+   "place": [
+    "anganwadi",
+    "kusumkhedi"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "55320 88147",
+   "MCP/KSK/2026/0418"
+  ],
+  "printed": {
+   "date": [
+    "29/12/2026"
+   ]
+  }
+ },
+ {
+  "id": "b-post-01",
+  "file": "b-post-01.jpg",
+  "split": "test2",
+  "type": "post office intimation",
+  "look": "lowres",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Kanakpet Head Post Office",
+   "aliases": [
+    "Head Post Office, Kanakpet",
+    "Kanakpet Post Office"
+   ],
+   "addressee": "Dolly Fernandes",
+   "action": "collect",
+   "date": "2027-01-02",
+   "time": null,
+   "place": [
+    "counter 7"
+   ],
+   "amount": 1764
+  },
+  "unreadable": [],
+  "private": [
+   "CP 441 820 937 XY",
+   "D-9, Bethany Colony, Kanakpet 515 801"
+  ],
+  "printed": {
+   "date": [
+    "02.01.2027"
+   ],
+   "amount": [
+    "Rs. 1,764/-"
+   ]
+  }
+ },
+ {
+  "id": "b-opt-01",
+  "file": "b-opt-01.jpg",
+  "split": "test2",
+  "type": "spectacles delivery slip",
+  "look": "scan",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Netraprabha Eye Care and Opticals",
+   "aliases": [
+    "Netraprabha Eye Care",
+    "Netraprabha Opticals",
+    "Netraprabha"
+   ],
+   "addressee": "Parveen Akhtar",
+   "action": "collect",
+   "date": "2026-12-30",
+   "time": null,
+   "place": [
+    "gupta complex"
+   ],
+   "amount": 3250
+  },
+  "unreadable": [],
+  "private": [
+   "55190 44721",
+   "R -1.75 / L -2.00, Add +2.00"
+  ],
+  "printed": {
+   "date": [
+    "30-12-2026"
+   ],
+   "amount": [
+    "Rs 3,250 only"
+   ]
+  }
+ },
+ {
+  "id": "b-cour-01",
+  "file": "b-cour-01.jpg",
+  "split": "test2",
+  "type": "courier pickup notice",
+  "look": "photo",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "DakRath Express Logistics",
+   "aliases": [
+    "DakRath Express",
+    "DakRath"
+   ],
+   "addressee": "Harish Bhatt",
+   "action": "collect",
+   "date": "2027-01-03",
+   "time": null,
+   "place": [
+    "balaji kirana"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "DRX 2207 4418 1093"
+  ],
+  "printed": {
+   "date": [
+    "03 Jan 2027"
+   ]
+  }
+ },
+ {
+  "id": "b-gas-01",
+  "file": "b-gas-01.jpg",
+  "split": "test2",
+  "type": "piped gas bill",
+  "look": "photocopy",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Tejomaya City Gas Ltd",
+   "aliases": [
+    "Tejomaya City Gas",
+    "Tejomaya"
+   ],
+   "addressee": "Usha Kiran Das",
+   "action": "none",
+   "date": null,
+   "time": null,
+   "place": null,
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "5100 4471 2280",
+   "Flat 402, Tower B, Kesar Residency",
+   "GM-77104",
+   "Madhuvan Nagar 226 990"
+  ],
+  "printed": {}
+ },
+ {
+  "id": "b-itr-01",
+  "file": "b-itr-01.jpg",
+  "split": "test2",
+  "type": "income tax intimation",
+  "look": "tilted",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Income Tax Office, Ward 2(1), Ketakinagar",
+   "aliases": [
+    "Income Tax Office",
+    "Income Tax Officer, Ward 2(1), Ketakinagar",
+    "Income Tax Department",
+    "Income Tax Officer"
+   ],
+   "addressee": "Jagdish Prasad Nema",
+   "action": "none",
+   "date": null,
+   "time": null,
+   "place": null,
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "118204477150726",
+   "17, Shanti Vihar, Bairagarh Road",
+   "2287",
+   "Ketakinagar 458 990",
+   "ZZZZZ9999Z"
+  ],
+  "printed": {}
+ },
+ {
+  "id": "b-fee-02",
+  "file": "b-fee-02.jpg",
+  "split": "test2",
+  "type": "school fee receipt",
+  "look": "dim",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Prerna Bal Vikas Higher Secondary School",
+   "aliases": [
+    "Prerna Bal Vikas"
+   ],
+   "addressee": "Kishore Lal Rathore",
+   "action": "none",
+   "date": null,
+   "time": null,
+   "place": null,
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "Kunal Rathore",
+   "PBV/2020/0391"
+  ],
+  "printed": {}
+ },
+ {
+  "id": "b-loan-02",
+  "file": "b-loan-02.jpg",
+  "split": "test2",
+  "type": "loan closure letter",
+  "look": "lowres",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Champak Finance and Leasing Ltd",
+   "aliases": [
+    "Champak Finance and Leasing",
+    "Champak Finance"
+   ],
+   "addressee": "Vinod Kumar Saxena",
+   "action": "none",
+   "date": null,
+   "time": null,
+   "place": null,
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "Haripur Khurd 134 118",
+   "TW/HK/2023/04418",
+   "Ward 9, Purani Mandi",
+   "XY 21 BK 7731"
+  ],
+  "printed": {}
  }
 ]

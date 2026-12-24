@@ -899,6 +899,13 @@ add(id="info-03", type="scholarship letter", skin="govt", emblem="स",
                                                                               "District Social Welfare Officer"],
                addressee="Fatima Sheikh", action="none"))
 
+# the second test set has its own file; it was written after the first test set had been run once
+FIRST_SET = len(N)
+try:
+    import specs2  # noqa: F401,E402  (adds its notices through add())
+except ImportError:
+    pass
+
 # how each page is photographed or scanned; hidden and cropped pages keep a light treatment so
 # that only the chosen field is lost
 LOOKS = ["scan", "photo", "photocopy", "tilted", "dim", "lowres"]
@@ -908,5 +915,5 @@ for i, spec in enumerate(N):
 # development set: used while writing the prompts. Everything else is the test set, run once.
 DEV = {"elec-02", "disc-01", "kyc-01", "loan-03", "admit-02", "ptax-04", "med-02", "govt-01", "water-03", "fee-03",
        "coll-01", "info-02"}
-for spec in N:
-    spec["split"] = "dev" if spec["id"] in DEV else "test"
+for i, spec in enumerate(N):
+    spec["split"] = "test2" if i >= FIRST_SET else ("dev" if spec["id"] in DEV else "test")

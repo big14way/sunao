@@ -145,8 +145,15 @@ def look(img: Image.Image, how: str, rng):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     labels, problems = [], []
+    # python notices/build.py test2  builds only that set and keeps the other pages and labels as they are
+    only = sys.argv[1] if len(sys.argv) > 1 else None
+    kept = {x["id"]: x for x in json.loads((OUT / "labels.json").read_text(encoding="utf-8"))} if only else {}
     with tempfile.TemporaryDirectory() as tmp:
         for spec in N:
+            if only and spec["split"] != only:
+                if spec["id"] in kept:
+                    labels.append(kept[spec["id"]])
+                continue
             rng = random.Random(spec["id"])
             img, info = shoot(render(spec), Path(tmp), spec["id"])
             if info["height"] > PAGE_H:
@@ -199,7 +206,7 @@ def main():
                   f"unreadable={unreadable}")
     (OUT / "labels.json").write_text(json.dumps(labels, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"\n{len(labels)} notices, {sum(x['split'] == 'test' for x in labels)} test, "
-          f"{sum(x['split'] == 'dev' for x in labels)} dev")
+          f"{sum(x['split'] == 'dev' for x in labels)} dev, {sum(x['split'] == 'test2' for x in labels)} test2")
     for p in problems:
         print("PROBLEM:", p)
     return 1 if problems else 0
