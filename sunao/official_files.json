@@ -1,0 +1,99 @@
+{
+ "repo": "bharatgenai/Patram1.5-7B",
+ "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "public_copy": {
+  "repo": "militresearch/Patram1.5-7B",
+  "revision": "f2a0fab6b61f0287dff59ce60b3ece0f7ea6ec3a"
+ },
+ "note": "hash is sha256 for files stored with Git LFS (64 hex characters) and the git blob sha1 otherwise (40)",
+ "files": {
+  "added_tokens.json": {
+   "size": 247,
+   "hash": "9e4ed1fe43ca9861dda31fd4ba147afbeb519fd0"
+  },
+  "chat_template.jinja": {
+   "size": 3168,
+   "hash": "e8a407f650746404ecd9fe54fb8fd578e5e37083"
+  },
+  "config.json": {
+   "size": 2608,
+   "hash": "4f76f6a4af1d318319532b47ec60fb7da1457998"
+  },
+  "configuration_patram15.py": {
+   "size": 8790,
+   "hash": "76a8a9f122deba417361de6035b80e48c2a06546"
+  },
+  "generation_config.json": {
+   "size": 182,
+   "hash": "f915c19f09e8fa35bc43c84fb7bd9c8755c43432"
+  },
+  "image_processing_patram15.py": {
+   "size": 12227,
+   "hash": "d6a219311e08642b61508096b08dc1841a83eed9"
+  },
+  "merges.txt": {
+   "size": 916646,
+   "hash": "354558edcdbd64ca7abd407b8be3d5d09d39d781"
+  },
+  "model-00001-of-00003.safetensors": {
+   "size": 5345889864,
+   "hash": "d9845d118eb2975699d9c0327d91e610e9b69f5b41a0849bf309806d334b81cf"
+  },
+  "model-00002-of-00003.safetensors": {
+   "size": 5362857312,
+   "hash": "67f66d932e7ce6ce76216c9645222f28b4a8ab21ffbe9b662254cd0831d07678"
+  },
+  "model-00003-of-00003.safetensors": {
+   "size": 4812910504,
+   "hash": "1b34294b38bc6f7e16f45a5f044162785aff17323857cd64df77b5a88f6055b3"
+  },
+  "model.safetensors.index.json": {
+   "size": 62180,
+   "hash": "b73db266a4d6e894421dc32ee10c3a111d3ac553"
+  },
+  "modeling_patram15.py": {
+   "size": 46298,
+   "hash": "13eea1d56714d8860c829995c68f9e6d2063eae4"
+  },
+  "preprocessor_config.json": {
+   "size": 567,
+   "hash": "312ff2dcc083edbf67121afa2bda33d226bb2fbd"
+  },
+  "processing_patram15.py": {
+   "size": 10645,
+   "hash": "8d3dfd5208f3e3774e4e6d4fc9a553c94530d753"
+  },
+  "processor_config.json": {
+   "size": 306,
+   "hash": "e2666accc7fb36314d8dedc166cb4b3a50a07594"
+  },
+  "special_tokens_map.json": {
+   "size": 802,
+   "hash": "68dc588a68f4b30b460d372665a53ef2a5a20d1d"
+  },
+  "tokenizer.json": {
+   "size": 7139097,
+   "hash": "66a2ca893023286be67ffec59c9c565e16a8479253822efbd1838cf29795885a"
+  },
+  "tokenizer_config.json": {
+   "size": 6470,
+   "hash": "ee7d616e36014b5437b36cc61d06702d168dc229"
+  },
+  "video_preprocessor_config.json": {
+   "size": 995,
+   "hash": "1fcb1f3cd8d7d1f12001038235653d016b8515be"
+  },
+  "video_processing_patram15.py": {
+   "size": 21205,
+   "hash": "d555e7fd918ede3feb8dc926cf2852ad52faf271"
+  },
+  "vision_ops_patram15.py": {
+   "size": 3650,
+   "hash": "0b8285a45f986f8f813eb69154b69d19656d596c"
+  },
+  "vocab.json": {
+   "size": 1611079,
+   "hash": "ad5a7bb9f6c5e35514c546d69c87f542b642d2f1"
+  }
+ }
+}
