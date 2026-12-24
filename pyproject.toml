@@ -16,6 +16,9 @@ real = ["pypdfium2"]
 [tool.setuptools]
 packages = ["sunao"]
 
+[tool.setuptools.package-data]
+sunao = ["*.json"]
+
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
