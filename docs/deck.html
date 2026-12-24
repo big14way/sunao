@@ -12,11 +12,11 @@
   section:last-child { page-break-after: auto; }
   h1 { font-size: 64px; margin: 0 0 8px; letter-spacing: -1px; }
   h2 { font-size: 40px; margin: 0 0 26px; letter-spacing: -0.5px; }
-  p, li { font-size: 25px; line-height: 1.4; margin: 0 0 14px; }
+  p, li { font-size: 27px; line-height: 1.4; margin: 0 0 16px; }
   ul { margin: 0; padding-left: 28px; }
   .lead { font-size: 34px; line-height: 1.32; font-weight: 600; max-width: 1040px; }
   .muted { color: #a9b4c7; }
-  .small { font-size: 19px; }
+  .small { font-size: 20px; }
   .y { color: #ffd23f; }
   .bar { position: absolute; left: 0; top: 0; width: 14px; height: 100%; background: #ffd23f; }
   .no { position: absolute; right: 40px; bottom: 28px; font-size: 16px; color: #6f7c93; }
@@ -27,12 +27,13 @@
   .nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 8px; }
   .num { background: #151d31; border-radius: 16px; padding: 24px 26px; }
   .num b { display: block; font-size: 54px; color: #ffd23f; letter-spacing: -1px; }
-  .num span { font-size: 21px; line-height: 1.35; display: block; color: #d6deeb; }
-  table { border-collapse: collapse; width: 100%; font-size: 23px; margin-bottom: 18px; }
-  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #2a3550; }
+  .num span { font-size: 22px; line-height: 1.35; display: block; color: #d6deeb; }
+  table { border-collapse: collapse; width: 100%; font-size: 25px; margin-bottom: 22px; }
+  th, td { text-align: left; padding: 13px 14px; border-bottom: 1px solid #2a3550; }
   th { color: #a9b4c7; font-weight: 600; font-size: 19px; }
   td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
   ol { margin: 0; padding-left: 30px; }
+  .tight h2 { margin-bottom: 14px; } .tight th, .tight td { padding: 9px 14px; } .tight .num { padding: 18px 24px; } .tight .num b { font-size: 46px; }
   ol li { margin-bottom: 12px; }
 </style>
 
@@ -122,15 +123,16 @@
   <div class="no">6</div>
 </section>
 
-<section>
+<section class="tight">
   <div class="bar"></div>
   <h2>Against a read-out, and what it costs to run</h2>
   <table>
-    <tr><th>36 new notices, version 2</th><th>Sunao</th><th>Tesseract read out</th><th>Patram plain read out</th></tr>
+    <tr><th>36 new notices, version 2, full weights</th><th>Sunao</th><th>Tesseract read out</th><th>Patram plain read out</th></tr>
     <tr><td>Seconds of speech until date and amount are heard</td><td class="n y">9.6</td><td class="n">36.8</td><td class="n">39.6</td></tr>
     <tr><td>Private details spoken, of 110 printed</td><td class="n y">0</td><td class="n">73</td><td class="n">106</td></tr>
     <tr><td>Date and amount both heard correctly</td><td class="n">24 of 30</td><td class="n">25 of 30</td><td class="n">30 of 30</td></tr>
   </table>
+  <p class="small muted" style="margin:-6px 0 20px">With 4-bit weights: 6.9 s, 1 of 110 private details spoken (the name of an operation on a hospital slip), 24 of 30.</p>
   <div class="nums">
     <div class="num"><b>31.7 s</b><span>a page on one free Tesla T4 with 4-bit weights, all five questions</span></div>
     <div class="num"><b>$3.08</b><span>(Rs 293) per 1,000 pages at $0.35 a GPU hour; full weights on two T4s: $6.30</span></div>
