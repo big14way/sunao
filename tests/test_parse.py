@@ -87,7 +87,7 @@ def test_hindi_message():
                           '"action": "pay", "date": "UNREADABLE", "time": null, "place": null, "amount": 2215}')
     said = speech_hi.speak(combine(fields))
     assert said.startswith("आपको 2,215 रुपये जमा करने हैं।")
-    assert "तारीख़ नहीं पढ़ पाया" in said and "Doab Power Distribution Ltd की ओर से" in said
+    assert "तारीख़ पढ़ी नहीं जा सकी" in said and "Doab Power Distribution Ltd की ओर से" in said
     go = parse_fields('{"sender": "Lokseva Recruitment Board", "about": "admit card", "addressee": "Anjali Mehta", "action": "go", '
                       '"date": "2027-01-17", "time": "08:30", "place": "Government Girls Higher Secondary School", "amount": null}')
     assert speech_hi.speak(combine(go)).startswith(
