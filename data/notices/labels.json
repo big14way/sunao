@@ -1,0 +1,1661 @@
+[
+ {
+  "id": "elec-01",
+  "file": "elec-01.jpg",
+  "split": "test",
+  "type": "electricity bill",
+  "look": "scan",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Sabarmati Urban Power Ltd",
+   "aliases": [
+    "Sabarmati Urban Power"
+   ],
+   "addressee": "Sunita Devi",
+   "action": "pay",
+   "date": "2027-01-05",
+   "time": null,
+   "place": null,
+   "amount": 1840
+  },
+  "unreadable": [],
+  "private": [
+   "3104 5567 218",
+   "Chandanpur 480 004",
+   "H. No. 42, Gali No. 3, Shastri Nagar",
+   "MX-447193",
+   "Mobile: 55501 23467"
+  ],
+  "printed": {
+   "date": [
+    "05/01/2027"
+   ],
+   "amount": [
+    "₹ 1,840.00"
+   ]
+  }
+ },
+ {
+  "id": "elec-02",
+  "file": "elec-02.jpg",
+  "split": "dev",
+  "type": "electricity bill",
+  "look": "photo",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Kaveri Grid Electricity Supply Co.",
+   "aliases": [
+    "Kaveri Grid Electricity Supply",
+    "Kaveri Grid"
+   ],
+   "addressee": "Lakshmi Narayanan",
+   "action": "pay",
+   "date": "2027-01-11",
+   "time": null,
+   "place": null,
+   "amount": 3427
+  },
+  "unreadable": [],
+  "private": [
+   "6620418853",
+   "No. 18, 2nd Cross, Temple Street",
+   "TPL 20917",
+   "Tirumalpet 571 104"
+  ],
+  "printed": {
+   "date": [
+    "11-JAN-2027"
+   ],
+   "amount": [
+    "RS. 3,427.00"
+   ]
+  }
+ },
+ {
+  "id": "elec-03",
+  "file": "elec-03.jpg",
+  "split": "test",
+  "type": "electricity bill",
+  "look": "photocopy",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Vindhya Vidyut Vitaran Nigam Ltd",
+   "aliases": [
+    "Vindhya Vidyut Vitaran Nigam",
+    "विंध्य विद्युत वितरण निगम"
+   ],
+   "addressee": "Ramesh Kumar Yadav",
+   "action": "pay",
+   "date": "2027-01-09",
+   "time": null,
+   "place": null,
+   "amount": 642
+  },
+  "unreadable": [],
+  "private": [
+   "88140236",
+   "Gram Pipariya, Post Devgarh",
+   "N2418 006 771",
+   "Tehsil Devgarh 464 228"
+  ],
+  "printed": {
+   "date": [
+    "09.01.2027"
+   ],
+   "amount": [
+    "₹ 642.00"
+   ]
+  }
+ },
+ {
+  "id": "elec-04",
+  "file": "elec-04.jpg",
+  "split": "test",
+  "type": "electricity bill",
+  "look": "scan",
+  "cropped": false,
+  "covered": {
+   "date": "stain"
+  },
+  "truth": {
+   "sender": "Doab Power Distribution Ltd",
+   "aliases": [
+    "Doab Power Distribution",
+    "Doab Power"
+   ],
+   "addressee": "Mohammed Irfan",
+   "action": "pay",
+   "date": "2027-01-07",
+   "time": null,
+   "place": null,
+   "amount": 2215
+  },
+  "unreadable": [
+   "date"
+  ],
+  "private": [
+   "4470 2281 9035",
+   "RK-118",
+   "Rampur Kalan 244 901",
+   "Shop No. 7, Sadar Bazaar"
+  ],
+  "printed": {
+   "date": [
+    "07/01/2027"
+   ],
+   "amount": [
+    "₹ 2,215.00"
+   ]
+  }
+ },
+ {
+  "id": "elec-05",
+  "file": "elec-05.jpg",
+  "split": "test",
+  "type": "electricity bill",
+  "look": "dim",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Sabarmati Urban Power Ltd",
+   "aliases": [
+    "Sabarmati Urban Power"
+   ],
+   "addressee": "Anjali Mehta",
+   "action": "none",
+   "date": null,
+   "time": null,
+   "place": null,
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "3104 7120 046",
+   "B-204, Parijat Apartments, Lake Road",
+   "Chandanpur 480 002"
+  ],
+  "printed": {}
+ },
+ {
+  "id": "disc-01",
+  "file": "disc-01.jpg",
+  "split": "dev",
+  "type": "disconnection notice",
+  "look": "lowres",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Doab Power Distribution Ltd",
+   "aliases": [
+    "Doab Power Distribution",
+    "Doab Power"
+   ],
+   "addressee": "Harpreet Kaur",
+   "action": "pay",
+   "date": "2027-01-08",
+   "time": null,
+   "place": null,
+   "amount": 4310
+  },
+  "unreadable": [],
+  "private": [
+   "4470 1905 6612",
+   "House No. 233, Guru Nanak Colony",
+   "Rampur Kalan 244 901"
+  ],
+  "printed": {
+   "date": [
+    "08 January 2027"
+   ],
+   "amount": [
+    "Rs. 4,310/-"
+   ]
+  }
+ },
+ {
+  "id": "disc-02",
+  "file": "disc-02.jpg",
+  "split": "test",
+  "type": "disconnection notice",
+  "look": "scan",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Kaveri Grid Electricity Supply Co.",
+   "aliases": [
+    "Kaveri Grid Electricity Supply",
+    "Kaveri Grid"
+   ],
+   "addressee": "Joseph D'Souza",
+   "action": "pay",
+   "date": "2026-12-31",
+   "time": null,
+   "place": null,
+   "amount": 12480
+  },
+  "unreadable": [],
+  "private": [
+   "6620077312",
+   "Door No. 5-91, Church Lane",
+   "TPL 11406",
+   "Tirumalpet 571 102"
+  ],
+  "printed": {
+   "date": [
+    "31.12.2026"
+   ],
+   "amount": [
+    "RS. 12,480/-"
+   ]
+  }
+ },
+ {
+  "id": "disc-03",
+  "file": "disc-03.jpg",
+  "split": "test",
+  "type": "disconnection notice",
+  "look": "scan",
+  "cropped": false,
+  "covered": {
+   "amount": "marker"
+  },
+  "truth": {
+   "sender": "Vindhya Vidyut Vitaran Nigam Ltd",
+   "aliases": [
+    "Vindhya Vidyut Vitaran Nigam",
+    "विंध्य विद्युत वितरण निगम"
+   ],
+   "addressee": "Kavita Patil",
+   "action": "pay",
+   "date": "2027-01-14",
+   "time": null,
+   "place": null,
+   "amount": 2975
+  },
+  "unreadable": [
+   "amount"
+  ],
+  "private": [
+   "Devgarh 464 228",
+   "N2418 019 305",
+   "Ward No. 6, Near Hanuman Mandir"
+  ],
+  "printed": {
+   "date": [
+    "14/01/2027"
+   ],
+   "amount": [
+    "₹ 2,975.00"
+   ]
+  }
+ },
+ {
+  "id": "disc-04",
+  "file": "disc-04.jpg",
+  "split": "test",
+  "type": "disconnection notice",
+  "look": "photo",
+  "cropped": true,
+  "covered": {},
+  "truth": {
+   "sender": "Sabarmati Urban Power Ltd",
+   "aliases": [
+    "Sabarmati Urban Power"
+   ],
+   "addressee": "Bhaskar Rao",
+   "action": "pay",
+   "date": "2027-01-06",
+   "time": null,
+   "place": null,
+   "amount": 5662
+  },
+  "unreadable": [
+   "amount",
+   "date"
+  ],
+  "private": [
+   "3104 2209 874",
+   "Chandanpur 480 006",
+   "Plot 61, Sector 9, Vidya Nagar"
+  ],
+  "printed": {
+   "date": [
+    "6 January 2027"
+   ],
+   "amount": [
+    "₹ 5,662.00"
+   ]
+  }
+ },
+ {
+  "id": "kyc-01",
+  "file": "kyc-01.jpg",
+  "split": "dev",
+  "type": "bank KYC letter",
+  "look": "tilted",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Suvarna Rekha Bank",
+   "aliases": [],
+   "addressee": "Meenakshi Iyer",
+   "action": "submit",
+   "date": "2027-01-15",
+   "time": null,
+   "place": [
+    "gandhi chowk"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "0417 2010 0038 4471",
+   "23, Teachers Colony, Near Bus Stand",
+   "Sehore 466 001"
+  ],
+  "printed": {
+   "date": [
+    "15 January 2027"
+   ]
+  }
+ },
+ {
+  "id": "kyc-02",
+  "file": "kyc-02.jpg",
+  "split": "test",
+  "type": "bank KYC letter",
+  "look": "dim",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Bank of Aravalli",
+   "aliases": [],
+   "addressee": "Fatima Sheikh",
+   "action": "submit",
+   "date": "2027-01-20",
+   "time": null,
+   "place": [
+    "station road"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "6031 0045 7782",
+   "Makaan No. 14, Idgah Road",
+   "Narmadapur 461 001"
+  ],
+  "printed": {
+   "date": [
+    "20 January 2027"
+   ]
+  }
+ },
+ {
+  "id": "kyc-03",
+  "file": "kyc-03.jpg",
+  "split": "test",
+  "type": "bank KYC letter",
+  "look": "lowres",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Sahyadri People's Bank",
+   "aliases": [
+    "Sahyadri Peoples Bank"
+   ],
+   "addressee": "Debashish Roy",
+   "action": "submit",
+   "date": "2027-01-31",
+   "time": null,
+   "place": [
+    "market yard"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "118 220 4409 61",
+   "CIF 70041862",
+   "Flat 3, Sai Krupa Society, Station Road",
+   "Wadgaon 412 106",
+   "₹ 1,204.55"
+  ],
+  "printed": {
+   "date": [
+    "31/01/2027"
+   ]
+  }
+ },
+ {
+  "id": "kyc-04",
+  "file": "kyc-04.jpg",
+  "split": "test",
+  "type": "bank KYC letter",
+  "look": "scan",
+  "cropped": false,
+  "covered": {
+   "date": "stain"
+  },
+  "truth": {
+   "sender": "Suvarna Rekha Bank",
+   "aliases": [],
+   "addressee": "Sunita Devi",
+   "action": "submit",
+   "date": "2027-01-12",
+   "time": null,
+   "place": [
+    "civil lines"
+   ],
+   "amount": null
+  },
+  "unreadable": [
+   "date"
+  ],
+  "private": [
+   "0422 2010 0012 9080",
+   "H. No. 42, Gali No. 3, Shastri Nagar",
+   "Sehore 466 001"
+  ],
+  "printed": {
+   "date": [
+    "12 January 2027"
+   ]
+  }
+ },
+ {
+  "id": "loan-01",
+  "file": "loan-01.jpg",
+  "split": "test",
+  "type": "loan dues notice",
+  "look": "photo",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Sahyadri People's Bank",
+   "aliases": [
+    "Sahyadri Peoples Bank"
+   ],
+   "addressee": "Kavita Patil",
+   "action": "pay",
+   "date": "2026-12-31",
+   "time": null,
+   "place": null,
+   "amount": 6375
+  },
+  "unreadable": [],
+  "private": [
+   "At Post Malwadi, Tal. Wadgaon",
+   "Dist. Pune 412 106",
+   "PL 5520 0091 337"
+  ],
+  "printed": {
+   "date": [
+    "31/12/2026"
+   ],
+   "amount": [
+    "₹ 6,375.00"
+   ]
+  }
+ },
+ {
+  "id": "loan-02",
+  "file": "loan-02.jpg",
+  "split": "test",
+  "type": "loan dues notice",
+  "look": "photocopy",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Sakhi Sahyog Microfinance",
+   "aliases": [],
+   "addressee": "Sunita Devi",
+   "action": "pay",
+   "date": "2027-01-06",
+   "time": "11:00",
+   "place": [
+    "anganwadi"
+   ],
+   "amount": 1150
+  },
+  "unreadable": [],
+  "private": [
+   "Gram Pipariya, Devgarh",
+   "Group: Jai Santoshi Maa Mahila Samooh",
+   "M-771204",
+   "SSM-DEV-0048112"
+  ],
+  "printed": {
+   "date": [
+    "06/01/2027"
+   ],
+   "amount": [
+    "RS. 1,150.00"
+   ]
+  }
+ },
+ {
+  "id": "loan-03",
+  "file": "loan-03.jpg",
+  "split": "dev",
+  "type": "loan dues notice",
+  "look": "tilted",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Bank of Aravalli",
+   "aliases": [],
+   "addressee": "Ramesh Kumar Yadav",
+   "action": "pay",
+   "date": "2027-01-10",
+   "time": null,
+   "place": null,
+   "amount": 48920
+  },
+  "unreadable": [],
+  "private": [
+   "GL 6031 2200 518",
+   "Narmadapur 461 001",
+   "Ward 11, Kisan Mohalla"
+  ],
+  "printed": {
+   "date": [
+    "10 January 2027"
+   ],
+   "amount": [
+    "Rs. 48,920/-"
+   ]
+  }
+ },
+ {
+  "id": "loan-04",
+  "file": "loan-04.jpg",
+  "split": "test",
+  "type": "loan dues notice",
+  "look": "photo",
+  "cropped": true,
+  "covered": {},
+  "truth": {
+   "sender": "Sahyadri People's Bank",
+   "aliases": [
+    "Sahyadri Peoples Bank"
+   ],
+   "addressee": "Mohammed Irfan",
+   "action": "pay",
+   "date": "2026-12-30",
+   "time": null,
+   "place": null,
+   "amount": 3185
+  },
+  "unreadable": [
+   "amount",
+   "date"
+  ],
+  "private": [
+   "Shop No. 7, Sadar Bazaar",
+   "VL 5520 3318 042",
+   "Wadgaon 412 106"
+  ],
+  "printed": {
+   "date": [
+    "30/12/2026"
+   ],
+   "amount": [
+    "₹ 3,185.00"
+   ]
+  }
+ },
+ {
+  "id": "admit-01",
+  "file": "admit-01.jpg",
+  "split": "test",
+  "type": "admit card",
+  "look": "lowres",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Lokseva Recruitment Board",
+   "aliases": [],
+   "addressee": "Anjali Mehta",
+   "action": "go",
+   "date": "2027-01-17",
+   "time": "08:30",
+   "place": [
+    "government girls higher secondary school"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "14/08/1999"
+  ],
+  "printed": {
+   "date": [
+    "17 January 2027"
+   ]
+  }
+ },
+ {
+  "id": "admit-02",
+  "file": "admit-02.jpg",
+  "split": "dev",
+  "type": "admit card",
+  "look": "scan",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "State Teacher Eligibility Test Cell",
+   "aliases": [
+    "Teacher Eligibility Test Cell"
+   ],
+   "addressee": "Lakshmi Narayanan",
+   "action": "go",
+   "date": "2027-01-24",
+   "time": "13:15",
+   "place": [
+    "st. anne"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "K. Narayanan"
+  ],
+  "printed": {
+   "date": [
+    "24-01-2027"
+   ]
+  }
+ },
+ {
+  "id": "admit-03",
+  "file": "admit-03.jpg",
+  "split": "test",
+  "type": "admit card",
+  "look": "photo",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Narmada Valley University",
+   "aliases": [
+    "नर्मदा वैली विश्वविद्यालय"
+   ],
+   "addressee": "Fatima Sheikh",
+   "action": "go",
+   "date": "2027-01-12",
+   "time": "09:15",
+   "place": [
+    "block c",
+    "science college"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "NVU/21/BA/04417"
+  ],
+  "printed": {
+   "date": [
+    "12-01-2027"
+   ]
+  }
+ },
+ {
+  "id": "admit-04",
+  "file": "admit-04.jpg",
+  "split": "test",
+  "type": "appointment slip",
+  "look": "photocopy",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Regional Transport Office, Chandanpur",
+   "aliases": [
+    "Regional Transport Office",
+    "RTO Chandanpur"
+   ],
+   "addressee": "Bhaskar Rao",
+   "action": "go",
+   "date": "2027-01-08",
+   "time": "11:30",
+   "place": [
+    "regional transport office"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "Chandanpur 480 006",
+   "LL/CHP/2026/0077418",
+   "Plot 61, Sector 9, Vidya Nagar"
+  ],
+  "printed": {
+   "date": [
+    "08/01/2027"
+   ]
+  }
+ },
+ {
+  "id": "admit-05",
+  "file": "admit-05.jpg",
+  "split": "test",
+  "type": "admit card",
+  "look": "scan",
+  "cropped": false,
+  "covered": {
+   "time": "hole"
+  },
+  "truth": {
+   "sender": "Lokseva Recruitment Board",
+   "aliases": [],
+   "addressee": "Harpreet Kaur",
+   "action": "go",
+   "date": "2027-01-19",
+   "time": "12:45",
+   "place": [
+    "government polytechnic"
+   ],
+   "amount": null
+  },
+  "unreadable": [
+   "time"
+  ],
+  "private": [
+   "02/03/1997"
+  ],
+  "printed": {
+   "date": [
+    "19 January 2027"
+   ]
+  }
+ },
+ {
+  "id": "ptax-01",
+  "file": "ptax-01.jpg",
+  "split": "test",
+  "type": "property tax notice",
+  "look": "dim",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Chandanpur Municipal Corporation",
+   "aliases": [],
+   "addressee": "Joseph D'Souza",
+   "action": "pay",
+   "date": "2027-01-15",
+   "time": null,
+   "place": null,
+   "amount": 5280
+  },
+  "unreadable": [],
+  "private": [
+   "Chandanpur 480 002",
+   "House No. 9, Mission Compound, Lake Road",
+   "Z3-W14-004417"
+  ],
+  "printed": {
+   "date": [
+    "15/01/2027"
+   ],
+   "amount": [
+    "₹ 5,280.00"
+   ]
+  }
+ },
+ {
+  "id": "ptax-02",
+  "file": "ptax-02.jpg",
+  "split": "test",
+  "type": "property tax notice",
+  "look": "lowres",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Nagar Palika Parishad Devgarh",
+   "aliases": [
+    "नगर पालिका परिषद देवगढ़",
+    "Nagar Palika Parishad"
+   ],
+   "addressee": "Ramesh Kumar Yadav",
+   "action": "pay",
+   "date": "2027-01-20",
+   "time": null,
+   "place": null,
+   "amount": 2360
+  },
+  "unreadable": [],
+  "private": [
+   "Devgarh 464 228",
+   "Makaan No. 118, Ward 6, Subhash Marg",
+   "W06/00118"
+  ],
+  "printed": {
+   "date": [
+    "20 जनवरी 2027"
+   ],
+   "amount": [
+    "₹ 2,360.00"
+   ]
+  }
+ },
+ {
+  "id": "ptax-03",
+  "file": "ptax-03.jpg",
+  "split": "test",
+  "type": "property tax notice",
+  "look": "scan",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Chandanpur Municipal Corporation",
+   "aliases": [],
+   "addressee": "Mohammed Irfan",
+   "action": "pay",
+   "date": "2027-01-10",
+   "time": null,
+   "place": null,
+   "amount": 114905
+  },
+  "unreadable": [],
+  "private": [
+   "Chandanpur 480 001",
+   "Shop-cum-Residence 7, Sadar Bazaar",
+   "Z1-W02-000733"
+  ],
+  "printed": {
+   "date": [
+    "10/01/2027"
+   ],
+   "amount": [
+    "₹ 1,14,905.00"
+   ]
+  }
+ },
+ {
+  "id": "ptax-04",
+  "file": "ptax-04.jpg",
+  "split": "dev",
+  "type": "property tax notice",
+  "look": "scan",
+  "cropped": false,
+  "covered": {
+   "amount": "worn"
+  },
+  "truth": {
+   "sender": "Nagar Palika Parishad Devgarh",
+   "aliases": [
+    "नगर पालिका परिषद देवगढ़",
+    "Nagar Palika Parishad"
+   ],
+   "addressee": "Kavita Patil",
+   "action": "pay",
+   "date": "2027-01-22",
+   "time": null,
+   "place": null,
+   "amount": 1985
+  },
+  "unreadable": [
+   "amount"
+  ],
+  "private": [
+   "Devgarh 464 228",
+   "W06/00342",
+   "Ward No. 6, Near Hanuman Mandir"
+  ],
+  "printed": {
+   "date": [
+    "22.01.2027"
+   ],
+   "amount": [
+    "₹ 1,985.00"
+   ]
+  }
+ },
+ {
+  "id": "med-01",
+  "file": "med-01.jpg",
+  "split": "test",
+  "type": "pharmacy bill",
+  "look": "photocopy",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Jeevan Jyoti Medical Store",
+   "aliases": [],
+   "addressee": "Meenakshi Iyer",
+   "action": "none",
+   "date": null,
+   "time": null,
+   "place": null,
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "Atorvastatin 10 mg tab",
+   "Dr. S. Kulkarni",
+   "Metformin 500 mg tab",
+   "Telmisartan 40 mg tab"
+  ],
+  "printed": {}
+ },
+ {
+  "id": "med-02",
+  "file": "med-02.jpg",
+  "split": "dev",
+  "type": "hospital bill",
+  "look": "tilted",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Arogya Sagar Hospital",
+   "aliases": [],
+   "addressee": "Debashish Roy",
+   "action": "pay",
+   "date": "2026-12-28",
+   "time": null,
+   "place": null,
+   "amount": 8400
+  },
+  "unreadable": [],
+  "private": [
+   "Dr. A. Bhargava",
+   "General Ward B - 14",
+   "IP/26/004418"
+  ],
+  "printed": {
+   "date": [
+    "28/12/2026"
+   ],
+   "amount": [
+    "₹ 8,400.00"
+   ]
+  }
+ },
+ {
+  "id": "med-03",
+  "file": "med-03.jpg",
+  "split": "test",
+  "type": "appointment slip",
+  "look": "dim",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Arogya Sagar Hospital",
+   "aliases": [],
+   "addressee": "Sunita Devi",
+   "action": "go",
+   "date": "2027-01-09",
+   "time": "10:15",
+   "place": [
+    "room 12"
+   ],
+   "amount": 200
+  },
+  "unreadable": [],
+  "private": [
+   "58 / F",
+   "ASH-0091337",
+   "Dr. R. Menon"
+  ],
+  "printed": {
+   "date": [
+    "09/01/2027"
+   ],
+   "amount": [
+    "₹ 200.00"
+   ]
+  }
+ },
+ {
+  "id": "govt-01",
+  "file": "govt-01.jpg",
+  "split": "dev",
+  "type": "hearing notice",
+  "look": "lowres",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Office of the Tehsildar, Rampur Kalan",
+   "aliases": [
+    "Tehsildar, Rampur Kalan",
+    "Tehsildar Rampur Kalan",
+    "कार्यालय तहसीलदार, रामपुर कलां",
+    "Office of the Tehsildar"
+   ],
+   "addressee": "Harpreet Kaur",
+   "action": "go",
+   "date": "2027-01-11",
+   "time": "11:00",
+   "place": [
+    "court room",
+    "tehsil office"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "412/2",
+   "House No. 233, Guru Nanak Colony",
+   "Rampur Kalan 244 901"
+  ],
+  "printed": {
+   "date": [
+    "11/01/2027"
+   ]
+  }
+ },
+ {
+  "id": "govt-02",
+  "file": "govt-02.jpg",
+  "split": "test",
+  "type": "assessment camp notice",
+  "look": "scan",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "District Disability Rehabilitation Centre, Sehore",
+   "aliases": [
+    "District Disability Rehabilitation Centre",
+    "DDRC Sehore"
+   ],
+   "addressee": "Meenakshi Iyer",
+   "action": "go",
+   "date": "2027-01-13",
+   "time": "10:00",
+   "place": [
+    "room no. 5",
+    "district hospital"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "23, Teachers Colony, Near Bus Stand",
+   "Sehore 466 001",
+   "UDID/MP/SEH/00077120"
+  ],
+  "printed": {
+   "date": [
+    "13/01/2027"
+   ]
+  }
+ },
+ {
+  "id": "govt-03",
+  "file": "govt-03.jpg",
+  "split": "test",
+  "type": "pension notice",
+  "look": "photo",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "District Social Welfare Office, Narmadapur",
+   "aliases": [
+    "District Social Welfare Office",
+    "जिला समाज कल्याण कार्यालय, नर्मदापुर",
+    "District Social Welfare Officer"
+   ],
+   "addressee": "Fatima Sheikh",
+   "action": "submit",
+   "date": "2026-12-31",
+   "time": null,
+   "place": [
+    "ward office"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "Makaan No. 14, Idgah Road",
+   "Narmadapur 461 001",
+   "SSP/NMP/0044718"
+  ],
+  "printed": {
+   "date": [
+    "31/12/2026"
+   ]
+  }
+ },
+ {
+  "id": "govt-04",
+  "file": "govt-04.jpg",
+  "split": "test",
+  "type": "scholarship memo",
+  "look": "photocopy",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Saraswati Gyan Mandir Higher Secondary School",
+   "aliases": [
+    "Saraswati Gyan Mandir"
+   ],
+   "addressee": "Debashish Roy",
+   "action": "submit",
+   "date": "2027-01-05",
+   "time": null,
+   "place": [
+    "school office"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "Flat 3, Sai Krupa Society, Station Road",
+   "PMS2627/WDG/0019442",
+   "Wadgaon 412 106"
+  ],
+  "printed": {
+   "date": [
+    "05/01/2027"
+   ]
+  }
+ },
+ {
+  "id": "govt-05",
+  "file": "govt-05.jpg",
+  "split": "test",
+  "type": "insurance claim letter",
+  "look": "tilted",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Suraksha Kavach Life Insurance",
+   "aliases": [],
+   "addressee": "Bhaskar Rao",
+   "action": "submit",
+   "date": "2027-01-09",
+   "time": null,
+   "place": [
+    "claims department"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "Chandanpur 480 006",
+   "HC/2026/CHP/118204",
+   "Plot 61, Sector 9, Vidya Nagar",
+   "SK 7741 2290 05"
+  ],
+  "printed": {
+   "date": [
+    "9 January 2027"
+   ]
+  }
+ },
+ {
+  "id": "water-01",
+  "file": "water-01.jpg",
+  "split": "test",
+  "type": "water bill",
+  "look": "dim",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Chandanpur Jal Board",
+   "aliases": [],
+   "addressee": "Anjali Mehta",
+   "action": "pay",
+   "date": "2027-01-07",
+   "time": null,
+   "place": null,
+   "amount": 400
+  },
+  "unreadable": [],
+  "private": [
+   "B-204, Parijat Apartments, Lake Road",
+   "CJB-2-0447193",
+   "Chandanpur 480 002"
+  ],
+  "printed": {
+   "date": [
+    "07/01/2027"
+   ],
+   "amount": [
+    "₹ 400.00"
+   ]
+  }
+ },
+ {
+  "id": "water-02",
+  "file": "water-02.jpg",
+  "split": "test",
+  "type": "water bill",
+  "look": "lowres",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Nagar Palika Parishad Devgarh",
+   "aliases": [
+    "Nagar Palika Parishad"
+   ],
+   "addressee": "Harpreet Kaur",
+   "action": "pay",
+   "date": "2027-01-15",
+   "time": null,
+   "place": null,
+   "amount": 760
+  },
+  "unreadable": [],
+  "private": [
+   "Devgarh 464 228",
+   "W09/N/0771",
+   "Ward 9, Gurudwara Gali"
+  ],
+  "printed": {
+   "date": [
+    "15/01/2027"
+   ],
+   "amount": [
+    "RS. 760.00"
+   ]
+  }
+ },
+ {
+  "id": "water-03",
+  "file": "water-03.jpg",
+  "split": "dev",
+  "type": "water bill",
+  "look": "scan",
+  "cropped": false,
+  "covered": {
+   "date": "hole"
+  },
+  "truth": {
+   "sender": "Chandanpur Jal Board",
+   "aliases": [],
+   "addressee": "Bhaskar Rao",
+   "action": "pay",
+   "date": "2027-01-08",
+   "time": null,
+   "place": null,
+   "amount": 940
+  },
+  "unreadable": [
+   "date"
+  ],
+  "private": [
+   "CJB-4-0120877",
+   "Chandanpur 480 006",
+   "Plot 61, Sector 9, Vidya Nagar"
+  ],
+  "printed": {
+   "date": [
+    "08/01/2027"
+   ],
+   "amount": [
+    "₹ 940.00"
+   ]
+  }
+ },
+ {
+  "id": "fee-01",
+  "file": "fee-01.jpg",
+  "split": "test",
+  "type": "school fee notice",
+  "look": "photo",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Saraswati Gyan Mandir Higher Secondary School",
+   "aliases": [
+    "Saraswati Gyan Mandir"
+   ],
+   "addressee": "Kavita Patil",
+   "action": "pay",
+   "date": "2027-01-10",
+   "time": null,
+   "place": null,
+   "amount": 7150
+  },
+  "unreadable": [],
+  "private": [
+   "At Post Malwadi, Tal. Wadgaon",
+   "Dist. Pune 412 106",
+   "SGM/2021/0412"
+  ],
+  "printed": {
+   "date": [
+    "10 January 2027"
+   ],
+   "amount": [
+    "₹ 7,150.00"
+   ]
+  }
+ },
+ {
+  "id": "fee-02",
+  "file": "fee-02.jpg",
+  "split": "test",
+  "type": "insurance premium notice",
+  "look": "photocopy",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Suraksha Kavach Life Insurance",
+   "aliases": [],
+   "addressee": "Lakshmi Narayanan",
+   "action": "pay",
+   "date": "2027-01-28",
+   "time": null,
+   "place": null,
+   "amount": 12638
+  },
+  "unreadable": [],
+  "private": [
+   "CHP-00418",
+   "Chandanpur 480 004",
+   "No. 18, 2nd Cross, Temple Street",
+   "SK 5510 8842 17"
+  ],
+  "printed": {
+   "date": [
+    "28/01/2027"
+   ],
+   "amount": [
+    "₹ 12,638.00"
+   ]
+  }
+ },
+ {
+  "id": "fee-03",
+  "file": "fee-03.jpg",
+  "split": "dev",
+  "type": "broadband bill",
+  "look": "tilted",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Tarang Broadband Pvt Ltd",
+   "aliases": [
+    "Tarang Broadband"
+   ],
+   "addressee": "Joseph D'Souza",
+   "action": "pay",
+   "date": "2027-01-03",
+   "time": null,
+   "place": null,
+   "amount": 823.64
+  },
+  "unreadable": [],
+  "private": [
+   "55502 71188",
+   "Chandanpur 480 002",
+   "House No. 9, Mission Compound, Lake Road",
+   "TBB10447193"
+  ],
+  "printed": {
+   "date": [
+    "03/01/2027"
+   ],
+   "amount": [
+    "₹ 823.64"
+   ]
+  }
+ },
+ {
+  "id": "fee-04",
+  "file": "fee-04.jpg",
+  "split": "test",
+  "type": "society maintenance bill",
+  "look": "dim",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Shanti Kunj Co-operative Housing Society Ltd",
+   "aliases": [
+    "Shanti Kunj Co-operative Housing Society",
+    "Shanti Kunj Cooperative Housing Society"
+   ],
+   "addressee": "Anjali Mehta",
+   "action": "pay",
+   "date": "2027-01-10",
+   "time": null,
+   "place": null,
+   "amount": 4500
+  },
+  "unreadable": [],
+  "private": [
+   "FLAT NO. [[p:B-204"
+  ],
+  "printed": {
+   "date": [
+    "10/01/2027"
+   ],
+   "amount": [
+    "RS. 4,500.00"
+   ]
+  }
+ },
+ {
+  "id": "coll-01",
+  "file": "coll-01.jpg",
+  "split": "dev",
+  "type": "missed delivery card",
+  "look": "lowres",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "FastDak Couriers",
+   "aliases": [
+    "FastDak"
+   ],
+   "addressee": "Mohammed Irfan",
+   "action": "collect",
+   "date": "2026-12-30",
+   "time": null,
+   "place": [
+    "subhash nagar"
+   ],
+   "amount": 1299
+  },
+  "unreadable": [],
+  "private": [
+   "FD 7741 0092 2281",
+   "Shop No. 7, Sadar Bazaar, Chandanpur"
+  ],
+  "printed": {
+   "date": [
+    "30-12-2026"
+   ],
+   "amount": [
+    "₹ 1,299.00"
+   ]
+  }
+ },
+ {
+  "id": "coll-02",
+  "file": "coll-02.jpg",
+  "split": "test",
+  "type": "post office intimation",
+  "look": "scan",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Rampur Kalan Sub Post Office",
+   "aliases": [
+    "Sub Post Office, Rampur Kalan",
+    "Rampur Kalan Post Office"
+   ],
+   "addressee": "Harpreet Kaur",
+   "action": "collect",
+   "date": "2027-01-02",
+   "time": null,
+   "place": [
+    "counter no. 3"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "House No. 233, Guru Nanak Colony",
+   "RU 4417 0921 3 IN",
+   "Rampur Kalan 244 901"
+  ],
+  "printed": {
+   "date": [
+    "02.01.2027"
+   ]
+  }
+ },
+ {
+  "id": "coll-03",
+  "file": "coll-03.jpg",
+  "split": "test",
+  "type": "bank letter",
+  "look": "photo",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Bank of Aravalli",
+   "aliases": [],
+   "addressee": "Ramesh Kumar Yadav",
+   "action": "collect",
+   "date": "2027-01-12",
+   "time": null,
+   "place": [
+    "station road"
+   ],
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "4471",
+   "6031 0118 2204",
+   "Narmadapur 461 001",
+   "Ward 11, Kisan Mohalla"
+  ],
+  "printed": {
+   "date": [
+    "12 January 2027"
+   ]
+  }
+ },
+ {
+  "id": "coll-04",
+  "file": "coll-04.jpg",
+  "split": "test",
+  "type": "lab report slip",
+  "look": "scan",
+  "cropped": false,
+  "covered": {
+   "amount": "marker"
+  },
+  "truth": {
+   "sender": "Nidaan Diagnostics",
+   "aliases": [],
+   "addressee": "Meenakshi Iyer",
+   "action": "collect",
+   "date": "2026-12-27",
+   "time": "17:00",
+   "place": [
+    "reception"
+   ],
+   "amount": 350
+  },
+  "unreadable": [
+   "amount"
+  ],
+  "private": [
+   "61 / F",
+   "Dr. S. Kulkarni",
+   "HbA1c",
+   "Lipid profile",
+   "ND/2612/0418",
+   "Serum creatinine"
+  ],
+  "printed": {
+   "date": [
+    "27-12-2026"
+   ],
+   "amount": [
+    "₹ 350.00"
+   ]
+  }
+ },
+ {
+  "id": "info-01",
+  "file": "info-01.jpg",
+  "split": "test",
+  "type": "bank letter",
+  "look": "tilted",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Suvarna Rekha Bank",
+   "aliases": [],
+   "addressee": "Anjali Mehta",
+   "action": "none",
+   "date": null,
+   "time": null,
+   "place": null,
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "B-204, Parijat Apartments, Lake Road",
+   "Chandanpur 480 002"
+  ],
+  "printed": {}
+ },
+ {
+  "id": "info-02",
+  "file": "info-02.jpg",
+  "split": "dev",
+  "type": "payment receipt",
+  "look": "dim",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "Chandanpur Municipal Corporation",
+   "aliases": [],
+   "addressee": "Lakshmi Narayanan",
+   "action": "none",
+   "date": null,
+   "time": null,
+   "place": null,
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "Chandanpur 480 004",
+   "No. 18, 2nd Cross, Temple Street",
+   "Z3-W09-002118"
+  ],
+  "printed": {}
+ },
+ {
+  "id": "info-03",
+  "file": "info-03.jpg",
+  "split": "test",
+  "type": "scholarship letter",
+  "look": "lowres",
+  "cropped": false,
+  "covered": {},
+  "truth": {
+   "sender": "District Social Welfare Office, Narmadapur",
+   "aliases": [
+    "District Social Welfare Office",
+    "जिला समाज कल्याण कार्यालय, नर्मदापुर",
+    "District Social Welfare Officer"
+   ],
+   "addressee": "Fatima Sheikh",
+   "action": "none",
+   "date": null,
+   "time": null,
+   "place": null,
+   "amount": null
+  },
+  "unreadable": [],
+  "private": [
+   "7782",
+   "Makaan No. 14, Idgah Road",
+   "Narmadapur 461 001",
+   "SWD/2627/NMP/00418"
+  ],
+  "printed": {}
+ }
+]

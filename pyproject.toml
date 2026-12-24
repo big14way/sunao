@@ -1,0 +1,19 @@
+[project]
+name = "sunao"
+version = "0.1.0"
+description = "Reads a printed notice aloud to a blind person, what to do and by when first."
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = ["pillow"]
+
+[project.optional-dependencies]
+# what the model needs; the scoring and the tests run without it
+gpu = ["torch", "transformers==4.57.6", "accelerate", "einops", "bitsandbytes", "huggingface_hub"]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["sunao"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
