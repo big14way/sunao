@@ -41,7 +41,7 @@ def build(mode: str, out: Path) -> int:
             "page": label["id"], "instruction": " ".join(instruction), "context": " ".join(context),
             "hi": {"instruction": " ".join(instruction_hi), "context": " ".join(context_hi)},
             "fields": reading["fields"], "unsure": reading["unsure"], "cut_off": reading["cut_off"],
-            "seconds": round(sum(calls[k]["seconds"] for k in ("fields", "fields2", "damage")), 1),
+            "seconds": round(sum(c["seconds"] for k, c in calls.items() if k != "plain"), 1),
         }
         if "read_all" in calls:
             results[label["id"]]["all"] = calls["read_all"]["text"]
