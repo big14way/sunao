@@ -58,7 +58,9 @@
 
   <div class="row" id="actions" hidden>
     <button id="again" type="button">Hear it again</button>
+    <button id="lang" type="button" lang="hi">हिंदी में सुनें</button>
     <button id="all" type="button">Read all of it</button>
+    <button id="stop" type="button">Stop talking</button>
   </div>
   <form id="askForm" hidden>
     <input id="question" type="text" autocomplete="off" aria-label="Ask a question about this notice" placeholder="Ask about this notice">
@@ -78,23 +80,30 @@
 
 <script>
 const $ = id => document.getElementById(id);
-const state = { page: null, lastSpoken: "", busy: false, tick: null };
+const state = { page: null, lastSpoken: "", busy: false, tick: null, hindi: false, result: null };
 
 // ---- speech -------------------------------------------------------------
-function voice() {
+function voice(hindi) {
   const voices = speechSynthesis.getVoices();
+  if (hindi) return voices.find(v => v.lang === "hi-IN") || voices.find(v => v.lang.startsWith("hi")) || null;
   return voices.find(v => v.lang === "en-IN") || voices.find(v => v.lang.startsWith("en")) || null;
 }
-function say(text, remember = true) {
+function say(text, remember = true, hindi = false) {
   if (!("speechSynthesis" in window)) return;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
-  const v = voice();
+  const v = voice(hindi);
   if (v) u.voice = v;
-  u.lang = v ? v.lang : "en-IN";
+  u.lang = v ? v.lang : (hindi ? "hi-IN" : "en-IN");
   u.rate = 0.95;
   speechSynthesis.speak(u);
-  if (remember) state.lastSpoken = text;
+  if (remember) state.lastSpoken = [text, hindi];
+}
+function tell() {  // the result, in the chosen language
+  const r = state.hindi ? state.result.hi : state.result;
+  show(r.instruction, r.context);
+  $("instruction").lang = $("context").lang = state.hindi ? "hi" : "en";
+  say(r.instruction + " " + r.context, true, state.hindi);
 }
 function beep(freq, ms) {
   try {
@@ -115,7 +124,7 @@ function show(instruction, context = "", more = "", warn = false) {
 function busy(on, label) {
   state.busy = on;
   $("takeText").textContent = on ? label : (state.page ? "Take a photo of another notice" : "Take a photo of a notice");
-  for (const id of ["again", "all"]) $(id).disabled = on;
+  for (const id of ["again", "all", "lang"]) $(id).disabled = on;
   clearInterval(state.tick);
   if (on) state.tick = setInterval(() => beep(520, 70), 2500);
 }
@@ -140,11 +149,10 @@ async function readPhoto(blob, name = "notice.jpg") {
   try {
     const body = new FormData(); body.append("photo", blob, name);
     const r = await post("/read", body);
-    state.page = r.page;
-    show(r.instruction, r.context);
+    state.page = r.page; state.result = r;
     $("actions").hidden = false; $("askForm").hidden = false;
     beep(880, 120);
-    say(r.instruction + " " + r.context);
+    tell();
     $("out").focus();
   } catch (err) { fail(err); }
   busy(false);
@@ -156,7 +164,14 @@ $("file").addEventListener("change", e => {
 });
 $("take").addEventListener("click", () => say(" ", false));  // lets phones speak later without another tap
 
-$("again").addEventListener("click", () => state.lastSpoken && say(state.lastSpoken));
+$("again").addEventListener("click", () => state.lastSpoken && say(state.lastSpoken[0], true, state.lastSpoken[1]));
+$("stop").addEventListener("click", () => speechSynthesis.cancel());
+$("lang").addEventListener("click", () => {
+  state.hindi = !state.hindi;
+  $("lang").textContent = state.hindi ? "Hear it in English" : "हिंदी में सुनें";
+  $("lang").lang = state.hindi ? "en" : "hi";
+  if (state.result) tell();
+});
 
 $("all").addEventListener("click", async () => {
   if (state.busy || !state.page) return;

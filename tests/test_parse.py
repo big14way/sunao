@@ -58,3 +58,16 @@ def test_disagreement_is_spoken():
 
 def test_not_json_reads_as_unreadable():
     assert parse_fields("I cannot help with that.")["date"] == UNREADABLE
+
+
+def test_hindi_message():
+    from sunao import speech_hi
+    fields = parse_fields('{"sender": "Doab Power Distribution Ltd", "about": "electricity bill", "addressee": "Mohammed Irfan", '
+                          '"action": "pay", "date": "UNREADABLE", "time": null, "place": null, "amount": 2215}')
+    said = speech_hi.speak(combine(fields, {}))
+    assert said.startswith("आपको 2,215 रुपये जमा करने हैं।")
+    assert "तारीख़ नहीं पढ़ पाया" in said and "Doab Power Distribution Ltd की ओर से" in said
+    go = parse_fields('{"sender": "Lokseva Recruitment Board", "about": "admit card", "addressee": "Anjali Mehta", "action": "go", '
+                      '"date": "2027-01-17", "time": "08:30", "place": "Government Girls Higher Secondary School", "amount": null}')
+    assert speech_hi.speak(combine(go, {})).startswith(
+        "आपको 17 जनवरी 2027 को सुबह 8:30 बजे Government Girls Higher Secondary School पहुँचना है।")

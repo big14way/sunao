@@ -25,7 +25,7 @@ from fastapi.responses import FileResponse, JSONResponse  # noqa: E402
 from fastapi.staticfiles import StaticFiles  # noqa: E402
 from PIL import Image, ImageOps  # noqa: E402
 
-from sunao import prompts  # noqa: E402
+from sunao import prompts, speech_hi  # noqa: E402
 from sunao.notice import read_notice  # noqa: E402
 from sunao.speech import scrub, speak_parts  # noqa: E402
 
@@ -81,7 +81,9 @@ def make_app(reader, mode: str) -> FastAPI:
         pages[key] = image
         while len(pages) > 8:
             pages.popitem(last=False)
+        instruction_hi, context_hi = speech_hi.speak_parts(reading)
         return {"page": key, "instruction": " ".join(instruction), "context": " ".join(context),
+                "hi": {"instruction": " ".join(instruction_hi), "context": " ".join(context_hi)},
                 "fields": reading["fields"], "unsure": reading["unsure"], "seconds": round(time.time() - start, 1)}
 
     @app.post("/ask")
