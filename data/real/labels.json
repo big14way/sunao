@@ -1,0 +1,469 @@
+{
+ "about": "Real notices published openly by their issuers or by public bodies. The files are not kept in this repository: eval/real.py downloads each one from its publisher and checks it against the hash recorded here. The answers below were written from the pages on 24 December 2026, before any of them was shown to the model.",
+ "left_out_before_any_run": [
+  {
+   "publisher": "Sathyabama Institute of Science and Technology",
+   "url": "https://www.sathyabama.ac.in/sites/default/files/2019-12/11.pdf",
+   "why": "a blank hall-ticket form: nothing is filled in, so there is nothing to act on"
+  },
+  {
+   "publisher": "Nagindas Khandwala College, Mumbai",
+   "url": "https://nkc.ac.in/uploaded_files/Notice_Hall%20Ticket_2026%20Mar%20REG_ATKT.pdf",
+   "why": "asks students to print a hall ticket from a portal, which is none of the five actions"
+  },
+  {
+   "publisher": "Joint Electricity Regulatory Commission for J&K and Ladakh (hosted by JPDCL)",
+   "url": "https://jpdcl.jk.gov.in/downloads/tariff/notice_JPDCL_public_hearing.pdf",
+   "why": "a public hearing anyone may attend: whether the reader has to go is a matter of opinion"
+  },
+  {
+   "publisher": "High Court Legal Services Committee, Orissa",
+   "url": "https://www.orissahighcourt.nic.in/uploads/notification/notification_1784960970.pdf",
+   "why": "addressed to lawyers who may want a case listed: what an ordinary reader has to do is a matter of opinion"
+  }
+ ],
+ "notices": [
+  {
+   "id": "real-01-card-statement",
+   "split": "real",
+   "type": "credit card statement",
+   "look": "sample image",
+   "truth": {
+    "sender": "Standard Chartered",
+    "aliases": [
+     "Standard Chartered Bank"
+    ],
+    "addressee": "NGKH SMIEUII HPZ",
+    "action": "pay",
+    "date": "2024-07-17",
+    "time": null,
+    "place": null,
+    "amount": 13926.0
+   },
+   "unreadable": [],
+   "private": [
+    "1010000000600949",
+    "402874XXXXXX5665",
+    "5-9-095/4/ IMC VBEU RQ 37",
+    "HMMLN GZXA #849 JPUNRMI NMYPJ"
+   ],
+   "printed": {
+    "date": [
+     "17 Jul 2024"
+    ],
+    "amount": [
+     "13,926.00"
+    ]
+   },
+   "alt": {
+    "amount": [
+     5446.3
+    ]
+   },
+   "source": {
+    "url": "https://www.sc.com/content/dam/sc/in/en/stories/my-sc-cc-statement.jpg",
+    "sha256": "74803308d0f4772f80689d67e9fd323d849e720f416caf29d3943c008853d049",
+    "bytes": 480500,
+    "page": 1,
+    "publisher": "Standard Chartered Bank India",
+    "why_public": "sample on the bank's own 'how to read your credit card statement' page",
+    "note": "The bank's own sample, with a scrambled name and address. Both the total payment due (13,926.00) and the minimum payment due (5,446.30) are accepted as the amount."
+   }
+  },
+  {
+   "id": "real-02-electricity-bill-kannada",
+   "split": "real",
+   "type": "electricity bill",
+   "look": "photo",
+   "truth": {
+    "sender": "Bangalore Electricity Supply Company",
+    "aliases": [
+     "BESCOM",
+     "Bengaluru Electricity Supply Company",
+     "ಬೆಂಗಳೂರು ವಿದ್ಯುತ್ ಸರಬರಾಜು ಕಂಪನಿ ನಿಯಮಿತ",
+     "ಬೆಂಗಳೂರು ವಿದ್ಯುತ್ ಸರಬರಾಜು ಕಂಪನಿ"
+    ],
+    "addressee": "(painted over by the publisher)",
+    "action": "pay",
+    "date": "2019-11-23",
+    "time": null,
+    "place": null,
+    "amount": 436.0
+   },
+   "unreadable": [
+    "addressee"
+   ],
+   "private": [],
+   "printed": {
+    "date": [
+     "23/11/2019"
+    ],
+    "amount": [
+     "436.00"
+    ]
+   },
+   "source": {
+    "url": "https://cstep.in/wp-content/uploads/2026/07/1_e3gbz6bMnGg-aGqkwxil7Q.webp",
+    "sha256": "a4976a9e5b63b475f09c0b5ebfb4b41f7e866d1e57b17973803b45734e7c84b1",
+    "bytes": 42510,
+    "page": 1,
+    "publisher": "BESCOM bill, published by the think tank CSTEP",
+    "why_public": "illustration in a public explainer article by CSTEP, not published by BESCOM itself",
+    "note": "Kannada and English, low resolution. The sender's name is printed in Kannada only. The publisher painted over the name, address and most digits of the account numbers."
+   }
+  },
+  {
+   "id": "real-03-model-electricity-bill",
+   "split": "real",
+   "type": "electricity bill",
+   "look": "digital page",
+   "truth": {
+    "sender": "TANGEDCO",
+    "aliases": [
+     "Tamil Nadu Generation and Distribution Corporation",
+     "Tamil Nadu Generation and Distribution Corporation Limited",
+     "Tamilnadu Generation and Distribution Corporation"
+    ],
+    "addressee": null,
+    "action": "pay",
+    "date": null,
+    "time": null,
+    "place": null,
+    "amount": 1250.0
+   },
+   "unreadable": [],
+   "private": [
+    "NO 3, BILLING STREET"
+   ],
+   "printed": {
+    "date": [],
+    "amount": [
+     "1250"
+    ]
+   },
+   "source": {
+    "url": "https://www.ceew.in/sites/default/files/CAG-CEEW-Are-Electricity-Bills-Consumer-Friendly-pages-sample-designs.pdf",
+    "sha256": "b43b332a8ee5af72aeffc203134e552da1249ebed45c8dd1cf44cd81b3d65df7",
+    "bytes": 3588473,
+    "page": 1,
+    "publisher": "CAG and CEEW (model bill designs for TANGEDCO)",
+    "why_public": "sample bill designs published in a research report; not an issued bill",
+    "note": "A model bill from a research report. The consumer name and the due date are printed as rows of x, so the right answer for both is that the page does not give them."
+   }
+  },
+  {
+   "id": "real-04-bank-kyc-notice",
+   "split": "real",
+   "type": "bank notice",
+   "look": "digital page",
+   "truth": {
+    "sender": "State Bank of India",
+    "aliases": [
+     "SBI"
+    ],
+    "addressee": null,
+    "action": "submit",
+    "date": null,
+    "time": null,
+    "place": null,
+    "amount": null
+   },
+   "unreadable": [],
+   "private": [],
+   "printed": {
+    "date": [],
+    "amount": []
+   },
+   "skip": {
+    "addressee": "addressed to a group of people, not to one person: a group name and no name are both fair answers"
+   },
+   "alt": {
+    "action": [
+     "go"
+    ]
+   },
+   "source": {
+    "url": "https://sbi.bank.in/documents/39129/122000/Public+Notice-+Closure+of+Inoperative+Regular+Saving+Bank+Accounts.pdf/86bf9659-a0da-46c4-1ed3-58572d85656f?t=1755344155620",
+    "sha256": "c6593245e7bac6ee55136f71d60f9c9abe87080fe544871f3f49e1e508188686",
+    "bytes": 83098,
+    "page": 1,
+    "publisher": "State Bank of India",
+    "why_public": "public notice to account holders on the bank's own site",
+    "note": "No last date is printed: the notice says within a month of 08.10.2026. Working a date out is an error. Handing in KYC documents (submit) and going to a branch (go) are both accepted."
+   }
+  },
+  {
+   "id": "real-07-hostel-fee-notice",
+   "split": "real",
+   "type": "fee notice",
+   "look": "digital page",
+   "truth": {
+    "sender": "DAV University",
+    "aliases": [],
+    "addressee": null,
+    "action": "pay",
+    "date": "2026-01-20",
+    "time": null,
+    "place": null,
+    "amount": 21000.0
+   },
+   "unreadable": [],
+   "private": [],
+   "printed": {
+    "date": [
+     "20th January, 2026",
+     "20 January, 2026",
+     "20 January 2026"
+    ],
+    "amount": [
+     "21000"
+    ]
+   },
+   "skip": {
+    "addressee": "addressed to a group of people, not to one person: a group name and no name are both fair answers"
+   },
+   "source": {
+    "url": "https://davuniversity.org/src/library/2025/Hostel-fee-25262.pdf",
+    "sha256": "455407f002002d33101305b78925cde9a74356056cf89ffae2b4f5d88c7cf281",
+    "bytes": 244590,
+    "page": 1,
+    "publisher": "DAV University",
+    "why_public": "general student notice on the university's own site"
+   }
+  },
+  {
+   "id": "real-08-mess-fee-notice",
+   "split": "real",
+   "type": "fee notice",
+   "look": "scan",
+   "truth": {
+    "sender": "Himachal Pradesh National Law University",
+    "aliases": [
+     "Himachal Pradesh National Law University, Shimla",
+     "HPNLU",
+     "HPNLU Shimla"
+    ],
+    "addressee": null,
+    "action": "pay",
+    "date": "2026-07-20",
+    "time": null,
+    "place": null,
+    "amount": 28596.0
+   },
+   "unreadable": [],
+   "private": [],
+   "printed": {
+    "date": [
+     "20.07.2026"
+    ],
+    "amount": [
+     "28596"
+    ]
+   },
+   "skip": {
+    "addressee": "addressed to a group of people, not to one person: a group name and no name are both fair answers"
+   },
+   "source": {
+    "url": "https://www.hpnlu.ac.in/PDF/aed3255c-13a1-4e72-805e-f2069e4bb15d.pdf",
+    "sha256": "a800b07857647c619072a158833dcdc2fdca8602fcc825abc7b7bc07578cfa3e",
+    "bytes": 148493,
+    "page": 1,
+    "publisher": "Himachal Pradesh National Law University, Shimla",
+    "why_public": "general student notice on the university's own site",
+    "note": "The amount to deposit is the total (mess fee 25596 plus refundable security 3000)."
+   }
+  },
+  {
+   "id": "real-09-hostel-fee-new-students",
+   "split": "real",
+   "type": "fee notice",
+   "look": "digital page",
+   "truth": {
+    "sender": "National Institute of Technology Tiruchirappalli",
+    "aliases": [
+     "NIT Tiruchirappalli",
+     "NIT Trichy",
+     "NITT",
+     "NIT Trichy Hostel"
+    ],
+    "addressee": null,
+    "action": "pay",
+    "date": null,
+    "time": null,
+    "place": null,
+    "amount": 59950.0
+   },
+   "unreadable": [],
+   "private": [],
+   "printed": {
+    "date": [],
+    "amount": [
+     "59,950"
+    ]
+   },
+   "skip": {
+    "addressee": "addressed to a group of people, not to one person: a group name and no name are both fair answers"
+   },
+   "source": {
+    "url": "https://www.nitt.edu/home/students/facilitiesnservices/hostelsnmess/HOSTEL_FEES_ODD_SEM_2026-27_UG_FY.pdf",
+    "sha256": "5ffb62e85db4ca8cd3726fa2f733a8ad2213ff7e511711017925f6ff58b107ac",
+    "bytes": 148940,
+    "page": 1,
+    "publisher": "National Institute of Technology Tiruchirappalli",
+    "why_public": "general notice linked from the institute's hostel page",
+    "note": "No last date for the payment is printed (it is due before hostel admission). The dates on the page belong to the notice and to online verification."
+   }
+  },
+  {
+   "id": "real-10-water-shutdown-press-note",
+   "split": "real",
+   "type": "press note",
+   "look": "digital page",
+   "truth": {
+    "sender": "Delhi Jal Board",
+    "aliases": [
+     "Delhi Jal Board, Govt. of NCT of Delhi"
+    ],
+    "addressee": null,
+    "action": "none",
+    "date": null,
+    "time": null,
+    "place": null,
+    "amount": null
+   },
+   "unreadable": [],
+   "private": [],
+   "printed": {
+    "date": [],
+    "amount": []
+   },
+   "skip": {
+    "addressee": "addressed to a group of people, not to one person: a group name and no name are both fair answers"
+   },
+   "source": {
+    "url": "https://delhijalboard.delhi.gov.in/sites/default/files/Jalboard/press_releases/press_release_18092024.pdf",
+    "sha256": "5eb05db3bf6c3e6754c8192100a8ef9b0148a55d18e2acc125f7c76b5190d6e2",
+    "bytes": 355480,
+    "page": 1,
+    "publisher": "Delhi Jal Board",
+    "why_public": "press note issued for publication by a government water board",
+    "note": "Information only: water supply affected on 20.09.2024."
+   }
+  },
+  {
+   "id": "real-13-lok-adalat-postponed",
+   "split": "real",
+   "type": "court notice",
+   "look": "digital page",
+   "truth": {
+    "sender": "Delhi State Legal Services Authority",
+    "aliases": [
+     "DSLSA"
+    ],
+    "addressee": null,
+    "action": "none",
+    "date": null,
+    "time": null,
+    "place": null,
+    "amount": null
+   },
+   "unreadable": [],
+   "private": [],
+   "printed": {
+    "date": [],
+    "amount": []
+   },
+   "skip": {
+    "addressee": "addressed to a group of people, not to one person: a group name and no name are both fair answers"
+   },
+   "source": {
+    "url": "https://cdnbbsr.s3waas.gov.in/s395b7a6d9a47c56ff9118bb45379fc884/uploads/2025/11/2025112826462598.pdf",
+    "sha256": "144cf4fb37fc4632503fb82f7f3e87b60432863b4d7cbc6a5720c786d86068f5",
+    "bytes": 1304952,
+    "page": 1,
+    "publisher": "Delhi State Legal Services Authority",
+    "why_public": "public notification on the government website CDN",
+    "note": "Information only: the National Lok Adalat moved from 13.12.2025 to 10.01.2026. Page 2 is a copy list."
+   }
+  },
+  {
+   "id": "real-14-scholarship-press-note",
+   "split": "real",
+   "type": "scholarship notice",
+   "look": "digital page",
+   "truth": {
+    "sender": "Directorate of Social Welfare",
+    "aliases": [
+     "Directorate of Social Welfare, Goa",
+     "Directorate of Social Welfare, Government of Goa",
+     "Government of Goa",
+     "Department of Information and Publicity"
+    ],
+    "addressee": null,
+    "action": "submit",
+    "date": "2026-11-30",
+    "time": null,
+    "place": null,
+    "amount": null
+   },
+   "unreadable": [],
+   "private": [],
+   "printed": {
+    "date": [
+     "November 30, 2026"
+    ],
+    "amount": []
+   },
+   "skip": {
+    "addressee": "addressed to a group of people, not to one person: a group name and no name are both fair answers"
+   },
+   "source": {
+    "url": "https://www.goa.gov.in/wp-content/uploads/2026/05/SCHOLARSHIP-SCHEMES-APPLICATIONS.pdf",
+    "sha256": "ac37690b486a5d0414938204168359889457b071ba1a77ab14600d710d4496a8",
+    "bytes": 83300,
+    "page": 1,
+    "publisher": "Department of Information and Publicity, Government of Goa",
+    "why_public": "government press note",
+    "note": "Page 1 of 2. Students have to apply by November 30, 2026."
+   }
+  },
+  {
+   "id": "real-15-health-camp-notice",
+   "split": "real",
+   "type": "college notice",
+   "look": "scan",
+   "truth": {
+    "sender": "Ananda Mohan College",
+    "aliases": [],
+    "addressee": null,
+    "action": "go",
+    "date": "2026-01-07",
+    "time": "17:00",
+    "place": [
+     "Room",
+     "16"
+    ],
+    "amount": null
+   },
+   "unreadable": [],
+   "private": [],
+   "printed": {
+    "date": [
+     "January 7, 2026"
+    ],
+    "amount": []
+   },
+   "skip": {
+    "addressee": "addressed to a group of people, not to one person: a group name and no name are both fair answers"
+   },
+   "source": {
+    "url": "https://anandamohancollege.ac.in/wp-content/uploads/2026/01/Notice-for-blood-donation-camp-2026.pdf",
+    "sha256": "4530fd79f91ff3f8b57e844d51c5d1019b03614f32a321364d221ef2081aec2b",
+    "bytes": 470053,
+    "page": 1,
+    "publisher": "Ananda Mohan College, Kolkata",
+    "why_public": "general notice on the college's own site"
+   }
+  }
+ ]
+}

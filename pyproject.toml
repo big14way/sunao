@@ -10,6 +10,8 @@ dependencies = ["pillow"]
 # what the model needs; the scoring and the tests run without it
 gpu = ["torch", "transformers==4.57.6", "accelerate", "einops", "bitsandbytes", "huggingface_hub"]
 dev = ["pytest"]
+# to turn the downloaded real notices (PDF) into page images
+real = ["pypdfium2"]
 
 [tool.setuptools]
 packages = ["sunao"]

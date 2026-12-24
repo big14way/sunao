@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 RUN = ["fp16", "4bit"]      # which weights to run
-SPLIT = "all"               # dev, test or all
+SPLIT = "all"               # dev, test, all (dev and test), or real (the real notices, downloaded first)
 PLAIN = True                # also save Patram's plain reading of each page, for the comparison
 SROIE = 150                 # how many SROIE test receipts to run (0 = none)
 REPO = "https://github.com/big14way/sunao"
@@ -25,10 +25,10 @@ subprocess.run(["git", "checkout", "-q", COMMIT], cwd=work, check=True)
 commit = subprocess.run(["git", "rev-parse", "HEAD"], cwd=work, capture_output=True, text=True).stdout.strip()
 shutil.rmtree(work / "results", ignore_errors=True)  # results are made here, not taken from the repository
 (work / "results").mkdir()
-(work / "results" / "source.json").write_text(json.dumps({"repository": REPO, "commit": commit}, indent=1))
+(work / "results" / ("source-real.json" if SPLIT == "real" else "source.json")).write_text(json.dumps({"repository": REPO, "commit": commit}, indent=1))
 
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "transformers==4.57.6", "accelerate", "einops",
-                "bitsandbytes", "huggingface_hub"], check=True)
+                "bitsandbytes", "huggingface_hub", "pypdfium2"], check=True)
 if not shutil.which("tesseract"):
     subprocess.run("apt-get install -y -qq tesseract-ocr tesseract-ocr-hin > /dev/null 2>&1", shell=True)
 

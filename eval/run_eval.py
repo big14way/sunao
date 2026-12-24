@@ -4,6 +4,7 @@
     python eval/run_eval.py                    # score the saved model outputs and print every table (no GPU)
     python eval/run_eval.py --run 4bit fp16    # first run Patram 1.5 on this machine's GPU, then score
     python eval/run_eval.py --run 4bit --plain # also have Patram read each page out in full, for the comparison
+    python eval/run_eval.py --split real       # the real notices (eval/real.py); with --run they are downloaded first
 
 Model outputs are saved under results/raw/<system>/<notice>.json exactly as the model wrote them.
 Scoring always starts from those files, so the tables can be reprinted on a laptop, and a fresh
@@ -23,6 +24,7 @@ sys.path.insert(0, str(ROOT))
 
 sys.path.insert(0, str(ROOT / "eval"))
 
+import real  # noqa: E402
 import sroie  # noqa: E402
 from sunao import prompts  # noqa: E402
 from sunao.notice import ask_all, reading_from as build_reading  # noqa: E402
@@ -35,13 +37,20 @@ PRICES = json.loads((ROOT / "eval" / "prices.json").read_text())
 
 
 def notices(split: str) -> list:
+    if split == "real":
+        return real.labels()
     labels = json.loads((DATA / "labels.json").read_text())
     return [n for n in labels if split == "all" or n["split"] == split]
 
 
+def tag(split: str) -> str:
+    """The real notices keep their model outputs in folders of their own (patram-4bit-real, ...)."""
+    return "-real" if split == "real" else ""
+
+
 # ------------------------------------------------------------------ running the systems
 
-def run_patram(mode: str, items: list, plain: bool, sroie_count: int = 0):
+def run_patram(mode: str, items: list, plain: bool, sroie_count: int = 0, tag: str = ""):
     import torch
     import transformers
     from PIL import Image
@@ -50,7 +59,7 @@ def run_patram(mode: str, items: list, plain: bool, sroie_count: int = 0):
     from sunao.weights import MANIFEST, fetch
 
     folder = fetch()
-    out = RAW / f"patram-{mode}"
+    out = RAW / f"patram-{mode}{tag}"
     out.mkdir(parents=True, exist_ok=True)
     reader = Patram(folder, mode)
     for i, notice in enumerate(items, 1):
@@ -81,14 +90,14 @@ def run_patram(mode: str, items: list, plain: bool, sroie_count: int = 0):
     torch.cuda.empty_cache()
 
 
-def run_tesseract(items: list):
+def run_tesseract(items: list, tag: str = ""):
     """Plain OCR, top to bottom: what a general text-reading app gives a blind person today."""
     if not shutil.which("tesseract"):
         print("tesseract is not installed, the plain-OCR comparison is skipped (apt-get install tesseract-ocr tesseract-ocr-hin)")
         return
     langs = subprocess.run(["tesseract", "--list-langs"], capture_output=True, text=True).stdout.split()
     lang = "eng+hin" if "hin" in langs else "eng"
-    out = RAW / "tesseract"
+    out = RAW / f"tesseract{tag}"
     out.mkdir(parents=True, exist_ok=True)
     for notice in items:
         start = time.time()
@@ -129,19 +138,31 @@ def totals(scores: list):
 
 def report(split: str) -> str:
     items = notices(split)
+    t = tag(split)
+    note = []
+    if split == "real":  # score the notices that have saved outputs: a publisher may have taken a file down since
+        listed = len(items)
+        items = [n for n in items if any((RAW / f"patram-{m}{t}" / f"{n['id']}.json").exists() for m in ("fp16", "4bit"))]
+        left_out = json.loads(real.LABELS.read_text())["left_out_before_any_run"]
+        note = [f"Real notices published by their issuers, not drawn by us. {len(items)} of the {listed} listed in "
+                f"data/real/labels.json have saved outputs. {len(left_out)} more were found and left out before any run "
+                f"because what they ask of the reader is a matter of opinion; they are listed in the same file.",
+                "The addressee is not scored where a notice is addressed to a group of people."]
+        if not items:
+            return "\n".join([f"# Sunao evaluation, real set"] + note + ["No saved outputs yet."]) + "\n"
     by_id = {n["id"]: n for n in items}
     out = [f"# Sunao evaluation, {split} set: {len(items)} notices",
            f"{sum(bool(n['unreadable']) for n in items)} of them have a field covered or cut off; "
-           f"looks: " + ", ".join(f"{k} {sum(n['look'] == k for n in items)}" for k in sorted({n['look'] for n in items}))]
+           f"looks: " + ", ".join(f"{k} {sum(n['look'] == k for n in items)}" for k in sorted({n['look'] for n in items}))] + note
     summary = {"split": split, "notices": len(items), "systems": {}}
 
     scored = {}
     for mode in ("fp16", "4bit"):
-        raw = load(f"patram-{mode}", items)
+        raw = load(f"patram-{mode}{t}", items)
         if len(raw) < len(items):
             out.append(f"\n(no saved outputs for Patram 1.5 {mode} on all {len(items)} notices: {len(raw)} found)")
             continue
-        run = json.loads((RAW / f"patram-{mode}" / "_run.json").read_text())
+        run = json.loads((RAW / f"patram-{mode}{t}" / "_run.json").read_text())
         for _, use in VARIANTS:
             scored[(mode, use)] = [score_reading(by_id[i], reading_from(raw[i], use)) for i in by_id]
         scored[(mode, True)] = scored[(mode, FULL)]
@@ -201,11 +222,11 @@ def report(split: str) -> str:
 
     # the page read out top to bottom
     aloud = {}
-    tess = load("tesseract", items)
+    tess = load(f"tesseract{t}", items)
     if len(tess) == len(items):
         aloud["Tesseract OCR read out"] = {i: tess[i]["text"] for i in by_id}
     for mode in ("fp16", "4bit"):
-        raw = load(f"patram-{mode}", items)
+        raw = load(f"patram-{mode}{t}", items)
         if len(raw) == len(items) and all("plain" in r["calls"] for r in raw.values()):
             aloud[f"Patram 1.5 ({mode}) plain OCR read out"] = {i: raw[i]["calls"]["plain"]["text"] for i in by_id}
             break
@@ -252,7 +273,7 @@ def report(split: str) -> str:
             out.append(table(rows, [key, "notices", "right", "warned aloud", "silent error"]) + "\n")
         out.append("## Every silent error\n")
         mode = "fp16" if ("fp16", True) in scored else "4bit"
-        raw = load(f"patram-{mode}", items)
+        raw = load(f"patram-{mode}{t}", items)
         rows = []
         for s in best:
             notice = by_id[s["id"]]
@@ -262,8 +283,12 @@ def report(split: str) -> str:
                     want = "cannot be read (covered or cut off)" if f in notice["unreadable"] else notice["truth"][f]
                     rows.append([s["id"], notice["look"], f, str(reading["fields"].get(f)), str(want)])
         out.append(table(rows, ["notice", "look", "field", "Sunao said", "the page says"]) if rows else "None.")
+        if split == "real":
+            out.append("\n## What Sunao says for each real notice\n")
+            for s in best:
+                out.append(f"- **{s['id']}** ({by_id[s['id']]['source']['publisher']}): {s['speech']}")
 
-    for mode in ("fp16", "4bit"):
+    for mode in (() if split == "real" else ("fp16", "4bit")):
         bench = sroie.score(mode, RAW)
         if bench:
             out.append(f"\n## Public benchmark: SROIE receipts, first {bench['receipts']} of the test split, Patram 1.5 {mode}\n")
@@ -282,16 +307,17 @@ def report(split: str) -> str:
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--run", nargs="+", choices=["4bit", "fp16"], help="run Patram 1.5 on this machine's GPU first")
-    ap.add_argument("--split", default="test", choices=["test", "dev", "all"])
+    ap.add_argument("--split", default="test", choices=["test", "dev", "all", "real"])
     ap.add_argument("--plain", action="store_true", help="with --run: also save Patram's plain reading of each page")
     ap.add_argument("--only", nargs="+", help="with --run: only these notice ids")
     ap.add_argument("--sroie", type=int, default=0, metavar="N", help="with --run: also run the first N SROIE test receipts")
     args = ap.parse_args()
     if args.run:
-        items = [n for n in notices(args.split) if not args.only or n["id"] in args.only]
-        run_tesseract(items)
+        listed = real.fetch() if args.split == "real" else notices(args.split)
+        items = [n for n in listed if not args.only or n["id"] in args.only]
+        run_tesseract(items, tag(args.split))
         for i, mode in enumerate(args.run):
-            run_patram(mode, items, plain=args.plain and i == 0, sroie_count=args.sroie)
+            run_patram(mode, items, plain=args.plain and i == 0, sroie_count=args.sroie, tag=tag(args.split))
     for split in (["dev", "test"] if args.split == "all" else [args.split]):
         print(report(split))
 

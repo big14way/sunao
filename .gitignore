@@ -8,3 +8,4 @@ __pycache__/
 results/kaggle-last-run.log
 uv.lock
 site/
+data/real/pages/

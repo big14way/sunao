@@ -63,3 +63,38 @@ def test_read_aloud_baseline():
     assert s["complete"] and s["heard"] == {"date": True, "amount": True}
     assert s["instruction_seconds"] > 8 and s["leaks"] == ["4470 2281 9035"]
     assert not score_read_aloud(NOTICE, "Doab Power Net amount payable 2,215.00")["complete"]
+
+
+def test_real_notice_labels_and_options():
+    """The real notices use the same label shape, plus "skip" and "alt"."""
+    import json
+    from pathlib import Path
+
+    from sunao.score import FIELDS, RIGHT, SILENT, WARNED, outcome
+
+    data = json.loads((Path(__file__).resolve().parent.parent / "data" / "real" / "labels.json").read_text())
+    notices = {n["id"]: n for n in data["notices"]}
+    assert len(notices) == 11 and len(data["left_out_before_any_run"]) == 4
+    for n in notices.values():
+        assert set(n["truth"]) == {"sender", "aliases", "addressee", "action", "date", "time", "place", "amount"}
+        assert len(n["source"]["sha256"]) == 64 and n["source"]["url"].startswith("https://")
+        assert set(n.get("skip", {})) <= set(FIELDS) and set(n.get("alt", {})) <= set(FIELDS)
+
+    def reading(**fields):
+        base = {"sender": None, "addressee": None, "action": None, "date": None, "time": None, "place": None, "amount": None}
+        return {"fields": {**base, **fields}, "unsure": {}}
+
+    card = notices["real-01-card-statement"]  # total due or minimum due, nothing else
+    assert outcome("amount", card, reading(amount=13926.0)) == RIGHT
+    assert outcome("amount", card, reading(amount=5446.3)) == RIGHT
+    assert outcome("amount", card, reading(amount=748000.0)) == SILENT
+    bank = notices["real-04-bank-kyc-notice"]  # a group notice with no printed last date
+    assert outcome("addressee", bank, reading(addressee="Account holders")) is None
+    assert outcome("action", bank, reading(action="go")) == RIGHT
+    assert outcome("action", bank, reading(action="pay")) == SILENT
+    assert outcome("date", bank, reading(date="2026-11-08")) == SILENT  # worked out, not printed
+    assert outcome("date", bank, reading(date=None)) == RIGHT
+    bill = notices["real-02-electricity-bill-kannada"]  # the name is painted over
+    assert outcome("addressee", bill, reading(addressee="UNREADABLE")) == RIGHT
+    assert outcome("sender", bill, reading(sender="BESCOM")) == RIGHT
+    assert outcome("amount", bill, reading(amount="UNREADABLE")) == WARNED

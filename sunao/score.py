@@ -41,13 +41,24 @@ def value_matches(field: str, truth: dict, got) -> bool:
 
 
 def outcome(field: str, notice: dict, reading: dict):
-    """right / warned / silent error, or None when the field is not scored for this notice."""
+    """right / warned / silent error, or None when the field is not scored for this notice.
+
+    Two things a notice's label may add (used by the real notices, each with its reason):
+    "skip": {field: why} leaves a field out, and "alt": {field: [values]} lists other answers that
+    are also right.
+    """
     truth = notice["truth"]
     want = truth[field]
     got = reading["fields"].get(field)
     flagged = got == UNREADABLE or field in reading.get("unsure", {})
+    if field in notice.get("skip", {}):
+        return None
     if field == "place" and want is None:
         return None  # many notices name places the person need not go to; scored only where one is required
+    if not flagged and got is not None and field not in notice["unreadable"]:
+        for other in notice.get("alt", {}).get(field, []):
+            if value_matches(field, {**truth, field: other}, got):
+                return RIGHT
     if want is None:  # nothing to say
         if flagged:
             return WARNED
