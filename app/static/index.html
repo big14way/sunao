@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunao</title>
+<style>
+  :root { --bg: #0c1220; --panel: #151d30; --ink: #f6f4ee; --dim: #b9c0cf; --go: #ffd23f; --go-ink: #1a1400; --warn: #ff9d7a; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font: 20px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 20px 18px 60px; }
+  header { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; }
+  h1 { font-size: 34px; margin: 0; letter-spacing: .5px; }
+  header p { margin: 0; color: var(--dim); font-size: 17px; }
+  button, .big { font: inherit; border: 0; border-radius: 18px; cursor: pointer; }
+  .big { display: flex; align-items: center; justify-content: center; text-align: center; width: 100%; min-height: 34vh;
+         background: var(--go); color: var(--go-ink); font-size: 34px; font-weight: 800; padding: 24px; line-height: 1.2; }
+  .big:focus-within, button:focus-visible, a:focus-visible, input:focus-visible { outline: 5px solid #fff; outline-offset: 4px; }
+  input[type=file] { position: absolute; width: 1px; height: 1px; opacity: 0; }
+  #out { margin-top: 20px; background: var(--panel); border-radius: 18px; padding: 22px; min-height: 96px; }
+  #instruction { font-size: 30px; font-weight: 700; line-height: 1.3; margin: 0; }
+  #context { color: var(--dim); margin: 14px 0 0; }
+  #more { margin: 16px 0 0; white-space: pre-wrap; }
+  .warn { color: var(--warn); }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+  .row button { background: #26324d; color: var(--ink); padding: 18px 12px; font-size: 21px; font-weight: 650; }
+  .row button:disabled { opacity: .45; }
+  form { display: flex; gap: 10px; margin-top: 14px; }
+  form input { flex: 1; font: inherit; padding: 16px; border-radius: 14px; border: 2px solid #3a4868; background: #0f1627; color: var(--ink); min-width: 0; }
+  form button { background: var(--go); color: var(--go-ink); padding: 0 22px; font-weight: 800; }
+  details { margin-top: 26px; color: var(--dim); }
+  summary { cursor: pointer; padding: 8px 0; }
+  #samples { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 10px; margin-top: 10px; }
+  #samples button { background: #fff; padding: 0; border-radius: 8px; overflow: hidden; height: 140px; }
+  #samples img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+  #photo { display: none; max-width: 100%; border-radius: 12px; margin-top: 16px; }
+  footer { margin-top: 28px; color: var(--dim); font-size: 15px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Sunao</h1>
+    <p>Hear what a printed notice wants from you.</p>
+  </header>
+
+  <label class="big" id="take">
+    <input type="file" id="file" accept="image/*" capture="environment" aria-label="Take a photo of a notice">
+    <span id="takeText">Take a photo of a notice</span>
+  </label>
+
+  <section id="out" aria-live="assertive" aria-atomic="true" tabindex="-1">
+    <p id="instruction">Hold the phone about two hand-lengths above the page, then press the big button.</p>
+    <p id="context"></p>
+    <p id="more"></p>
+  </section>
+
+  <div class="row" id="actions" hidden>
+    <button id="again" type="button">Hear it again</button>
+    <button id="all" type="button">Read all of it</button>
+  </div>
+  <form id="askForm" hidden>
+    <input id="question" type="text" autocomplete="off" aria-label="Ask a question about this notice" placeholder="Ask about this notice">
+    <button id="mic" type="button" hidden aria-label="Ask by voice">Speak</button>
+    <button type="submit">Ask</button>
+  </form>
+
+  <img id="photo" alt="The photo you took">
+
+  <details id="sampleBox" hidden>
+    <summary>Try a sample notice (for sighted visitors)</summary>
+    <div id="samples"></div>
+  </details>
+
+  <footer id="foot"></footer>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const state = { page: null, lastSpoken: "", busy: false, tick: null };
+
+// ---- speech -------------------------------------------------------------
+function voice() {
+  const voices = speechSynthesis.getVoices();
+  return voices.find(v => v.lang === "en-IN") || voices.find(v => v.lang.startsWith("en")) || null;
+}
+function say(text, remember = true) {
+  if (!("speechSynthesis" in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  const v = voice();
+  if (v) u.voice = v;
+  u.lang = v ? v.lang : "en-IN";
+  u.rate = 0.95;
+  speechSynthesis.speak(u);
+  if (remember) state.lastSpoken = text;
+}
+function beep(freq, ms) {
+  try {
+    const ctx = beep.ctx || (beep.ctx = new (window.AudioContext || window.webkitAudioContext)());
+    const o = ctx.createOscillator(), g = ctx.createGain();
+    o.frequency.value = freq; g.gain.value = 0.08;
+    o.connect(g); g.connect(ctx.destination); o.start(); o.stop(ctx.currentTime + ms / 1000);
+  } catch (e) {}
+}
+
+// ---- showing ------------------------------------------------------------
+function show(instruction, context = "", more = "", warn = false) {
+  $("instruction").textContent = instruction;
+  $("instruction").className = warn ? "warn" : "";
+  $("context").textContent = context;
+  $("more").textContent = more;
+}
+function busy(on, label) {
+  state.busy = on;
+  $("takeText").textContent = on ? label : (state.page ? "Take a photo of another notice" : "Take a photo of a notice");
+  for (const id of ["again", "all"]) $(id).disabled = on;
+  clearInterval(state.tick);
+  if (on) state.tick = setInterval(() => beep(520, 70), 2500);
+}
+async function post(url, body) {
+  const res = await fetch(url, { method: "POST", body });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.detail || "Something went wrong. Please try again.");
+  return data;
+}
+function fail(err) {
+  const text = err.message.startsWith("Failed to fetch") ? "I could not reach the reader. Check the connection and try again." : err.message;
+  show(text, "", "", true); say(text, false); beep(220, 300);
+}
+
+// ---- reading a notice ---------------------------------------------------
+async function readPhoto(blob, name = "notice.jpg") {
+  if (state.busy) return;
+  busy(true, "Reading the notice");
+  say("Reading the notice. This takes about half a minute.", false);
+  show("Reading the notice…");
+  $("photo").src = URL.createObjectURL(blob); $("photo").style.display = "block";
+  try {
+    const body = new FormData(); body.append("photo", blob, name);
+    const r = await post("/read", body);
+    state.page = r.page;
+    show(r.instruction, r.context);
+    $("actions").hidden = false; $("askForm").hidden = false;
+    beep(880, 120);
+    say(r.instruction + " " + r.context);
+    $("out").focus();
+  } catch (err) { fail(err); }
+  busy(false);
+}
+$("file").addEventListener("change", e => {
+  const f = e.target.files[0];
+  if (f) readPhoto(f, f.name);
+  e.target.value = "";
+});
+$("take").addEventListener("click", () => say(" ", false));  // lets phones speak later without another tap
+
+$("again").addEventListener("click", () => state.lastSpoken && say(state.lastSpoken));
+
+$("all").addEventListener("click", async () => {
+  if (state.busy || !state.page) return;
+  busy(true, "Reading all of it");
+  say("Reading the whole page. This takes up to a minute.", false);
+  try {
+    const body = new FormData(); body.append("page", state.page);
+    const r = await post("/read_all", body);
+    $("more").textContent = r.text; beep(880, 120); say(r.text);
+  } catch (err) { fail(err); }
+  busy(false);
+});
+
+$("askForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const q = $("question").value.trim();
+  if (!q || state.busy || !state.page) return;
+  busy(true, "Looking for the answer");
+  say("Looking.", false);
+  try {
+    const body = new FormData(); body.append("page", state.page); body.append("question", q);
+    const r = await post("/ask", body);
+    $("more").textContent = "You asked: " + q + "\n" + r.answer; beep(880, 120); say(r.answer);
+    $("question").value = "";
+  } catch (err) { fail(err); }
+  busy(false);
+});
+
+const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+if (Recognition) {
+  $("mic").hidden = false;
+  $("mic").addEventListener("click", () => {
+    speechSynthesis.cancel();
+    const rec = new Recognition();
+    rec.lang = "en-IN"; rec.maxAlternatives = 1;
+    rec.onresult = ev => { $("question").value = ev.results[0][0].transcript; $("askForm").requestSubmit(); };
+    rec.onerror = () => say("I did not catch that.", false);
+    beep(660, 100); rec.start();
+  });
+}
+
+// ---- samples and status -------------------------------------------------
+(async () => {
+  try {
+    const health = await (await fetch("/health")).json();
+    $("foot").textContent = "Reading is done by " + health.model + " (" + health.mode + ") on our own GPU." +
+      (health.recorded ? " This copy has no GPU: it replays the saved answers for the sample notices only." : "");
+    const list = await (await fetch("/samples")).json();
+    $("sampleBox").hidden = false;
+    for (const s of list) {
+      const b = document.createElement("button");
+      b.type = "button"; b.setAttribute("aria-label", "Sample: " + s.type + ", " + s.look);
+      b.innerHTML = '<img loading="lazy" alt="" src="' + s.file + '">';
+      b.addEventListener("click", async () => readPhoto(await (await fetch(s.file)).blob(), s.id + ".jpg"));
+      $("samples").appendChild(b);
+    }
+  } catch (e) { $("foot").textContent = "The reader is not running."; }
+})();
+if ("speechSynthesis" in window) speechSynthesis.getVoices();
+</script>
+</body>
+</html>
