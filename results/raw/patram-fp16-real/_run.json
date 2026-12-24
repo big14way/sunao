@@ -2,18 +2,19 @@
  "mode": "fp16",
  "model": "bharatgenai/Patram1.5-7B",
  "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
- "load_seconds": 24.0,
+ "load_seconds": 26.2,
  "gpus": [
   "Tesla T4",
   "Tesla T4"
  ],
  "gpus_used": 2,
  "peak_gb": [
-  8.64,
+  8.57,
   9.66
  ],
  "torch": "2.11.0+cu130",
  "transformers": "4.57.6",
  "python": "3.13.16",
- "finished": "2026-12-24 17:05:32 UTC"
+ "finished": "2026-12-24 17:42:03 UTC",
+ "earlier": "2026-12-24 17:05:32 UTC"
 }

@@ -5,9 +5,9 @@
   "patram-fp16": {
    "all_fields": {
     "n": 59,
-    "right": 53,
-    "warned": 1,
-    "silent": 5
+    "right": 51,
+    "warned": 5,
+    "silent": 3
    },
    "main_reading_only": {
     "n": 59,
@@ -15,16 +15,25 @@
     "warned": 0,
     "silent": 5
    },
+   "version": 2,
+   "version_1": {
+    "n": 59,
+    "right": 53,
+    "warned": 1,
+    "silent": 5
+   },
+   "covered_fields": 1,
+   "covered_fields_said": 1,
    "per_field": {
     "action": {
-     "right": 11,
-     "warned": 0,
+     "right": 10,
+     "warned": 1,
      "silent error": 0
     },
     "date": {
-     "right": 8,
-     "warned": 0,
-     "silent error": 3
+     "right": 7,
+     "warned": 3,
+     "silent error": 1
     },
     "amount": {
      "right": 10,
@@ -54,13 +63,13 @@
    },
    "private_spoken": 0,
    "private_printed": 5,
-   "seconds_per_page": 26.78,
-   "pages_per_minute": 2.24,
-   "usd_per_1000_pages": 5.207,
+   "seconds_per_page": 34.92,
+   "pages_per_minute": 1.72,
+   "usd_per_1000_pages": 6.789,
    "gpus_used": 2,
    "gpu": "Tesla T4",
    "peak_gb": [
-    8.64,
+    8.57,
     9.66
    ],
    "instruction_seconds_median": 3.8
@@ -68,9 +77,9 @@
   "patram-4bit": {
    "all_fields": {
     "n": 59,
-    "right": 53,
-    "warned": 2,
-    "silent": 4
+    "right": 51,
+    "warned": 6,
+    "silent": 2
    },
    "main_reading_only": {
     "n": 59,
@@ -78,16 +87,25 @@
     "warned": 1,
     "silent": 4
    },
+   "version": 2,
+   "version_1": {
+    "n": 59,
+    "right": 53,
+    "warned": 2,
+    "silent": 4
+   },
+   "covered_fields": 1,
+   "covered_fields_said": 1,
    "per_field": {
     "action": {
-     "right": 11,
-     "warned": 0,
+     "right": 10,
+     "warned": 1,
      "silent error": 0
     },
     "date": {
-     "right": 8,
-     "warned": 0,
-     "silent error": 3
+     "right": 7,
+     "warned": 3,
+     "silent error": 1
     },
     "amount": {
      "right": 10,
@@ -117,13 +135,13 @@
    },
    "private_spoken": 0,
    "private_printed": 5,
-   "seconds_per_page": 25.17,
-   "pages_per_minute": 2.38,
-   "usd_per_1000_pages": 2.447,
+   "seconds_per_page": 33.96,
+   "pages_per_minute": 1.77,
+   "usd_per_1000_pages": 3.302,
    "gpus_used": 1,
    "gpu": "Tesla T4",
    "peak_gb": [
-    8.14,
+    8.03,
     0.01
    ],
    "instruction_seconds_median": 3.8

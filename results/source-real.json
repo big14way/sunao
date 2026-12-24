@@ -1,4 +1,8 @@
 {
  "repository": "https://github.com/big14way/sunao",
- "commit": "3115ff2f23485e368b33d860dd616a91947e7404"
+ "commit": "af947468d2821bf0fb172adc126ae6a0b72ed36f",
+ "earlier": {
+  "repository": "https://github.com/big14way/sunao",
+  "commit": "3115ff2f23485e368b33d860dd616a91947e7404"
+ }
 }

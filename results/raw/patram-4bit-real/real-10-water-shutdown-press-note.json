@@ -19,6 +19,18 @@
    "seconds": 5.1,
    "prompt_tokens": 2970,
    "new_tokens": 12
+  },
+  "kind": {
+   "text": "INFORMATION",
+   "seconds": 4.48,
+   "prompt_tokens": 2989,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "18-09-2024",
+   "seconds": 4.63,
+   "prompt_tokens": 2913,
+   "new_tokens": 7
   }
  }
 }

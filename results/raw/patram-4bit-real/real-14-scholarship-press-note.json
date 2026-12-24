@@ -19,6 +19,18 @@
    "seconds": 5.07,
    "prompt_tokens": 2970,
    "new_tokens": 12
+  },
+  "kind": {
+   "text": "INFORMATION",
+   "seconds": 4.34,
+   "prompt_tokens": 2989,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "\"May 14, 2026\"",
+   "seconds": 4.82,
+   "prompt_tokens": 2913,
+   "new_tokens": 10
   }
  }
 }
