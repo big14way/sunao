@@ -6,7 +6,13 @@ Built for the Patram Innovision Hackathon by BharatGen, Track 4 (Built for Bhara
 
 - **Try it without a GPU:** https://sunaohq.vercel.app replays Patram 1.5's saved answers for the sample notices, with speech in English and Hindi.
 - **Try a photo of your own on a free GPU:** open [`notebooks/sunao_colab.ipynb`](https://colab.research.google.com/github/big14way/sunao/blob/main/notebooks/sunao_colab.ipynb) in Colab, choose the T4 runtime and run the one cell. The first run takes about 12 minutes to download and load Patram 1.5.
-- **Write-up, two pages:** [`docs/WRITEUP.md`](docs/WRITEUP.md)
+- **Write-up, two pages:** [`docs/WRITEUP.pdf`](docs/WRITEUP.pdf) ([text](docs/WRITEUP.md))
+
+## The problem
+
+A blind person in India who gets an electricity bill, a bank letter or an admit card on paper can ask someone to read it, or point a text-reading app at it. The app reads the page from the top: the letterhead, the reference numbers, the address, every row of the table. On our test notices the listener sits through a median of 37 to 40 seconds of that before the due date and the amount have both been spoken, and hears the consumer number, the account number and the phone number on the way. Nothing tells them when a stain or the edge of the photo has hidden the one value that matters.
+
+Patram 1.5 can already read all of these pages: read out as plain text, the printed date and amount were both in its output on 30 of 30 notices. What the listener lacks is the order, the leaving out and the warning. Sunao gets those from the same model, by asking it for the fields of an instruction in place of the text of a page.
 
 ## What it does
 
@@ -21,7 +27,7 @@ A person takes a photo of a notice: an electricity bill, a bank letter, an admit
 
 The listener can then ask a question about the page, or have all of it read in order with the numbers left out.
 
-## For judges
+## For judges: where each requirement and criterion is met
 
 | Track 4 asks for | Where it is |
 |---|---|
@@ -32,7 +38,31 @@ The listener can then ask a question about the page, or have all of it read in o
 | Speed and cost on a named GPU, and what quantisation changes | "Speed and cost" below; 4-bit against full weights, field by field, in each report |
 | One script that reruns the evaluation | `eval/run_eval.py` ("Run the evaluation again" below) |
 | Synthetic or public data only | the 84 notices in `data/notices/` are drawn by `notices/build.py` with invented senders and people; the real notices and the receipts are downloaded from their publishers when the evaluation runs and are not stored here |
-| A write-up of two pages | [`docs/WRITEUP.md`](docs/WRITEUP.md) |
+| A write-up of two pages | [`docs/WRITEUP.pdf`](docs/WRITEUP.pdf) |
+
+| Judging criterion | Where to look for a minute |
+|---|---|
+| Evaluation quality (25) | "Results": two versions, each fixed in a commit before its test pages were read; two baselines; every failure listed |
+| Results (25) | the tables under "Results"; `python eval/run_eval.py --split test2` reprints them from the saved answers |
+| Use of Patram 1.5 (20) | "What Patram 1.5 does here" |
+| Problem and impact (15) | "The problem" and "Speed and cost" |
+| Demo and documentation (15) | "Try it", the live replay, the Colab notebook, the write-up |
+
+## Try it
+
+1. Open https://sunaohq.vercel.app. Under "Sample notices", click the first picture, an electricity bill. You should see and hear: "You have to pay 1,840 rupees by 5 January 2027. This is an electricity bill for December 2026 from Sabarmati Urban Power Ltd. It is addressed to Sunita Devi." This page needs no GPU and no account; it replays what Patram 1.5 answered for these pages during the evaluation.
+2. Click the fourth picture, an electricity bill with a brown stain over its due date. You should hear "You have to pay 2,215 rupees. I could not read the date. That part of the page is covered, unclear or outside the photo."
+3. Press "हिंदी में सुनें" to hear the same message in Hindi.
+4. For a photo of your own, with the model running: open the [Colab notebook](https://colab.research.google.com/github/big14way/sunao/blob/main/notebooks/sunao_colab.ipynb), choose the T4 runtime, run the one cell, and use the yellow button in the app that opens under it. A page takes about half a minute.
+
+The same replay runs on a laptop:
+
+```
+pip install pillow fastapi uvicorn python-multipart
+python app/server.py --recorded
+```
+
+Then open http://127.0.0.1:8000.
 
 ## How a page is read
 
@@ -45,6 +75,20 @@ Patram 1.5 is asked five questions about each photo. Fixed rules then decide wha
 5. **Date of issue:** if the date to act on is not later than the day the page was written, the letter's own date was read by mistake, and Sunao says it could not read the date.
 
 Questions 1 to 3 are version 1. Questions 4 and 5 were added as version 2 after the first test.
+
+## What Patram 1.5 does here
+
+Patram 1.5 is the only model in Sunao. Everything spoken comes from its answers; our code only compares them and fills fixed sentences.
+
+| Patram 1.5 feature | What it drives in Sunao |
+|---|---|
+| Key-value extraction to JSON from the page image, no separate OCR step | the main reading: sender, action, date, time, place, amount, in one call |
+| Abstention | the prompt tells it to answer "UNREADABLE" for a value it cannot see, and it does; when it answers the date-of-issue question with its own `<illegible>` mark, Sunao takes that as a sign that a date on the page is covered |
+| Reading the layout and condition of a page | the page-condition question: the printed labels of covered values, and which edge is outside the photo |
+| English and mixed Hindi-English pages | bilingual bills and letters are read as they are; the spoken message is built in English or Hindi from fixed sentences |
+| Open weights, 4-bit | one free T4 runs it with 8.1 GB of memory: the Colab notebook and the cost figures use this |
+
+Without Patram's abstention there would be no "I could not read the date": a text-only OCR step gives no sign that a value is missing.
 
 ## Results
 
@@ -118,15 +162,31 @@ python eval/run_eval.py --run fp16 4bit --split all --plain --sroie 150
 
 The weights are fetched from the public release and every file is checked against the official file list (`sunao/official_files.json`). Model answers are saved under `results/raw/` exactly as written, and scoring starts from those files.
 
-## Run the app
+## Run the app with the model
+
+On a machine with a 16 GB GPU:
 
 ```
-pip install pillow fastapi uvicorn python-multipart
-python app/server.py --recorded            # no GPU: replays the saved answers for the sample notices
-python app/server.py --mode 4bit           # with a 16 GB GPU and the packages above: reads any photo
+pip install torch transformers==4.57.6 accelerate einops bitsandbytes huggingface_hub pillow fastapi uvicorn python-multipart
+python app/server.py --mode 4bit
 ```
 
-Then open http://127.0.0.1:8000.
+Then open http://127.0.0.1:8000. `kaggle/serve_on_kaggle.py` and the Colab notebook do the same on a free GPU.
+
+## What is done and not done
+
+| Claim | Where it ran | Proof |
+|---|---|---|
+| Patram 1.5, self-hosted, reads the pages | free Kaggle T4 x 2 sessions, 24 December 2026 | `results/raw/patram-*/_run.json` (model revision, GPUs, memory), `results/source.json` (commit of each run) |
+| Two versions, each tested on pages it had not seen | 36 + 36 synthetic notices, 11 real notices | the three reports in `results/`, and the commit order `278c31c`, `f6a0c50`, `af94746` |
+| Reading a photo of your own | free Colab T4, 4-bit weights | the notebook; one sample was read live this way on 24 December 2026 |
+
+Not done:
+
+- No blind or low-vision person has used Sunao yet. The spoken order and wording are our own design and have not been tried by the people they are for.
+- The app has no always-on GPU behind it. The public page replays saved answers; a photo of your own needs the Colab notebook or a GPU of your own.
+- Pages in languages other than English and Hindi were not tested, and one real bill whose sender is printed only in Kannada was read wrongly.
+- Follow-up questions and "read all of it" work in the app but were not part of the evaluation.
 
 ## What is in the repository
 
@@ -141,7 +201,7 @@ Then open http://127.0.0.1:8000.
 | `results/` | Patram's answers for every page (`raw/`) and the reports made from them |
 | `kaggle/`, `notebooks/` | scripts that run the evaluation and the app on free Kaggle and Colab GPUs |
 | `docs/WRITEUP.md` | the write-up |
-| `tests/` | unit tests (`pytest`) |
+| `tests/` | unit tests: `pip install pytest httpx pillow fastapi python-multipart`, then `pytest` |
 
 ## Licence
 
