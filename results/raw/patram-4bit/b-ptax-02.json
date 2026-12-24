@@ -1,0 +1,36 @@
+{
+ "id": "b-ptax-02",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Haripur Khurd Nagar Panchayat\",\n  \"about\": \"Notice to file self-assessment return of property tax\",\n  \"addressee\": \"Satish Verma\",\n  \"action\": \"submit\",\n  \"date\": \"2027-02-15\",\n  \"time\": null,\n  \"place\": \"Tax Branch counter, Panchayat Bhawan\",\n  \"amount\": null\n}",
+   "seconds": 9.75,
+   "prompt_tokens": 2785,
+   "new_tokens": 93
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Haripur Khurd Nagar Panchayat\",\n  \"about\": \"Notice to file self-assessment return of property tax\",\n  \"addressee\": \"Satish Verma\",\n  \"action\": \"submit\",\n  \"date\": \"2027-02-15\",\n  \"time\": null,\n  \"place\": \"Tax Branch counter, Panchayat Bhawan\",\n  \"amount\": null\n}",
+   "seconds": 9.78,
+   "prompt_tokens": 2785,
+   "new_tokens": 93
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.39,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "DOCUMENTS",
+   "seconds": 3.81,
+   "prompt_tokens": 2602,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "22.12.2026",
+   "seconds": 3.87,
+   "prompt_tokens": 2526,
+   "new_tokens": 7
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "b-dv-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Zila Panchayat Kanakpet\",\n  \"about\": \"Call letter for document verification\",\n  \"addressee\": \"Farida Khatun\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-19\",\n  \"time\": \"10:30\",\n  \"place\": \"Meeting Hall, First Floor, Zila Panchayat Office, Collectorate Campus\",\n  \"amount\": 0\n}\n```",
+   "seconds": 12.34,
+   "prompt_tokens": 3172,
+   "new_tokens": 104
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Zila Panchayat Kanakpet\",\n  \"about\": \"Call letter for document verification\",\n  \"addressee\": \"Farida Khatun\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-19\",\n  \"time\": \"10:30\",\n  \"place\": \"Meeting Hall, First Floor, Zila Panchayat Office, Collectorate Campus\",\n  \"amount\": 0\n}\n```",
+   "seconds": 12.31,
+   "prompt_tokens": 3172,
+   "new_tokens": 104
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.54,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "DOCUMENTS",
+   "seconds": 3.82,
+   "prompt_tokens": 2989,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "23 December 2026",
+   "seconds": 3.99,
+   "prompt_tokens": 2913,
+   "new_tokens": 6
+  },
+  "plain": {
+   "text": "Zila Panchayat Kanakpet\n\nEstablishment Section\nCollectorate Campus, Kanakpet 515 801\n\n<b>Subject: Call letter for document verification - Data Entry Operator (contract)</b>\n\nNo. ZPK/EST/DV/2026/0441\n\nDate: 23 December 2026\n\nTo,\nFarida Khatun\nFlat 6, Noor Manzil, Station Road\nKanakpet 515 801\n\nDear Candidate,\n\nWith reference to your application no. ZPK/DEO/2026/1187 and the skill test held on 6 December 2026, you have been provisionally shortlisted for the post of Data Entry Operator on contract (consolidated pay ₹ 18,500 per month).\n\nYou are asked to appear in person for verification of documents on 19 January 2027 at 10:30 AM in the Meeting Hall, First Floor, Zila Panchayat Office, Collectorate Campus.\n\n1. Original certificates of age, education and caste (if claimed), with one set of self-attested copies\n2. Two passport-size photographs\n3. Receipt of the application fee of ₹ 500 paid online on 12/11/2026\n4. This call letter\n\nNo travelling allowance will be paid. A candidate who does not appear on the date fixed loses the claim to the post, and the next candidate on the merit list will be called on 27 January 2027.\n\nYours faithfully,\nChief Executive Officer\nZila Panchayat Kanakpet\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 30.95,
+   "prompt_tokens": 2839,
+   "new_tokens": 343
+  }
+ }
+}

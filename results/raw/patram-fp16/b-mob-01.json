@@ -1,0 +1,42 @@
+{
+ "id": "b-mob-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Vaayu Telecom Ltd\",\n  \"about\": \"Postpaid bill / tax invoice\",\n  \"addressee\": \"Deepa Nair\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-02\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 9.35,
+   "prompt_tokens": 2785,
+   "new_tokens": 78
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Vaayu Telecom Ltd\",\n  \"about\": \"Postpaid bill / tax invoice\",\n  \"addressee\": \"Deepa Nair\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-02\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 9.32,
+   "prompt_tokens": 2785,
+   "new_tokens": 78
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [\"Amount payable\"],\n  \"cut_off\": \"none\"\n}",
+   "seconds": 4.55,
+   "prompt_tokens": 2583,
+   "new_tokens": 19
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.22,
+   "prompt_tokens": 2602,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "09-Dec-2026",
+   "seconds": 3.36,
+   "prompt_tokens": 2526,
+   "new_tokens": 6
+  },
+  "plain": {
+   "text": "<img alt=\"Vaayu Telecom Ltd logo\"/>\n\nVaayu Telecom Ltd\n\nPostpaid Services · Customer care 1800 555 0123 (toll-free)\n\nPOSTPAID BILL / TAX INVOICE\n\nBill period: 08-Nov-2026 to 07-Dec-2026\n\nMobile No.: 55418 20937\n\nRelationship No.: 1.2299104\n\nBill No.: VT/PP/2612/88140217\n\nBill date: 09-Dec-2026\n\nPlan: Vaayu Family 599 (2 connections)\n\nCredit limit: ₹ 3,000\n\nTo,\nDeepa Nair\nFlat 9, Lakshmi Niwas, 4th Main Road\nKanakpet 515 801\n\n<table><tr><th>Account summary</th><th>Amount (₹)</th></tr><tr><td>Previous bill (07-Nov-2026)</td><td>707.82</td></tr><tr><td>Payment received 16-Nov-2026, thank you</td><td>-707.82</td></tr><tr><td>Monthly rental (Family 599)</td><td>599.00</td></tr><tr><td>Add-on connection 55418 20941</td><td>149.00</td></tr><tr><td>International roaming pack (7 days)</td><td>1,299.00</td></tr><tr><td>Late payment fee</td><td>0.00</td></tr></table>\n\nTaxes and one-time charges for this period are itemised on page 2 of this bill.\n\nAmount payable: [REDACTED]\n\nPay by: 02 Jan 2027\n\nIf paid after the due date a late fee of ₹ 100 plus GST is added. Outgoing calls are barred if the bill is still unpaid 10 days after the due date.\n\nPay on the Vaayu app, by UPI, net banking or at any Vaayu store. Auto-pay is not active on this account.\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 38.11,
+   "prompt_tokens": 2452,
+   "new_tokens": 453
+  }
+ }
+}

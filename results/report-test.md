@@ -1,7 +1,22 @@
 # Sunao evaluation, test set: 36 notices
 7 of them have a field covered or cut off; looks: dim 6, lowres 5, photo 7, photocopy 6, scan 10, tilted 2
 
-## Sunao on Patram 1.5, full weights (float16)
+## Sunao version 2 on Patram 1.5, full weights (float16)
+
+field       notices  right          warned aloud  silent error
+----------  -------  -------------  ------------  ------------
+action      36       92% (33/36)    6% (2/36)     3% (1/36)   
+date        36       89% (32/36)    11% (4/36)    0% (0/36)   
+amount      36       94% (34/36)    0% (0/36)     6% (2/36)   
+time        36       94% (34/36)    0% (0/36)     6% (2/36)   
+place       16       88% (14/16)    0% (0/16)     12% (2/16)  
+sender      36       100% (36/36)   0% (0/36)     0% (0/36)   
+addressee   36       100% (36/36)   0% (0/36)     0% (0/36)   
+all fields  232      94% (219/232)  3% (6/232)    3% (7/232)  
+
+Version 2 was written after these pages had been seen, so the table above is not a test of it. This set tested version 1, below; version 2 is tested on the test2 set.
+
+### Version 1 on the same pages, full weights (float16)
 
 field       notices  right          warned aloud  silent error
 ----------  -------  -------------  ------------  ------------
@@ -16,20 +31,39 @@ all fields  232      91% (210/232)  1% (3/232)    8% (19/232)
 
 What each check adds (all fields):
 
-what is asked of Patram    right          warned aloud  silent error  seconds a page
--------------------------  -------------  ------------  ------------  --------------
-main reading only          90% (208/232)  0% (0/232)    10% (24/232)  10.6          
-+ page-condition question  91% (210/232)  0% (0/232)    9% (22/232)   15.1          
-+ second reading           90% (208/232)  1% (3/232)    9% (21/232)   21.6          
-all three (Sunao)          91% (210/232)  1% (3/232)    8% (19/232)   26.0          
+what is asked of Patram               right          warned aloud  silent error  seconds a page
+------------------------------------  -------------  ------------  ------------  --------------
+main reading only                     90% (208/232)  0% (0/232)    10% (24/232)  10.6          
++ page-condition question             91% (210/232)  0% (0/232)    9% (22/232)   15.1          
++ second reading                      90% (208/232)  1% (3/232)    9% (21/232)   21.6          
+version 1: all three                  91% (210/232)  1% (3/232)    8% (19/232)   26.0          
+version 1 + kind-of-paper question    94% (217/232)  2% (5/232)    4% (10/232)   29.3          
+version 1 + issue-date question       93% (216/232)  2% (4/232)    5% (12/232)   29.3          
+version 2 without the second reading  94% (219/232)  2% (4/232)    4% (9/232)    21.6          
+version 2: all five                   94% (219/232)  3% (6/232)    3% (7/232)    32.5          
 
-Covered or cut-off fields where Sunao said it could not read them: 78% (7/9).
+Covered or cut-off fields where Sunao said it could not read them: 100% (9/9).
 Private details spoken: 0 of 115 printed on the pages.
-Seconds of speech until the instruction has been heard (median, at 160 words a minute): 6.4; whole message: 13.8.
+Seconds of speech until the instruction has been heard (median, at 160 words a minute): 7.7; whole message: 15.4.
 
-Speed on 2 x Tesla T4 (fp16): 26.0 s a page with all three questions (2.3 pages a minute), 10.6 s for the main reading alone; slowest page 30.3 s; peak GPU memory [8.64, 9.66] GB; $5.07 (Rs 481) per 1,000 pages at $0.70 an hour.
+Speed on 2 x Tesla T4 (fp16): 32.5 s a page with all 5 questions (1.8 pages a minute), 10.6 s for the main reading alone; slowest page 38.0 s; peak GPU memory [8.64, 9.66] GB; $6.33 (Rs 601) per 1,000 pages at $0.70 an hour.
 
-## Sunao on Patram 1.5, 4-bit weights
+## Sunao version 2 on Patram 1.5, 4-bit weights
+
+field       notices  right          warned aloud  silent error
+----------  -------  -------------  ------------  ------------
+action      36       89% (32/36)    11% (4/36)    0% (0/36)   
+date        36       86% (31/36)    11% (4/36)    3% (1/36)   
+amount      36       94% (34/36)    0% (0/36)     6% (2/36)   
+time        36       89% (32/36)    3% (1/36)     8% (3/36)   
+place       16       81% (13/16)    0% (0/16)     19% (3/16)  
+sender      36       100% (36/36)   0% (0/36)     0% (0/36)   
+addressee   36       100% (36/36)   0% (0/36)     0% (0/36)   
+all fields  232      92% (214/232)  4% (9/232)    4% (9/232)  
+
+Version 2 was written after these pages had been seen, so the table above is not a test of it. This set tested version 1, below; version 2 is tested on the test2 set.
+
+### Version 1 on the same pages, 4-bit weights
 
 field       notices  right          warned aloud  silent error
 ----------  -------  -------------  ------------  ------------
@@ -44,31 +78,35 @@ all fields  232      88% (205/232)  1% (3/232)    10% (24/232)
 
 What each check adds (all fields):
 
-what is asked of Patram    right          warned aloud  silent error  seconds a page
--------------------------  -------------  ------------  ------------  --------------
-main reading only          88% (204/232)  0% (0/232)    12% (28/232)  8.8           
-+ page-condition question  88% (205/232)  0% (0/232)    12% (27/232)  12.9          
-+ second reading           88% (205/232)  1% (3/232)    10% (24/232)  18.0          
-all three (Sunao)          88% (205/232)  1% (3/232)    10% (24/232)  22.1          
+what is asked of Patram               right          warned aloud  silent error  seconds a page
+------------------------------------  -------------  ------------  ------------  --------------
+main reading only                     88% (204/232)  0% (0/232)    12% (28/232)  8.8           
++ page-condition question             88% (205/232)  0% (0/232)    12% (27/232)  12.9          
++ second reading                      88% (205/232)  1% (3/232)    10% (24/232)  18.0          
+version 1: all three                  88% (205/232)  1% (3/232)    10% (24/232)  22.1          
+version 1 + kind-of-paper question    91% (212/232)  3% (8/232)    5% (12/232)   25.7          
+version 1 + issue-date question       91% (210/232)  2% (4/232)    8% (18/232)   25.8          
+version 2 without the second reading  92% (214/232)  3% (6/232)    5% (12/232)   20.2          
+version 2: all five                   92% (214/232)  4% (9/232)    4% (9/232)    29.4          
 
-Covered or cut-off fields where Sunao said it could not read them: 78% (7/9).
+Covered or cut-off fields where Sunao said it could not read them: 100% (9/9).
 Private details spoken: 0 of 115 printed on the pages.
-Seconds of speech until the instruction has been heard (median, at 160 words a minute): 5.8; whole message: 13.3.
+Seconds of speech until the instruction has been heard (median, at 160 words a minute): 7.5; whole message: 14.8.
 
-Speed on 1 x Tesla T4 (4bit): 22.1 s a page with all three questions (2.7 pages a minute), 8.8 s for the main reading alone; slowest page 26.0 s; peak GPU memory [8.14, 0.01] GB; $2.14 (Rs 204) per 1,000 pages at $0.35 an hour.
+Speed on 1 x Tesla T4 (4bit): 29.4 s a page with all 5 questions (2.0 pages a minute), 8.8 s for the main reading alone; slowest page 34.9 s; peak GPU memory [8.14, 0.01] GB; $2.86 (Rs 272) per 1,000 pages at $0.35 an hour.
 
 ## What 4-bit weights cost in accuracy
 
 field       right, full    silent error, full  right, 4-bit   silent error, 4-bit
 ----------  -------------  ------------------  -------------  -------------------
-action      92% (33/36)    8% (3/36)           89% (32/36)    11% (4/36)         
-date        81% (29/36)    11% (4/36)          75% (27/36)    17% (6/36)         
-amount      83% (30/36)    17% (6/36)          86% (31/36)    14% (5/36)         
-time        92% (33/36)    8% (3/36)           86% (31/36)    14% (5/36)         
-place       81% (13/16)    19% (3/16)          75% (12/16)    25% (4/16)         
+action      92% (33/36)    3% (1/36)           89% (32/36)    0% (0/36)          
+date        89% (32/36)    0% (0/36)           86% (31/36)    3% (1/36)          
+amount      94% (34/36)    6% (2/36)           94% (34/36)    6% (2/36)          
+time        94% (34/36)    6% (2/36)           89% (32/36)    8% (3/36)          
+place       88% (14/16)    12% (2/16)          81% (13/16)    19% (3/16)         
 sender      100% (36/36)   0% (0/36)           100% (36/36)   0% (0/36)          
 addressee   100% (36/36)   0% (0/36)           100% (36/36)   0% (0/36)          
-all fields  91% (210/232)  8% (19/232)         88% (205/232)  10% (24/232)       
+all fields  94% (219/232)  3% (7/232)          92% (214/232)  4% (9/232)         
 
 ## Against reading the page out from top to bottom
 
@@ -76,8 +114,8 @@ what the listener gets                date and amount both heard correctly  seco
 ------------------------------------  ------------------------------------  ----------------------------  --------------------------  ----------------------
 Tesseract OCR read out                83% (24/29)                           31.5                          45.4                        79 of 115             
 Patram 1.5 (fp16) plain OCR read out  100% (29/29)                          30.6                          52.1                        109 of 115            
-Sunao on Patram 1.5 (fp16)            86% (25/29)                           6.4                           13.8                        0 of 115              
-Sunao on Patram 1.5 (4bit)            79% (23/29)                           5.8                           13.3                        0 of 115              
+Sunao on Patram 1.5 (fp16)            90% (26/29)                           7.7                           15.4                        0 of 115              
+Sunao on Patram 1.5 (4bit)            86% (25/29)                           7.5                           14.8                        0 of 115              
 
 For the read-out rows, a value counts as heard when the printed date or amount appears in the text; the listener still has to pick it out from the other dates and amounts on the page.
 
@@ -86,58 +124,46 @@ For the read-out rows, a value counts as heard when the printed date or amount a
 look       notices  right         warned aloud  silent error
 ---------  -------  ------------  ------------  ------------
 dim        6        100% (38/38)  0% (0/38)     0% (0/38)   
-lowres     5        88% (28/32)   9% (3/32)     3% (1/32)   
-photo      7        93% (42/45)   0% (0/45)     7% (3/45)   
-photocopy  6        74% (29/39)   0% (0/39)     26% (10/39) 
-scan       10       94% (61/65)   0% (0/65)     6% (4/65)   
-tilted     2        92% (12/13)   0% (0/13)     8% (1/13)   
+lowres     5        91% (29/32)   9% (3/32)     0% (0/32)   
+photo      7        98% (44/45)   0% (0/45)     2% (1/45)   
+photocopy  6        85% (33/39)   8% (3/39)     8% (3/39)   
+scan       10       95% (62/65)   0% (0/65)     5% (3/65)   
+tilted     2        100% (13/13)  0% (0/13)     0% (0/13)   
 
 type                      notices  right         warned aloud  silent error
 ------------------------  -------  ------------  ------------  ------------
 admit card                3        100% (21/21)  0% (0/21)     0% (0/21)   
-appointment slip          2        71% (10/14)   0% (0/14)     29% (4/14)  
+appointment slip          2        93% (13/14)   7% (1/14)     0% (0/14)   
 assessment camp notice    1        100% (7/7)    0% (0/7)      0% (0/7)    
-bank KYC letter           3        86% (18/21)   5% (1/21)     10% (2/21)  
+bank KYC letter           3        95% (20/21)   5% (1/21)     0% (0/21)   
 bank letter               2        92% (12/13)   0% (0/13)     8% (1/13)   
-disconnection notice      3        94% (17/18)   0% (0/18)     6% (1/18)   
+disconnection notice      3        100% (18/18)  0% (0/18)     0% (0/18)   
 electricity bill          4        100% (24/24)  0% (0/24)     0% (0/24)   
-insurance claim letter    1        86% (6/7)     0% (0/7)      14% (1/7)   
+insurance claim letter    1        100% (7/7)    0% (0/7)      0% (0/7)    
 insurance premium notice  1        100% (6/6)    0% (0/6)      0% (0/6)    
 lab report slip           1        57% (4/7)     0% (0/7)      43% (3/7)   
 loan dues notice          3        95% (18/19)   0% (0/19)     5% (1/19)   
-pension notice            1        86% (6/7)     0% (0/7)      14% (1/7)   
-pharmacy bill             1        33% (2/6)     0% (0/6)      67% (4/6)   
+pension notice            1        100% (7/7)    0% (0/7)      0% (0/7)    
+pharmacy bill             1        33% (2/6)     33% (2/6)     33% (2/6)   
 post office intimation    1        100% (7/7)    0% (0/7)      0% (0/7)    
 property tax notice       3        94% (17/18)   6% (1/18)     0% (0/18)   
 scholarship letter        1        100% (6/6)    0% (0/6)      0% (0/6)    
-scholarship memo          1        86% (6/7)     0% (0/7)      14% (1/7)   
+scholarship memo          1        100% (7/7)    0% (0/7)      0% (0/7)    
 school fee notice         1        100% (6/6)    0% (0/6)      0% (0/6)    
 society maintenance bill  1        100% (6/6)    0% (0/6)      0% (0/6)    
 water bill                2        92% (11/12)   8% (1/12)     0% (0/12)   
 
 ## Every silent error
 
-notice    look       field   Sunao said  the page says                      
---------  ---------  ------  ----------  -----------------------------------
-disc-04   photo      date    2026-12-22  cannot be read (covered or cut off)
-kyc-03    lowres     amount  1204.55     None                               
-kyc-04    scan       date    2026-12-18  cannot be read (covered or cut off)
-loan-02   photocopy  place   None        ['anganwadi']                      
-admit-04  photocopy  action  none        go                                 
-admit-04  photocopy  date    None        2027-01-08                         
-admit-04  photocopy  time    None        11:30                              
-admit-04  photocopy  place   None        ['regional transport office']      
-med-01    photocopy  action  pay         none                               
-med-01    photocopy  date    2026-12-21  None                               
-med-01    photocopy  amount  486.0       None                               
-med-01    photocopy  time    18:42       None                               
-govt-03   photo      amount  1000.0      None                               
-govt-04   photocopy  amount  3000.0      None                               
-govt-05   tilted     amount  62300.0     None                               
-coll-03   photo      amount  150.0       None                               
-coll-04   scan       action  pay         collect                            
-coll-04   scan       time    None        17:00                              
-coll-04   scan       place   None        ['reception']                      
+notice   look       field   Sunao said  the page says
+-------  ---------  ------  ----------  -------------
+loan-02  photocopy  place   None        ['anganwadi']
+med-01   photocopy  amount  486.0       None         
+med-01   photocopy  time    18:42       None         
+coll-03  photo      amount  150.0       None         
+coll-04  scan       action  pay         collect      
+coll-04  scan       time    None        17:00        
+coll-04  scan       place   None        ['reception']
 
 ## Public benchmark: SROIE receipts, first 150 of the test split, Patram 1.5 fp16
 

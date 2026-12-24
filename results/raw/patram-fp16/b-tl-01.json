@@ -1,0 +1,42 @@
+{
+ "id": "b-tl-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Madhuvan Nagar Municipal Council\",\n  \"about\": \"Notice for renewal of trade licence for 2027\",\n  \"addressee\": \"Abdul Kareem\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-31\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 2050\n}\n```",
+   "seconds": 10.13,
+   "prompt_tokens": 2785,
+   "new_tokens": 88
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Madhuvan Nagar Municipal Council\",\n  \"about\": \"Notice for renewal of trade licence for 2027\",\n  \"addressee\": \"Abdul Kareem\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-31\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 2050\n}\n```",
+   "seconds": 10.11,
+   "prompt_tokens": 2785,
+   "new_tokens": 88
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.02,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.23,
+   "prompt_tokens": 2602,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "16.12.2026",
+   "seconds": 3.46,
+   "prompt_tokens": 2526,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "<img alt=\"Logo of Madhuvan Nagar Municipal Council, featuring a stylized 'M' inside a circle.\"/>\n\nMadhuvan Nagar Municipal Council\n\nHealth and Licensing Section, Nagar Bhavan, Madhuvan Nagar 226 990\n\n<u>NOTICE FOR RENEWAL OF TRADE LICENCE FOR 2027</u>\n\nNo. MNMC/HL/TL/2026/2291\n\nDate: 16.12.2026\n\nTo,\n\nAbdul Kareem\n\nKareem Tailors and Uniforms\n\nShop No. 18, Kapda Bazaar\n\nMadhuvan Nagar 226 990\n\nTrade Licence No. MN/TL/2019/00841. Trade: Tailoring and readymade garments. Licence valid up to 31.12.2026.\n\nYour trade licence expires on 31.12.2026. You are requested to renew it for the calendar year 2027 by paying the renewal fee shown below.\n\n<table><tr><th>Head</th><th></th><th>Amount (Rs.)</th></tr><tr><td>Renewal fee (shop up to 25 sq. m.)</td><td></td><td>1,200.00</td></tr><tr><td>Solid waste user charge 2027</td><td></td><td>600.00</td></tr><tr><td>Signboard fee</td><td></td><td>250.00</td></tr><tr><td>Total</td><td></td><td>2,050.00</td></tr></table>\n\nPay the renewal fee of Rs. 2,050/- on or before 31st January 2027 without late fee.\n\nFrom 1st February 2027 a late fee of Rs. 100/- per month will be added. A shop whose licence is not renewed by 31st March 2027 is liable to be sealed under the municipal bye-laws.\n\nThe fee can be paid online on the Council's portal or at the Nagar Bhavan cash counter. Keep the receipt at the shop and show it to the Sanitary Inspector when asked.\n\nनिर्धारित तिथि तक नवीनीकरण शुल्क जमा न करने पर विलंब शुल्क देय होगा।\n\nSd/-\n\nLicensing Officer\n\nMadhuvan Nagar Municipal Council\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice",
+   "seconds": 46.76,
+   "prompt_tokens": 2452,
+   "new_tokens": 561
+  }
+ }
+}

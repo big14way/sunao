@@ -1,0 +1,36 @@
+{
+ "id": "b-pen-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"District Treasury Office, Champavati\",\n  \"about\": \"Life Certificate Notice\",\n  \"addressee\": \"Arvind Tiwari\",\n  \"action\": \"pay\",\n  \"date\": \"2027-02-01\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 31450\n}\n```",
+   "seconds": 8.99,
+   "prompt_tokens": 2785,
+   "new_tokens": 82
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"District Treasury Office, Champavati\",\n  \"about\": \"Life Certificate Notice\",\n  \"addressee\": \"Arvind Tiwari\",\n  \"action\": \"pay\",\n  \"date\": \"2027-02-01\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 31450\n}\n```",
+   "seconds": 8.98,
+   "prompt_tokens": 2785,
+   "new_tokens": 82
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.35,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "DOCUMENTS",
+   "seconds": 3.79,
+   "prompt_tokens": 2602,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "20.12.2026",
+   "seconds": 3.83,
+   "prompt_tokens": 2526,
+   "new_tokens": 7
+  }
+ }
+}

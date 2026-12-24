@@ -1,0 +1,36 @@
+{
+ "id": "b-loan-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Neelkamal Commercial Bank\",\n  \"about\": \"Overdue instalments in your education loan account\",\n  \"addressee\": \"Vikram Solanki\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-05\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 16066.0\n}",
+   "seconds": 9.21,
+   "prompt_tokens": 2785,
+   "new_tokens": 86
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Neelkamal Commercial Bank\",\n  \"about\": \"Overdue instalments in your education loan account\",\n  \"addressee\": \"Vikram Solanki\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-05\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 16066.0\n}",
+   "seconds": 9.23,
+   "prompt_tokens": 2785,
+   "new_tokens": 86
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.35,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.72,
+   "prompt_tokens": 2602,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "18 December 2026",
+   "seconds": 3.75,
+   "prompt_tokens": 2526,
+   "new_tokens": 6
+  }
+ }
+}

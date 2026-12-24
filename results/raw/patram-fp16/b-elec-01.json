@@ -1,0 +1,42 @@
+{
+ "id": "b-elec-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Saptagiri Electricity Distribution Ltd\",\n  \"about\": \"Electricity bill cum demand notice\",\n  \"addressee\": \"Rekha Bhandari\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-07\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 2359.0\n}\n```",
+   "seconds": 10.04,
+   "prompt_tokens": 2785,
+   "new_tokens": 87
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Saptagiri Electricity Distribution Ltd\",\n  \"about\": \"Electricity bill cum demand notice\",\n  \"addressee\": \"Rekha Bhandari\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-07\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 2359.0\n}\n```",
+   "seconds": 10.06,
+   "prompt_tokens": 2785,
+   "new_tokens": 87
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.04,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.25,
+   "prompt_tokens": 2602,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "20 Dec 2026",
+   "seconds": 3.42,
+   "prompt_tokens": 2526,
+   "new_tokens": 6
+  },
+  "plain": {
+   "text": "<img alt=\"Saptagiri Electricity Distribution Ltd logo\"/>\n\nSaptagiri Electricity Distribution Ltd\n\nKanakpet Circle · Section Office: Tank Bund Road, Kanakpet 515 801 · Complaints 1912\n\nELECTRICITY BILL CUM DEMAND NOTICE / बिजली बिल\n\nBill Month: DEC-2026\n\nConsumer No. / उपभोक्ता सं.: 1120 4418 7702\n\nBill Date: 20 Dec 2026\n\nMeter No.: SE-2290417\n\nBill No.: SED/KNP/2612/004471\n\nCategory: LT-I(A) Domestic\n\nContracted Load: 3 kW\n\nName and address / नाम और पता\n\nRekha Bhandari\n\nH. No. 3-118, Kummarri Street\n\nKanakpet 515 801\n\n<table><tr><th>Reading</th><th>Previous (18 Nov 2026)</th><th>Present (18 Dec 2026)</th><th>Units</th></tr><tr><td>kWh</td><td></td><td>6,214</td><td>6,402</td></tr><tr><td></td><td></td><td></td><td>188</td></tr><tr><th colspan=\"3\">Charges</th><th>Amount (₹)</th></tr><tr><td>Energy charges (0-100 @ 4.50, 101-188 @ 6.00)</td><td></td><td></td><td>978.00</td></tr><tr><td>Fixed charges</td><td></td><td></td><td>120.00</td></tr><tr><td>Customer charges</td><td></td><td></td><td>40.00</td></tr><tr><td>Electricity duty</td><td></td><td></td><td>58.68</td></tr><tr><td>Fuel and power purchase cost adj.</td><td></td><td></td><td>41.36</td></tr><tr><td>Current month charges</td><td></td><td></td><td>1,238.04</td></tr><tr><td>Arrears (Nov 2026 bill, unpaid)</td><td></td><td></td><td>1,104.00</td></tr><tr><td>Surcharge on arrears</td><td></td><td></td><td>16.56</td></tr><tr><td>Rounding</td><td></td><td></td><td>0.40</td></tr></table>\n\nTotal amount payable incl. arrears / बकाया सहित कुल देय राशि: ₹ 2,359.00\n\nDue date / देय तिथि: 07 Jan 2027\n\nDisconnection date (if arrears unpaid): 22 Jan 2027\n\nAmount payable after due date: ₹ 2,398.00. Paying only the current month charges of ₹ 1,238.04 does not clear the arrears, and supply to a service with arrears is liable to be disconnected on the date shown.\n\nबकाया सहित पूरी राशि देय तिथि तक जमा करें, अन्यथा 22 जनवरी 2027 के बाद कनेक्शन काटा जा सकता है।\n\nLast payment received: ₹ 980.00 on 04 Nov 2026. Pay at any Saptagiri collection centre, e-Seva centre, by UPI or on the Saptagiri Power app.\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 73.41,
+   "prompt_tokens": 2452,
+   "new_tokens": 889
+  }
+ }
+}

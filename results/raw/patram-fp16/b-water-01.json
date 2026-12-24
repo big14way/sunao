@@ -1,0 +1,42 @@
+{
+ "id": "b-water-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Kanakpet Jal Nigam\",\n  \"about\": \"Water charges bill\",\n  \"addressee\": \"Thomas Varghese\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-12\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 1130.0\n}\n```",
+   "seconds": 9.46,
+   "prompt_tokens": 2623,
+   "new_tokens": 84
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Kanakpet Jal Nigam\",\n  \"about\": \"Water charges bill\",\n  \"addressee\": \"Thomas Varghese\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-12\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 1130.0\n}\n```",
+   "seconds": 9.46,
+   "prompt_tokens": 2623,
+   "new_tokens": 84
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [\"Last payment: ₹ 518.00 o\", \"Total payable\", \"Rs\"],\n  \"cut_off\": \"right\"\n}",
+   "seconds": 5.2,
+   "prompt_tokens": 2421,
+   "new_tokens": 33
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 2.89,
+   "prompt_tokens": 2440,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "12/12/2026",
+   "seconds": 3.2,
+   "prompt_tokens": 2364,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "<img alt=\"Kanakpet Jal Nigam logo\"/>\n\nKanakpet Jal Nigam\n\nWard Office 3, Tank Bund Road, Kanakpet 515 801\n\nWATER CHARGES BILL\n\nConsumer No.: KJN-3-118204\n\nBill Date: 12/12/2026\n\nMeter No.: WM 448812\n\nBill No.: 3/26/0044172\n\nConnection: Domestic, 20\n\nLast payment: ₹ 518.00 o\n\nTo,\n\nThomas Varghese\n\nDoor No. 7-112, Church Street\n\nKanakpet 515 801\n\n<table><tr><th>Meter reading</th><th>Previous (10/10/2026)</th><th>Present (10/12/2026)</th></tr><tr><td>kilolitres</td><td></td><td>2,318</td></tr></table><table><tr><th colspan=\"3\">Charges</th></tr><tr><td>Water charges (43 kL, slab rate)</td><td></td><td></td></tr><tr><td>Sewerage cess (20%)</td><td></td><td></td></tr><tr><td>Meter rent</td><td></td><td></td></tr><tr><td>Arrears (Aug-Sep 2026 bill)</td><td></td><td></td></tr><tr><td>Interest on arrears</td><td></td><td></td></tr></table><table><tr><th>Bill No.</th><th>Bill date</th><th>Total payable</th></tr><tr><td>3/26/0044172</td><td>12/12/2026</td><td>Rs</td></tr></table>\n\nAmount payable after due date: ₹ 1,130.00 (late fee 5%).\n\nSupply may be cut if two bills remain unpaid.\n\nPay at Jal Nigam counters, e-Seva centres or online on the Kanakpet Jal Nigam portal.\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 38.78,
+   "prompt_tokens": 2290,
+   "new_tokens": 470
+  }
+ }
+}

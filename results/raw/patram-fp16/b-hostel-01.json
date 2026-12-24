@@ -1,0 +1,42 @@
+{
+ "id": "b-hostel-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Vasundhara Kanya Mahavidyalaya\",\n  \"about\": \"Hostel and mess dues for the even semester\",\n  \"addressee\": \"Jyoti Prajapati\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-08\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 16930.0\n}\n```",
+   "seconds": 11.57,
+   "prompt_tokens": 3172,
+   "new_tokens": 95
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Vasundhara Kanya Mahavidyalaya\",\n  \"about\": \"Hostel and mess dues for the even semester\",\n  \"addressee\": \"Jyoti Prajapati\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-08\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 16930.0\n}\n```",
+   "seconds": 11.57,
+   "prompt_tokens": 3172,
+   "new_tokens": 95
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.53,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.73,
+   "prompt_tokens": 2989,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "22 December 2026",
+   "seconds": 4.02,
+   "prompt_tokens": 2913,
+   "new_tokens": 6
+  },
+  "plain": {
+   "text": "Vasundhara Kanya Mahavidyalaya\n\nGirls' Hostel Office\nCollege Road, Champavati 452 777\nWarden 0731 555 0192\n\nSubject: Hostel and mess dues for the even semester (January to May 2027)\n\nRef: VKM/HST/2026-27/188\n\nDate: 22 December 2026\n\nTo,\n\nJyoti Prajapati\n\nB.Sc. II Year, Room No. 214\n\nGirls' Hostel\n\nDear Student,\n\nHostel ID GH/2025/0214. The hostel reopens after the winter break on 4 January 2027. The dues for the even semester are given below.\n\n<table><tr><th>Head</th><th>Amount (₹)</th></tr><tr><td>Room rent (5 months × ₹ 700)</td><td>3,500.00</td></tr><tr><td>Mess advance (5 months × ₹ 2,300)</td><td>11,500.00</td></tr><tr><td>Electricity and water</td><td>750.00</td></tr><tr><td>Mess dues of the odd semester (balance)</td><td>1,180.00</td></tr><tr><td colspan=\"2\">Total to be paid: ₹ 16,930.00</td></tr><tr><td colspan=\"2\">Last date: 8 January 2027</td></tr></table>\n\nAfter the last date a fine of ₹ 20 per day is charged. Students whose dues are not cleared by 31 January 2027 will have to vacate the hostel, and their admit cards for the semester examinations will be withheld.\n\nPay on the college fee portal, or by demand draft at the Hostel Office (11 a.m. to 3 p.m.). Cash is not accepted.\n\nYours sincerely,\n\nChief Warden\n\nVasundhara Kanya Mahavidyalaya\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 38.97,
+   "prompt_tokens": 2839,
+   "new_tokens": 441
+  }
+ }
+}

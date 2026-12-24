@@ -1,0 +1,42 @@
+{
+ "id": "b-admit-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Rajya Gramin Sewa Chayan Mandal\",\n  \"about\": \"Gram Sewak Examination 2026\",\n  \"addressee\": \"Ganesh Murthy\",\n  \"action\": \"go\",\n  \"date\": \"2027-02-07\",\n  \"time\": \"12:30\",\n  \"place\": \"Ketaknagar Polytechnic College, Lab Block 2, Bypass Road, Ketakinagar\",\n  \"amount\": 600\n}\n```",
+   "seconds": 8.99,
+   "prompt_tokens": 1341,
+   "new_tokens": 111
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Rajya Gramin Sewa Chayan Mandal\",\n  \"about\": \"Gram Sewak Examination 2026\",\n  \"addressee\": \"Ganesh Murthy\",\n  \"action\": \"go\",\n  \"date\": \"2027-02-07\",\n  \"time\": \"12:30\",\n  \"place\": \"Ketakinagar Polytechnic College, Lab Block 2, Bypass Road, Ketakinagar\",\n  \"amount\": 0\n}\n```",
+   "seconds": 11.95,
+   "prompt_tokens": 2785,
+   "new_tokens": 111
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}\n```",
+   "seconds": 2.45,
+   "prompt_tokens": 1139,
+   "new_tokens": 20
+  },
+  "kind": {
+   "text": "APPOINTMENT",
+   "seconds": 1.41,
+   "prompt_tokens": 1158,
+   "new_tokens": 4
+  },
+  "issued": {
+   "text": "NONE",
+   "seconds": 1.2,
+   "prompt_tokens": 1082,
+   "new_tokens": 2
+  },
+  "plain": {
+   "text": "<img alt=\"Rajya Gramin Sewa Chayan Mandal logo\"/>\n\nRajya Gramin Sewa Chayan Mandal\n\nChayan Bhavan, Civil Lines, Ketaknagar-458 990\n\nE-ADMIT CARD - GRAM SEWAK EXAMINATION 2026\n\n<img alt=\"Placeholder box for affixing recent photograph\"/>\n\nAffix recent\nphotograph\n\n<table><tr><td>Roll No.</td><td>70412286</td></tr><tr><td>Application No.</td><td>GS26/118204477</td></tr><tr><td>Candidate's Name</td><td>Ganesh Murthy</td></tr><tr><td>Gender / Category</td><td>Male / OBC</td></tr><tr><td>Exam Date</td><td>07-02-2027 (Sunday)</td></tr><tr><td>Shift</td><td>II (Afternoon)</td></tr><tr><td>Reporting / Entry Time</td><td>12:30 PM</td></tr><tr><td>Gate Closes</td><td>01:30 PM</td></tr><tr><td>Exam Time</td><td>02:00 PM to 04:00 PM</td></tr><tr><td>Exam Centre</td><td>Ketaknagar Polytechnic College, Lab Block 2, Bypass Road, Ketaknagar</td></tr></table>\n\nBiometric attendance and photo capture begin at the reporting time. Candidates arriving after the gate closes will not be let in.\n\n1. Bring a printout of this e-admit card and one original photo ID (voter ID, PAN, passport or driving licence).\n2. Examination fee of ₹ 600 was received on 14/11/2026. No fee is payable at the centre.\n3. The exam city slip issued on 10/01/2027 was for information only; this admit card is needed for entry.\n4. Mobile phones, smart watches, bags and calculators are not allowed.\n\nExam Controller\nRajya Gramin Sewa Chayan Mandal\n\nSynthetic test document made for the Gramin evaluation set, but a real notice",
+   "seconds": 33.15,
+   "prompt_tokens": 1008,
+   "new_tokens": 471
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "b-opt-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Netraprabha Eye Care and Opticals\",\n  \"about\": \"Order receipt and delivery slip\",\n  \"addressee\": \"Parveen Akhtar\",\n  \"action\": \"collect\",\n  \"date\": \"2026-12-30\",\n  \"time\": null,\n  \"place\": \"OPTICAL COUNTER, 1ST FLOOR, GUPTA COMPLEX\",\n  \"amount\": 3250\n}\n```",
+   "seconds": 11.16,
+   "prompt_tokens": 2785,
+   "new_tokens": 101
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Netraprabha Eye Care and Opticals\",\n  \"about\": \"Order receipt and delivery slip for eyewear\",\n  \"addressee\": \"Parveen Akhtar\",\n  \"action\": \"collect\",\n  \"date\": \"2026-12-30\",\n  \"time\": null,\n  \"place\": \"OPTICAL COUNTER, 1ST FLOOR, GUPTA COMPLEX\",\n  \"amount\": 3250\n}\n```",
+   "seconds": 11.41,
+   "prompt_tokens": 2785,
+   "new_tokens": 104
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.03,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "PICKUP",
+   "seconds": 3.4,
+   "prompt_tokens": 2602,
+   "new_tokens": 4
+  },
+  "issued": {
+   "text": "19-12-2026",
+   "seconds": 3.42,
+   "prompt_tokens": 2526,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "Netraprabha Eye Care and Opticals\n\n1st Floor, Gupta Complex, Main Bazaar, Madhuvan Nagar\n\nPh. 0522 555 0161\n\nORDER RECEIPT / DELIVERY SLIP\n\nOrder No: NP/OPT/2612/0337 Date: 19-12-2026\n\nCustomer: Parveen Akhtar\n\nMobile: 55190 44721\n\n<table><tr><th>Item</th><th>Rs.</th></tr><tr><td>Frame (metal, full rim)</td><td>1,450.00</td></tr><tr><td>Progressive lenses, anti-glare (pair)</td><td>3,800.00</td></tr><tr><td>Eye test</td><td>0.00</td></tr><tr><td>Total</td><td>5,250.00</td></tr><tr><td>Advance paid 19-12-2026</td><td>-2,000.00</td></tr><tr><td>Lens power: R -1.75 / L -2.00, Add +2.00</td><td></td></tr></table>\n\n<b>READY FOR DELIVERY ON : 30-12-2026</b>\n\n<b>COLLECT AT : OPTICAL COUNTER, 1ST FLOOR, GUPTA COMPLEX</b>\n\n<b>BALANCE PAYABLE AT DELIVERY : Rs 3,250 only</b>\n\nPlease bring this slip. Shop hours 10:30 AM to 8:30 PM,\nTuesday closed.\n\nOrders not collected within 3 months are not our responsibility.\nLenses once fitted cannot be exchanged.\n\nFor Netraprabha Opticals\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 33.05,
+   "prompt_tokens": 2452,
+   "new_tokens": 389
+  }
+ }
+}

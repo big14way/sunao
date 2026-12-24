@@ -19,6 +19,18 @@
    "seconds": 1.93,
    "prompt_tokens": 1139,
    "new_tokens": 12
+  },
+  "kind": {
+   "text": "APPOINTMENT",
+   "seconds": 1.68,
+   "prompt_tokens": 1158,
+   "new_tokens": 4
+  },
+  "issued": {
+   "text": "19.12.2026",
+   "seconds": 1.75,
+   "prompt_tokens": 1082,
+   "new_tokens": 7
   }
  }
 }

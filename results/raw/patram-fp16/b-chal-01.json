@@ -1,0 +1,42 @@
+{
+ "id": "b-chal-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"KANAKPET TRAFFIC POLICE\",\n  \"about\": \"Notice for payment of compounding fee\",\n  \"addressee\": \"Imran Qureshi\",\n  \"action\": \"pay\",\n  \"date\": \"2027-02-22\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 2500\n}\n```",
+   "seconds": 10.06,
+   "prompt_tokens": 2785,
+   "new_tokens": 87
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"KANAKPET TRAFFIC POLICE\",\n  \"about\": \"Notice for payment of compounding fee\",\n  \"addressee\": \"Imran Qureshi\",\n  \"action\": \"pay\",\n  \"date\": \"2027-02-22\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 2500\n}\n```",
+   "seconds": 10.03,
+   "prompt_tokens": 2785,
+   "new_tokens": 87
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.0,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.21,
+   "prompt_tokens": 2602,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "14/12/2026",
+   "seconds": 3.43,
+   "prompt_tokens": 2526,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "-----\n<b>KANAKPET TRAFFIC POLICE</b>\nE-CHALLAN NOTICE UNDER THE MOTOR VEHICLES ACT\nTRAFFIC CONTROL ROOM, COLLECTORATE CIRCLE, KANAKPET 515 801\n-----\n\n<b>NOTICE FOR PAYMENT OF COMPOUNDING FEE</b>\n\nCHALLAN NO : KNP-TR-2612-044718                      DATE : 14/12/2026\nVEHICLE NO : XY 07 QK 4418                      TYPE : TWO-WHEELER\n\nREGISTERED OWNER\nImran Qureshi\nH. No. 2-41, Masjid Lane\nKanakpet 515 801\n\n<table><tr><th>OFFENCE</th><th>PLACE / DATE / TIME</th><th>FINE RS.</th></tr><tr><td>RIDING WITHOUT HELMET</td><td>CLOCK TOWER JN, 13/12/2026 09:42</td><td>1,000.00</td></tr><tr><td>WRONG-SIDE RIDING</td><td>CLOCK TOWER JN, 13/12/2026 09:42</td><td>1,500.00</td></tr></table><table><tr><td><b>TOTAL FINE</b></td><td><b>: RS. 2,500/-</b></td></tr><tr><td><b>PAY ON OR BEFORE</b></td><td><b>: 22/02/2027</b></td></tr></table>\n\nIF NOT PAID BY THE ABOVE DATE THE CHALLAN WILL BE SENT TO THE VIRTUAL COURT ON 01/03/2027 AND THE FINE WILL THEN BE DECIDED BY THE COURT. UNPAID CHALLANS ALSO BLOCK THE SALE OR TRANSFER OF THE VEHICLE.\n\nPAY ONLINE ON THE E-CHALLAN PORTAL, BY UPI, OR AT THE TRAFFIC CONTROL ROOM COUNTER (10 AM TO 5 PM). PHOTOGRAPHS OF THE OFFENCE CAN BE SEEN ON THE PORTAL.\n\nIF YOU WERE NOT RIDING THE VEHICLE AT THE TIME, YOU MAY FILE AN OBJECTION ONLINE WITHIN 30 DAYS OF THIS NOTICE.\n\nTRAFFIC INSPECTOR (E-CHALLAN CELL)\nKANAKPET TRAFFIC POLICE\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 44.32,
+   "prompt_tokens": 2452,
+   "new_tokens": 531
+  }
+ }
+}

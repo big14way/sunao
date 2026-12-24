@@ -1,0 +1,36 @@
+{
+ "id": "b-schol-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"DISTRICT BACKWARD CLASSES WELFARE OFFICE, KANAKPET\",\n  \"about\": \"Scholarship not paid: bank account not seeded\",\n  \"addressee\": \"Rina Mondal\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-15\",\n  \"time\": null,\n  \"place\": \"Scholarship Section, Room 6, DBCW Office\",\n  \"amount\": 12500\n}\n```",
+   "seconds": 11.76,
+   "prompt_tokens": 3172,
+   "new_tokens": 110
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"DISTRICT BACKWARD CLASSES WELFARE OFFICE, KANAKPET\",\n  \"about\": \"Scholarship not paid: bank account not seeded\",\n  \"addressee\": \"Rina Mondal\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-15\",\n  \"time\": null,\n  \"place\": \"Scholarship Section, Room 6, DBCW Office\",\n  \"amount\": null\n}",
+   "seconds": 11.33,
+   "prompt_tokens": 3172,
+   "new_tokens": 104
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.91,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "DOCUMENTS",
+   "seconds": 4.37,
+   "prompt_tokens": 2989,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "23/12/2026",
+   "seconds": 4.57,
+   "prompt_tokens": 2913,
+   "new_tokens": 7
+  }
+ }
+}

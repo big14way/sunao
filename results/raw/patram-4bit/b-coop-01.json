@@ -1,0 +1,36 @@
+{
+ "id": "b-coop-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"EKTA NAGRIK SAHAKARI SAKH SANSTHA MARYADIT\",\n  \"about\": \"SADASYA SUCHNA - SHARE RASHI EVAM KISHT BAKAYA\",\n  \"addressee\": \"SADASYA\",\n  \"action\": \"pay\",\n  \"date\": \"2027-02-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 5998\n}\n```",
+   "seconds": 11.84,
+   "prompt_tokens": 3172,
+   "new_tokens": 110
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"EKTA NAGRIK SAHAKARI SAKH SANSTHA MARYADIT\",\n  \"about\": \"SADASYA SUCHNA - SHARE RASHI EVAM KISHT BAKAYA\",\n  \"addressee\": \"SADASYA\",\n  \"action\": \"pay\",\n  \"date\": \"2027-02-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 5998\n}\n```",
+   "seconds": 11.81,
+   "prompt_tokens": 3172,
+   "new_tokens": 110
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.96,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "INFORMATION",
+   "seconds": 4.41,
+   "prompt_tokens": 2989,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "19/12/2026",
+   "seconds": 4.58,
+   "prompt_tokens": 2913,
+   "new_tokens": 7
+  }
+ }
+}

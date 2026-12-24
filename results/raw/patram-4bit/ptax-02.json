@@ -19,6 +19,18 @@
    "seconds": 1.94,
    "prompt_tokens": 1139,
    "new_tokens": 12
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 1.55,
+   "prompt_tokens": 1158,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "17.12.2026",
+   "seconds": 1.72,
+   "prompt_tokens": 1082,
+   "new_tokens": 7
   }
  }
 }

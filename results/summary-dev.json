@@ -15,6 +15,15 @@
     "warned": 0,
     "silent": 1
    },
+   "version": 2,
+   "version_1": {
+    "n": 76,
+    "right": 76,
+    "warned": 0,
+    "silent": 0
+   },
+   "covered_fields": 2,
+   "covered_fields_said": 2,
    "per_field": {
     "action": {
      "right": 12,
@@ -54,9 +63,9 @@
    },
    "private_spoken": 0,
    "private_printed": 35,
-   "seconds_per_page": 26.13,
-   "pages_per_minute": 2.3,
-   "usd_per_1000_pages": 5.081,
+   "seconds_per_page": 32.4,
+   "pages_per_minute": 1.85,
+   "usd_per_1000_pages": 6.3,
    "gpus_used": 2,
    "gpu": "Tesla T4",
    "peak_gb": [
@@ -78,6 +87,15 @@
     "warned": 0,
     "silent": 1
    },
+   "version": 2,
+   "version_1": {
+    "n": 76,
+    "right": 76,
+    "warned": 0,
+    "silent": 0
+   },
+   "covered_fields": 2,
+   "covered_fields_said": 2,
    "per_field": {
     "action": {
      "right": 12,
@@ -117,9 +135,9 @@
    },
    "private_spoken": 0,
    "private_printed": 35,
-   "seconds_per_page": 22.33,
-   "pages_per_minute": 2.69,
-   "usd_per_1000_pages": 2.171,
+   "seconds_per_page": 29.52,
+   "pages_per_minute": 2.03,
+   "usd_per_1000_pages": 2.87,
    "gpus_used": 1,
    "gpu": "Tesla T4",
    "peak_gb": [

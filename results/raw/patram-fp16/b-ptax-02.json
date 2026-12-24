@@ -1,0 +1,42 @@
+{
+ "id": "b-ptax-02",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Haripur Khurd Nagar Panchayat\",\n  \"about\": \"Notice to file self-assessment return of property tax\",\n  \"addressee\": \"Satish Verma\",\n  \"action\": \"submit\",\n  \"date\": \"2027-02-15\",\n  \"time\": null,\n  \"place\": \"Tax Branch counter, Panchayat Bhawan\",\n  \"amount\": 500.00\n}\n```",
+   "seconds": 11.09,
+   "prompt_tokens": 2785,
+   "new_tokens": 100
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Haripur Khurd Nagar Panchayat\",\n  \"about\": \"Notice to file self-assessment return of property tax\",\n  \"addressee\": \"Satish Verma\",\n  \"action\": \"submit\",\n  \"date\": \"2027-02-15\",\n  \"time\": null,\n  \"place\": \"Tax Branch counter, Panchayat Bhawan\",\n  \"amount\": 500.00\n}\n```",
+   "seconds": 11.06,
+   "prompt_tokens": 2785,
+   "new_tokens": 100
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.01,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "DOCUMENTS",
+   "seconds": 3.3,
+   "prompt_tokens": 2602,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "22.12.2026",
+   "seconds": 3.42,
+   "prompt_tokens": 2526,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "<img alt=\"Logo of Haripur Khurd Nagar Panchayat, featuring a stylized 'H' inside a circle.\"/>\n\n<b>Haripur Khurd Nagar Panchayat</b>\n\nTax Branch, Panchayat Bhawan, Haripur Khurd 134 118\n\n<b><u>NOTICE TO FILE SELF-ASSESSMENT RETURN OF PROPERTY TAX 2027-28</u></b>\n\nNo. HKNP/TAX/SAS/2026/0417\n\nDate: 22.12.2026\n\nTo,\n\nSatish Verma\n\nHouse No. 118, Ward 3, Mandi Road\n\nHaripur Khurd 134 118\n\nProperty ID HK/W03/0418. Under the self-assessment scheme every owner has to declare the details of the property in Form SA-1 every year.\n\n<table><tr><td>Plot area (as per our records)</td><td>180 sq. yards</td></tr><tr><td>Covered area</td><td>1,450 sq. ft. (ground + first floor)</td></tr><tr><td>Use</td><td>Residential</td></tr><tr><td>Tax paid for 2026-27</td><td>₹ 3,860.00 on 18.06.2026</td></tr></table>\n\nYou are required to fill Form SA-1 for the year 2027-28 and submit it, with a copy of your latest electricity bill and your identity proof, at the Tax Branch counter, Panchayat Bhawan on or before 15/02/2027.\n\nTax for 2027-28 will be worked out from your return and the demand will be sent to you in April 2027. Do not pay any tax with this return. A return filed after the last date attracts a fee of ₹ 500.00.\n\nनिर्धारित तिथि तक विवरणी जमा न करने पर आपकी संपत्ति का कर निर्धारण नगर पंचायत द्वारा स्वयं किया जाएगा।\n\nSd/-\n\nTax Superintendent\n\nHaripur Khurd Nagar Panchayat\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice",
+   "seconds": 44.74,
+   "prompt_tokens": 2452,
+   "new_tokens": 536
+  }
+ }
+}

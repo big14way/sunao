@@ -25,6 +25,18 @@
    "seconds": 33.37,
    "prompt_tokens": 2452,
    "new_tokens": 384
+  },
+  "kind": {
+   "text": "APPOINTMENT",
+   "seconds": 3.33,
+   "prompt_tokens": 2602,
+   "new_tokens": 4
+  },
+  "issued": {
+   "text": "NONE",
+   "seconds": 2.98,
+   "prompt_tokens": 2526,
+   "new_tokens": 2
   }
  }
 }

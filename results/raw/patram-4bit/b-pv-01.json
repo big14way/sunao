@@ -1,0 +1,36 @@
+{
+ "id": "b-pv-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Office of the Superintendent of Police, Ketakinagar\",\n  \"about\": \"Police verification for passport\",\n  \"addressee\": \"Nirmala Hansda\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-06\",\n  \"time\": \"15:00\",\n  \"place\": \"Verification Room, Police Station Kotwall, Ketakinagar\",\n  \"amount\": null\n}\n```",
+   "seconds": 10.91,
+   "prompt_tokens": 3172,
+   "new_tokens": 97
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Office of the Superintendent of Police, Ketakinagar\",\n  \"about\": \"Police verification for passport\",\n  \"addressee\": \"Nirmala Hansda\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-06\",\n  \"time\": \"15:00\",\n  \"place\": \"Verification Room, Police Station Kotwall, Ketakinagar\",\n  \"amount\": null\n}\n```",
+   "seconds": 10.91,
+   "prompt_tokens": 3172,
+   "new_tokens": 97
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.95,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "APPOINTMENT",
+   "seconds": 4.48,
+   "prompt_tokens": 2989,
+   "new_tokens": 4
+  },
+  "issued": {
+   "text": "NONE",
+   "seconds": 4.25,
+   "prompt_tokens": 2913,
+   "new_tokens": 2
+  }
+ }
+}

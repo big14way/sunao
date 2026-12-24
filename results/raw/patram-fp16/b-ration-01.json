@@ -1,0 +1,42 @@
+{
+ "id": "b-ration-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Food and Civil Supplies Office, Champavati Block\",\n  \"about\": \"Food card e-cashless payment\",\n  \"addressee\": \"Shabnam Bano\",\n  \"action\": \"submit\",\n  \"date\": \"2027-04-10\",\n  \"time\": null,\n  \"place\": \"Dhokar Chowk\",\n  \"amount\": 14\n}\n```",
+   "seconds": 11.43,
+   "prompt_tokens": 3172,
+   "new_tokens": 93
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Food and Civil Supplies Office, Champavati Block\",\n  \"about\": \"e-Khatai Sathi payment\",\n  \"addressee\": \"Shabnam Bano\",\n  \"action\": \"pay\",\n  \"date\": \"2027-04-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 14\n}\n```",
+   "seconds": 10.99,
+   "prompt_tokens": 3172,
+   "new_tokens": 88
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}\n```",
+   "seconds": 5.16,
+   "prompt_tokens": 2970,
+   "new_tokens": 20
+  },
+  "kind": {
+   "text": "DOCUMENTS",
+   "seconds": 3.81,
+   "prompt_tokens": 2989,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "24/12/2026",
+   "seconds": 4.1,
+   "prompt_tokens": 2913,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "FOOD AND CIVIL SUPPLIES OFFICE, CHAMPAVATI BLOCK\n\nखाद्य एवं नागरिक आपूर्ति कार्यालय, विकासक्षेत्र चंपावती\nखाद्य निरीक्षक कार्यालय, तहसील परिसर, चंपावती\n\nराशन कार्ड ई-केयाईसी सूचना\n\nक्रमांक : खाद्य/चं/ईकेयाईसी/2026/0291\n\nदिनांक : 24/12/2026\n\nराशन कार्डभारी\n\nShabnam Bano\n\nवार्ड 7, ईदगाह मोहल्ला\n\nचंपावती 452 777\n\nराशन कार्ड क्रमांक : 1104 8823 0917\n\nश्रेणी : प्राथमिकता परिवार (PHH)\n\nआपके राशन कार्ड में दर्ज 5 सदस्यों में से 2 सदस्यों का ई-केयाईसी (आपात सत्यापन) अभी तक नहीं हुआ है।\n\n<table><tr><th>सदस्य</th><th>आयु</th><th>ई-केयाईसी</th></tr><tr><td>सदस्य 1 (मुखिया)</td><td></td><td>41 पूर्ण</td></tr><tr><td>सदस्य 2</td><td></td><td>38 पूर्ण</td></tr><tr><td>सदस्य 3</td><td></td><td>17 शेष</td></tr><tr><td>सदस्य 4</td><td></td><td>12 पूर्ण</td></tr><tr><td>सदस्य 5</td><td></td><td>68 शेष</td></tr></table>\n\nशेष सदस्यों के आधार कार्ड की स्व-सत्यापित प्रति, राशन कार्ड की प्रति तथा भरा हुआ घोषणा पत्र नीचे दिए स्थान पर जमा करें।\n\nजमा करने का स्थान : उचित मूल्य दुकान क्र. 14, घंटाघर चौक\n\nअंतिम तिथि : 10 फरवरी 2027\n\nनिर्धारित तिथि तक इसकायेज जमा न करने पर मार्च 2027 से इन सदस्यों का राशन (प्रति सदस्य 5 किलो अनाज) बंद कर दिया जाएगा। इसकायेज जमा करने का कोई शुल्क नहीं है।\n\nदुकान खुलने का समय : सुबह 8 से दोपहर 12 बजे (सोमवार अवकाश)\n\nखाद्य निरीक्षक / Food Inspector\nविकासक्षेत्र चंपावती\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 92.4,
+   "prompt_tokens": 2839,
+   "new_tokens": 1076
+  }
+ }
+}

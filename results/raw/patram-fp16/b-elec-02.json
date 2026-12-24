@@ -1,0 +1,42 @@
+{
+ "id": "b-elec-02",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Bhoj Vidyut Vitaran Company Ltd\",\n  \"about\": \"Electricity bill for the month of December 2026\",\n  \"addressee\": \"Sarita Kumari\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-22\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 232.0\n}\n```",
+   "seconds": 11.47,
+   "prompt_tokens": 3172,
+   "new_tokens": 94
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Bhoj Vidyut Vitaran Company Ltd\",\n  \"about\": \"Electricity bill for December 2026\",\n  \"addressee\": \"Sarita Kumari\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-12\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 232.0\n}\n```",
+   "seconds": 11.24,
+   "prompt_tokens": 3172,
+   "new_tokens": 91
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}\n```",
+   "seconds": 5.18,
+   "prompt_tokens": 2970,
+   "new_tokens": 20
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.76,
+   "prompt_tokens": 2989,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "22.12.2026",
+   "seconds": 4.13,
+   "prompt_tokens": 2913,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "<img alt=\"Bhoj logo\"/>\n\nBhoj Vidyut Vitaran Company Ltd\n\nभोज विद्युत वितरण कंपनी लिमिटेड\nजोन कार्यालय: सेमलबर्डी (ग्रामीण) - शिकायत हेतु 1912\n\nबिल माह: दिसंबर 2026\n\nविद्युत देयक / बिजली बिल\n\nउपभोक्ता क्रमांक: K7731 042 118\nबिल दिनांक: 22.12.2026\nमीटर क्रमांक: BV-3310728\n\nबिल क्रमांक: 2612-0558143\nश्रेणी: घरेलू (एलवी-1.2)\nस्वीकृत भार: 0.5 किलोवाट\n\nउपभोक्ता का नाम एवं पता\nSarita Kumari\nग्राम कुसुमखेडी, पोस्ट सेमलबर्डी\nतहसील चंपावती 452 790\n\n<table><tr><th>रीडिंग</th><th>पिछली (20.11.2026)</th><th>वर्तमान (20.12.2026)</th><th>खपत (यूनिट)</th></tr><tr><td>kWh</td><td></td><td>3,108</td><td>3,172</td><td>64</td></tr><tr><th colspan=\"3\">विवरण</th><th>राशि (₹)</th></tr><tr><td>ऊर्जा प्रभार (64 यूनिट)</td><td></td><td></td><td>268.80</td></tr><tr><td>नियत प्रभार</td><td></td><td></td><td>76.00</td></tr><tr><td>विद्युत शुल्क</td><td></td><td></td><td>26.88</td></tr><tr><td>मीटर किराया</td><td></td><td></td><td>10.00</td></tr><tr><td>शासकीय सदस्यी (गृह ज्योति)</td><td></td><td></td><td>-150.00</td></tr><tr><td>पिछला बकाया</td><td></td><td></td><td>0.00</td></tr><tr><td>समायोजन (राउंडिंग)</td><td></td><td></td><td>0.32</td></tr></table>\n\nकुल देय राशि: ₹ 232.00\n\nदेय तिथि: 12 जनवरी 2027\n\nदेय तिथि के बाद भुगतान करने पर देय राशि ₹ 237.00 होगी। बिल का भुगतान ऑनलाइन, कियोस्क अथवा जोन कार्यालय के काउंटर पर किया जा सकता है।\n\nसदस्यी केवल 100 यूनिट तक की मासिक खपत पर मिलती है। बिजली की बचत करें।\n\nपिछला भुगतान: ₹ 214.00, दिनांक 05.12.2026, स्वीड क्र. 771041 अगली रीडिंग तारीख 20.01.2027 को होगी।\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 97.46,
+   "prompt_tokens": 2839,
+   "new_tokens": 1134
+  }
+ }
+}

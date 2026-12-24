@@ -1,0 +1,276 @@
+{
+ "split": "test2",
+ "notices": 36,
+ "systems": {
+  "patram-fp16": {
+   "all_fields": {
+    "n": 231,
+    "right": 203,
+    "warned": 13,
+    "silent": 15
+   },
+   "main_reading_only": {
+    "n": 231,
+    "right": 204,
+    "warned": 0,
+    "silent": 27
+   },
+   "version": 2,
+   "version_1": {
+    "n": 231,
+    "right": 204,
+    "warned": 8,
+    "silent": 19
+   },
+   "covered_fields": 9,
+   "covered_fields_said": 6,
+   "per_field": {
+    "action": {
+     "right": 29,
+     "warned": 7,
+     "silent error": 0
+    },
+    "date": {
+     "right": 28,
+     "warned": 3,
+     "silent error": 5
+    },
+    "amount": {
+     "right": 30,
+     "warned": 2,
+     "silent error": 4
+    },
+    "time": {
+     "right": 33,
+     "warned": 1,
+     "silent error": 2
+    },
+    "place": {
+     "right": 12,
+     "warned": 0,
+     "silent error": 3
+    },
+    "sender": {
+     "right": 36,
+     "warned": 0,
+     "silent error": 0
+    },
+    "addressee": {
+     "right": 35,
+     "warned": 0,
+     "silent error": 1
+    }
+   },
+   "private_spoken": 0,
+   "private_printed": 110,
+   "seconds_per_page": 32.42,
+   "pages_per_minute": 1.85,
+   "usd_per_1000_pages": 6.305,
+   "gpus_used": 2,
+   "gpu": "Tesla T4",
+   "peak_gb": [
+    8.64,
+    9.66
+   ],
+   "instruction_seconds_median": 9.6
+  },
+  "patram-4bit": {
+   "all_fields": {
+    "n": 231,
+    "right": 206,
+    "warned": 8,
+    "silent": 17
+   },
+   "main_reading_only": {
+    "n": 231,
+    "right": 205,
+    "warned": 0,
+    "silent": 26
+   },
+   "version": 2,
+   "version_1": {
+    "n": 231,
+    "right": 206,
+    "warned": 4,
+    "silent": 21
+   },
+   "covered_fields": 9,
+   "covered_fields_said": 6,
+   "per_field": {
+    "action": {
+     "right": 30,
+     "warned": 6,
+     "silent error": 0
+    },
+    "date": {
+     "right": 28,
+     "warned": 1,
+     "silent error": 7
+    },
+    "amount": {
+     "right": 32,
+     "warned": 1,
+     "silent error": 3
+    },
+    "time": {
+     "right": 33,
+     "warned": 0,
+     "silent error": 3
+    },
+    "place": {
+     "right": 12,
+     "warned": 0,
+     "silent error": 3
+    },
+    "sender": {
+     "right": 36,
+     "warned": 0,
+     "silent error": 0
+    },
+    "addressee": {
+     "right": 35,
+     "warned": 0,
+     "silent error": 1
+    }
+   },
+   "private_spoken": 1,
+   "private_printed": 110,
+   "seconds_per_page": 31.71,
+   "pages_per_minute": 1.89,
+   "usd_per_1000_pages": 3.083,
+   "gpus_used": 1,
+   "gpu": "Tesla T4",
+   "peak_gb": [
+    8.14,
+    0.01
+   ],
+   "instruction_seconds_median": 6.9
+  },
+  "Tesseract OCR read out": {
+   "complete": 25,
+   "needing": 30,
+   "instruction_seconds_median": 36.8,
+   "private_spoken": 73
+  },
+  "Patram 1.5 (fp16) plain OCR read out": {
+   "complete": 30,
+   "needing": 30,
+   "instruction_seconds_median": 39.6,
+   "private_spoken": 106
+  },
+  "sroie-fp16": {
+   "receipts": 150,
+   "exact": {
+    "company": {
+     "precision": 84.0,
+     "recall": 84.0,
+     "f1": 84.0
+    },
+    "date": {
+     "precision": 67.3,
+     "recall": 67.3,
+     "f1": 67.3
+    },
+    "address": {
+     "precision": 69.3,
+     "recall": 69.3,
+     "f1": 69.3
+    },
+    "total": {
+     "precision": 85.3,
+     "recall": 85.3,
+     "f1": 85.3
+    },
+    "all four": {
+     "precision": 76.5,
+     "recall": 76.5,
+     "f1": 76.5
+    }
+   },
+   "same value": {
+    "company": {
+     "precision": 85.3,
+     "recall": 85.3,
+     "f1": 85.3
+    },
+    "date": {
+     "precision": 96.0,
+     "recall": 96.0,
+     "f1": 96.0
+    },
+    "address": {
+     "precision": 84.0,
+     "recall": 84.0,
+     "f1": 84.0
+    },
+    "total": {
+     "precision": 90.7,
+     "recall": 90.7,
+     "f1": 90.7
+    },
+    "all four": {
+     "precision": 89.0,
+     "recall": 89.0,
+     "f1": 89.0
+    }
+   }
+  },
+  "sroie-4bit": {
+   "receipts": 150,
+   "exact": {
+    "company": {
+     "precision": 82.7,
+     "recall": 82.7,
+     "f1": 82.7
+    },
+    "date": {
+     "precision": 66.7,
+     "recall": 66.7,
+     "f1": 66.7
+    },
+    "address": {
+     "precision": 68.0,
+     "recall": 68.0,
+     "f1": 68.0
+    },
+    "total": {
+     "precision": 86.0,
+     "recall": 86.0,
+     "f1": 86.0
+    },
+    "all four": {
+     "precision": 75.8,
+     "recall": 75.8,
+     "f1": 75.8
+    }
+   },
+   "same value": {
+    "company": {
+     "precision": 84.0,
+     "recall": 84.0,
+     "f1": 84.0
+    },
+    "date": {
+     "precision": 96.0,
+     "recall": 96.0,
+     "f1": 96.0
+    },
+    "address": {
+     "precision": 83.3,
+     "recall": 83.3,
+     "f1": 83.3
+    },
+    "total": {
+     "precision": 90.7,
+     "recall": 90.7,
+     "f1": 90.7
+    },
+    "all four": {
+     "precision": 88.5,
+     "recall": 88.5,
+     "f1": 88.5
+    }
+   }
+  }
+ }
+}

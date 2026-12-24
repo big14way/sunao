@@ -25,6 +25,18 @@
    "seconds": 28.25,
    "prompt_tokens": 1008,
    "new_tokens": 393
+  },
+  "kind": {
+   "text": "INFORMATION",
+   "seconds": 1.32,
+   "prompt_tokens": 1158,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "21/12/2026",
+   "seconds": 1.52,
+   "prompt_tokens": 1082,
+   "new_tokens": 7
   }
  }
 }

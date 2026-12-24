@@ -1,0 +1,42 @@
+{
+ "id": "b-fee-02",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Prerna Bal Vikas Higher Secondary School\",\n  \"about\": \"Fee receipt for the quarter January to March 2027\",\n  \"addressee\": \"Kishore Lal Rathore\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 0\n}\n```",
+   "seconds": 11.18,
+   "prompt_tokens": 3172,
+   "new_tokens": 90
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Prema Bal Vikas Higher Secondary School\",\n  \"about\": \"Fee receipt for the quarter January to March 2027\",\n  \"addressee\": \"Kishore Lal Rathore\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 0\n}\n```",
+   "seconds": 11.16,
+   "prompt_tokens": 3172,
+   "new_tokens": 90
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.54,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "RECEIPT",
+   "seconds": 3.99,
+   "prompt_tokens": 2989,
+   "new_tokens": 5
+  },
+  "issued": {
+   "text": "23-12-2026",
+   "seconds": 4.04,
+   "prompt_tokens": 2913,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "Prerna Bal Vikas Higher Secondary School\n\nKusumkhedi Road, Champavati 452 777\n\nFEES COUNTER\n\nFEE RECEIPT\n\nReceipt No: PBV/26-27/2214 Date: 23-12-2026\n\nReceived from: Kishore Lal Rathore\n\nStudent: Kunal Rathore, Class VIII-B\n\nAdm No: PBV/2020/0391\n\n<table><tr><th>Fee head</th><th>Rs.</th></tr><tr><td>Tuition fee Jan-Mar 2027</td><td>5,400.00</td></tr><tr><td>Computer fee</td><td>450.00</td></tr><tr><td>Annual function</td><td>300.00</td></tr><tr><td>Late fine</td><td>0.00</td></tr><tr><td>Total</td><td>6,150.00</td></tr></table>\n\nAMOUNT RECEIVED Rs. 6,150/-\n\nMODE CASH\n\nBALANCE DUE NIL\n\nRupees six thousand one hundred fifty only received towards the fee for the quarter January to March 2027, due by 10-01-2027.\n\nFee once paid is not refundable. Keep this receipt safe; it may be asked for before the annual examination.\n\nCashier\n\nSynthetic set document made for the School evaluation set. Not a real notice.",
+   "seconds": 28.42,
+   "prompt_tokens": 2839,
+   "new_tokens": 311
+  }
+ }
+}

@@ -25,6 +25,18 @@
    "seconds": 21.69,
    "prompt_tokens": 2452,
    "new_tokens": 237
+  },
+  "kind": {
+   "text": "DOCUMENTS",
+   "seconds": 3.35,
+   "prompt_tokens": 2602,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "{\"answer\": \"<illegible_complete></illegible_complete>\"}",
+   "seconds": 3.55,
+   "prompt_tokens": 2526,
+   "new_tokens": 8
   }
  }
 }

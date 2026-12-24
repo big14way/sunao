@@ -1,0 +1,42 @@
+{
+ "id": "b-soc-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"NEELGAGAN CO-OPERATIVE HOUSING SOCIETY LTD\",\n  \"about\": \"Maintenance bill for January to March 2027\",\n  \"addressee\": \"Prakash Jadhav\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 10.55,
+   "prompt_tokens": 2785,
+   "new_tokens": 93
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"NEELGAGAN CO-OPERATIVE HOUSING SOCIETY LTD\",\n  \"about\": \"Maintenance bill for January to March 2027\",\n  \"addressee\": \"Prakash Jadhav\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 10.54,
+   "prompt_tokens": 2785,
+   "new_tokens": 93
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [\"TOTAL PAYABLE\"],\n  \"cut_off\": \"none\"\n}",
+   "seconds": 4.63,
+   "prompt_tokens": 2583,
+   "new_tokens": 20
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.22,
+   "prompt_tokens": 2602,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "15/12/2026",
+   "seconds": 3.43,
+   "prompt_tokens": 2526,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "-----\n<b>NEELGAGAN CO-OPERATIVE HOUSING SOCIETY LTD</b>\nREGD. NO. KTN/HSG/1093/2011\nPLOT 4, SECTOR 2, MADHUVAN NAGAR 226 990\n-----\n\n<b>MAINTENANCE BILL - JANUARY TO MARCH 2027</b>\n\nBILL NO : NG/Q4/2026-27/061      BILL DATE : 15/12/2026\n\nMEMBER\nPrakash Jadhav\nFlat C-302, Wing C\n\n<table><tr><th><b>PARTICULARS</b></th><th><b>RS.</b></th></tr><tr><td>MAINTENANCE @ RS 1,450 X 3 MONTHS</td><td>4,350.00</td></tr><tr><td>SINKING FUND</td><td>300.00</td></tr><tr><td>REPAIR FUND</td><td>600.00</td></tr><tr><td>NON-OCCUPANCY CHARGES</td><td>0.00</td></tr><tr><td>LIFT AMC SHARE</td><td>420.00</td></tr><tr><td>ARREARS (OCT-DEC 2026)</td><td>1,890.00</td></tr><tr><td>INTEREST ON ARREARS @ 21% P.A.</td><td>66.00</td></tr></table><table><tr><td><b>DUE DATE</b></td><td><b>: 10.01.2027</b></td></tr><tr><td><b>TOTAL PAYABLE</b></td><td><b>5,876.00</b></td></tr></table>\n\nINTEREST @ 21% P.A. IS CHARGED ON DUES NOT PAID BY THE DUE DATE (BYE-LAW 72). MEMBERS WITH DUES OF MORE THAN TWO QUARTERS CANNOT VOTE AT THE AGM ON 14.02.2027.\n\nPAY BY CHEQUE, NEFT OR UPI TO THE SOCIETY ACCOUNT NO. 5512 0098 4471. QUOTE YOUR FLAT NO.\n\nLAST RECEIPT : NO. 0412 DATED 05.10.2026 FOR RS. 3,780/-.\n\nHON. TREASURER\nNEELGAGAN CO-OPERATIVE HOUSING SOCIETY LTD\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 47.29,
+   "prompt_tokens": 2452,
+   "new_tokens": 568
+  }
+ }
+}

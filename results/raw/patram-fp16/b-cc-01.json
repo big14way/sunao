@@ -1,0 +1,42 @@
+{
+ "id": "b-cc-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Aakashganga Bank\",\n  \"about\": \"Credit card statement\",\n  \"addressee\": \"Priya Raghavan\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-14\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 8842.0\n}\n```",
+   "seconds": 10.43,
+   "prompt_tokens": 3172,
+   "new_tokens": 81
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Aakashganga Bank\",\n  \"about\": \"Credit card statement\",\n  \"addressee\": \"Priya Raghavan\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-14\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 8842.0\n}\n```",
+   "seconds": 10.4,
+   "prompt_tokens": 3172,
+   "new_tokens": 81
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}",
+   "seconds": 4.86,
+   "prompt_tokens": 2970,
+   "new_tokens": 16
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.74,
+   "prompt_tokens": 2989,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "20 DEC 2026",
+   "seconds": 4.02,
+   "prompt_tokens": 2913,
+   "new_tokens": 6
+  },
+  "plain": {
+   "text": "<img alt=\"Aakashganga Bank logo\"/>\n\nAakashganga Bank\n\nCredit Cards Division · Card services 1800 555 0186 (toll-free)\n\nCREDIT CARD STATEMENT\n\nStatement date: 20 DEC 2026\n\nCard No.: XXXX XXXX XXXX 4417\n\nStatement period: 21 NOV 2026 to 20 DEC 2026\n\nAvailable credit: ₹ 51,158\n\nCard type: Aakash Classic\n\nCredit limit: ₹ 60,000\n\nCash limit: ₹ 12,000\n\nTo,\nPriya Raghavan\n12, Lotus Apartments, 3rd Cross\nMadhuvan Nagar 226 990\n\n<table><tr><th>Date</th><th>Transaction</th><th>Amount (₹)</th></tr><tr><td>24 NOV</td><td>Kirana Bazaar, Madhuvan Nagar</td><td>2,318.00</td></tr><tr><td>02 DEC</td><td>Railway reservation, Kanakpet Jn</td><td>1,465.00</td></tr><tr><td>05 DEC</td><td>Payment received, thank you</td><td>6,214.00 (credit)</td></tr><tr><td>09 DEC</td><td>Fuel station, NH bypass</td><td>2,000.00</td></tr><tr><td>14 DEC</td><td>Mobile recharge</td><td>599.00</td></tr><tr><td>18 DEC</td><td>Saree Sadan, Main Market</td><td>2,460.00</td></tr></table><table><tr><th>Previous balance</th><th>Payments</th><th>Purchases</th><th>Fees and interest</th></tr><tr><td>6,214.00</td><td>6,214.00</td><td>8,842.00</td><td>0.00</td></tr></table>\n\nTotal amount due: ₹ 8,842.00\n\nPayment due date: 14 JAN 2027\n\nMinimum amount due: ₹ 450.00\n\nPay the total amount due by the payment due date to pay no interest. If you pay only the minimum amount due, the card stays active but interest at 3.6% a month is charged on the unpaid balance from the date of each purchase. A late payment fee of ₹ 500 applies if less than the minimum is received.\n\nPay by net banking, UPI, at any Aakashganga Bank branch or through the card app.\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 50.85,
+   "prompt_tokens": 2839,
+   "new_tokens": 585
+  }
+ }
+}

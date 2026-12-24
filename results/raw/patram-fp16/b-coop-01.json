@@ -1,0 +1,42 @@
+{
+ "id": "b-coop-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"EKTA NAGRIK SAHAKARI SAKH SANSTHA MARYADIT\",\n  \"about\": \"SADASYA SUCHNA - SHARE RASHI EVAM KISHT BAKAYA\",\n  \"addressee\": \"SADASYA\",\n  \"action\": \"pay\",\n  \"date\": \"2027-02-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 5998\n}\n```",
+   "seconds": 12.82,
+   "prompt_tokens": 3172,
+   "new_tokens": 110
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"EKTA NAGRIK SAHAKARI SAKH SANSTHA MARYADIT\",\n  \"about\": \"SADASYA SUCHNA - SHARE RASHI EVAM KISHT BAKAYA\",\n  \"addressee\": \"SADASYA\",\n  \"action\": \"pay\",\n  \"date\": \"2027-02-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 5998\n}\n```",
+   "seconds": 12.81,
+   "prompt_tokens": 3172,
+   "new_tokens": 110
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}\n```",
+   "seconds": 5.17,
+   "prompt_tokens": 2970,
+   "new_tokens": 20
+  },
+  "kind": {
+   "text": "RECEIPT",
+   "seconds": 3.99,
+   "prompt_tokens": 2989,
+   "new_tokens": 5
+  },
+  "issued": {
+   "text": "19/12/2026",
+   "seconds": 4.07,
+   "prompt_tokens": 2913,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "<b>EKTA NAGRIK SAHAKARI SAKH SANSTHA MARYADIT</b>\n\nPANJIYAN KR. KTN/SAKH/0418 - BAZAR CHOWK, KETAKINAGAR 458 990\n\n<b>SADASYA SUCHNA - SHARE RASHI EVAM KISHT BAKAYA</b>\n\nPATRA KR. : ENS/2026-27/317 DINANK : 19/12/2026\nSADASYA KR. : M-04418 RIN KHATA KR. : L/2025/0771\n\nSADASYA\nManoj Baghel\nGram Semalbardi, Kumhar Mohalla\nTehsil Ketakinagar\n\nAADARNIYA SADASYA, SANSTHA KI AAMSABHA (12/10/2026) KE NIRNAY KE ANUSAR HAR SADASYA KI SHARE RASHI KAM SE KAM RS. 2,000 HONI CHAHIYE. AAPKI SHARE RASHI ABHI RS. 1,000 HAI.\n\n<table><tr><th></th><th>RASHI RS.</th></tr><tr><td><b>VIVARAN</b></td><td>1,000.00</td></tr><tr><td>SHARE RASHI (KAMI)</td><td>2,450.00</td></tr><tr><td>RIN KISHT NOV-2026 (BAKAYA)</td><td>2,450.00</td></tr><tr><td>RIN KISHT DEC-2026 (BAKAYA)</td><td>98.00</td></tr><tr><td>DAND BYAJ</td><td>5,998.00</td></tr><tr><td>KUL</td><td></td></tr></table>\n\nGRAM SEMALBARDI KE SADASYON KE LIYE VASOOLI SHIVIR NEECHE DIYE DIN AUR SAMAY PAR LAGEGA. RASHI SIRF SHIVIR MEIN SANSTHA KE CASHIER KO HI DEIN, KISI AGENT KO NAHIN. RASEED AVASHYA LEIN.\n\nSHIVIR DINANK : 20/01/2027 SAMAY : 11:00 BAJE\nSTHAN : PANCHAYAT BHAVAN, SEMALBARDI\nJAMA KARNE YOGYA RASHI : RS 5,998 only\n\nSHIVIR MEIN BAKAYA JAMA NA HONE PAR 10/02/2027 KO VASOOLI KARYAVAH SHURU HOGI AUR JAMANATDAR KO BHI SUCHNA DI JAYEGI.\n\nAAPKA PICHHLA BHUGTAN : RS 2,450 DINANK 07/10/2026.\n\nPRABANDHAK\nEKTA NAGRIK SAHAKARI SAKH SANSTHA MARYADIT\n\nSynthetic test document made for the Suchao evaluation set. Not a real notice.",
+   "seconds": 58.94,
+   "prompt_tokens": 2839,
+   "new_tokens": 682
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "b-fee-02",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Prerna Bal Vikas Higher Secondary School\",\n  \"about\": \"Fee receipt for the quarter January to March 2027\",\n  \"addressee\": \"Kishore Lal Rathore\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 0\n}\n```",
+   "seconds": 10.45,
+   "prompt_tokens": 3172,
+   "new_tokens": 90
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Prerna Bal Vikas Higher Secondary School\",\n  \"about\": \"Fee receipt for the quarter January to March 2027\",\n  \"addressee\": \"Kishore Lal Rathore\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 0\n}\n```",
+   "seconds": 10.46,
+   "prompt_tokens": 3172,
+   "new_tokens": 90
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.97,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "RECEIPT",
+   "seconds": 4.54,
+   "prompt_tokens": 2989,
+   "new_tokens": 5
+  },
+  "issued": {
+   "text": "23-12-2026",
+   "seconds": 4.58,
+   "prompt_tokens": 2913,
+   "new_tokens": 7
+  }
+ }
+}

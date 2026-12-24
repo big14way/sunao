@@ -1,0 +1,36 @@
+{
+ "id": "b-court-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"District Consumer Disputes Redressal Commission, Champavati\",\n  \"about\": \"Notice of hearing for a defective refrigerator complaint\",\n  \"addressee\": \"Hemant Joshi\",\n  \"action\": \"go\",\n  \"date\": \"2027-02-02\",\n  \"time\": null,\n  \"place\": \"Court Hall, District Consumer Commission, Collectorate Annexe\",\n  \"amount\": null\n}",
+   "seconds": 9.98,
+   "prompt_tokens": 2785,
+   "new_tokens": 97
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"District Consumer Disputes Redressal Commission, Champavati\",\n  \"about\": \"Notice of hearing for a defective refrigerator complaint\",\n  \"addressee\": \"Hemant Joshi\",\n  \"action\": \"go\",\n  \"date\": \"2027-02-02\",\n  \"time\": null,\n  \"place\": \"Court Hall, District Consumer Commission, Collectorate Annexe\",\n  \"amount\": null\n}",
+   "seconds": 9.96,
+   "prompt_tokens": 2785,
+   "new_tokens": 97
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"Date of hearing\"], \"cut_off\": \"none\"}",
+   "seconds": 4.63,
+   "prompt_tokens": 2583,
+   "new_tokens": 16
+  },
+  "kind": {
+   "text": "APPOINTMENT",
+   "seconds": 3.86,
+   "prompt_tokens": 2602,
+   "new_tokens": 4
+  },
+  "issued": {
+   "text": "18.12.2026",
+   "seconds": 3.85,
+   "prompt_tokens": 2526,
+   "new_tokens": 7
+  }
+ }
+}

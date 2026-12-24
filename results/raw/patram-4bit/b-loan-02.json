@@ -1,0 +1,36 @@
+{
+ "id": "b-loan-02",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Champak Finance and Leasing Ltd\",\n  \"about\": \"Loan closure and No Objection Certificate - two-wheeler loan\",\n  \"addressee\": \"Vinod Kumar Saxena\",\n  \"action\": \"none\",\n  \"date\": \"2026-12-21\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 0\n}\n```",
+   "seconds": 6.6,
+   "prompt_tokens": 1341,
+   "new_tokens": 91
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Champak Finance and Leasing Ltd\",\n  \"about\": \"Loan closure and No Objection Certificate - two-wheeler loan\",\n  \"addressee\": \"Vinod Kumar Saxena\",\n  \"action\": \"none\",\n  \"date\": \"2026-12-21\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 0\n}\n```",
+   "seconds": 9.64,
+   "prompt_tokens": 2785,
+   "new_tokens": 91
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 2.04,
+   "prompt_tokens": 1139,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "INFORMATION",
+   "seconds": 1.62,
+   "prompt_tokens": 1158,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "21 December 2026",
+   "seconds": 1.68,
+   "prompt_tokens": 1082,
+   "new_tokens": 6
+  }
+ }
+}

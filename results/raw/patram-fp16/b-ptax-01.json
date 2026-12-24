@@ -1,0 +1,42 @@
+{
+ "id": "b-ptax-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Champavati Municipal Corporation\",\n  \"about\": \"Final notice for arrears of property tax\",\n  \"addressee\": \"Nazia Parveen\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-31\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 6000.0\n}\n```",
+   "seconds": 9.24,
+   "prompt_tokens": 2355,
+   "new_tokens": 88
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Champavati Municipal Corporation\",\n  \"about\": \"Final notice for arrears of property tax\",\n  \"addressee\": \"Nazia Parveen\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-31\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 6000.0\n}\n```",
+   "seconds": 9.25,
+   "prompt_tokens": 2355,
+   "new_tokens": 88
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [],\n  \"cut_off\": \"bottom\"\n}",
+   "seconds": 3.56,
+   "prompt_tokens": 2153,
+   "new_tokens": 16
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 2.52,
+   "prompt_tokens": 2172,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "19/12/2026",
+   "seconds": 2.84,
+   "prompt_tokens": 2096,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "<img alt=\"Champavati Municipal Corporation logo, a stylized 'च' inside a circle.\"/>\n\nChampavati Municipal Corporation\n\nProperty Tax Department, Ward Office No. 5, Station Road, Champavati 452 777\n\n<u>FINAL NOTICE FOR ARREARS OF PROPERTY TAX</u>\n\nNotice No. CPMC/PTX/W5/ARR/2026/0883\n\nDate: 19/12/2026\n\nTo,\nNazia Parveen\nH. No. 31/B, Teen Batti Road\nChampavati 452 777\n\nProperty No. W05/C/01182. Annual rateable value: ₹ 18,400. Use: Residential, ground plus one floor.\n\nOur records show that the property tax for the following years has not been paid, although demand notices were served on 14/05/2025 and 12/05/2026 and a reminder on 02/09/2026:\n\n<table><tr><th>Year</th><th>Tax (₹)</th><th>Interest up to 31/12/2026 (₹)</th></tr><tr><td>2024-25</td><td>2,760.00</td><td>662.40</td></tr><tr><td>2025-26</td><td>2,940.00</td><td>352.80</td></tr><tr><td>2026-27</td><td>3,120.00</td><td>93.60</td></tr></table>\n\nInterest at 1% per month continues to run on the unpaid tax. The amount below includes interest up to the last date and the notice fee.\n\nThis is the last notice before coercive recovery. Tax can be paid at any ward office, at a citizen facilitation centre or online on the Corporation's portal.",
+   "seconds": 32.36,
+   "prompt_tokens": 2022,
+   "new_tokens": 402
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "b-ration-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Food and Civil Supplies Office, Champavati Block\",\n  \"about\": \"Food card e-kayi se surana\",\n  \"addressee\": \"Shabnam Bano\",\n  \"action\": \"submit\",\n  \"date\": \"2027-04-10\",\n  \"time\": null,\n  \"place\": \"Dhokan No. 14, Chhatar Chowk\",\n  \"amount\": 68\n}\n```",
+   "seconds": 11.36,
+   "prompt_tokens": 3172,
+   "new_tokens": 103
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Food and Civil Supplies Office, Champavati Block\",\n  \"about\": \"e-Khatai Sathi Surpan\",\n  \"addressee\": \"Shabnam Bano\",\n  \"action\": \"pay\",\n  \"date\": \"2027-04-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 14\n}\n```",
+   "seconds": 10.44,
+   "prompt_tokens": 3172,
+   "new_tokens": 89
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.99,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "DOCUMENTS",
+   "seconds": 4.42,
+   "prompt_tokens": 2989,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "24/12/2026",
+   "seconds": 4.57,
+   "prompt_tokens": 2913,
+   "new_tokens": 7
+  }
+ }
+}

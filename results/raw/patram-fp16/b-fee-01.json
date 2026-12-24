@@ -1,0 +1,42 @@
+{
+ "id": "b-fee-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Navankur Public School\",\n  \"about\": \"Fee demand slip for Term III\",\n  \"addressee\": \"Ritu Agarwal\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-15\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 10820\n}\n```",
+   "seconds": 10.51,
+   "prompt_tokens": 3172,
+   "new_tokens": 82
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Navankur Public School\",\n  \"about\": \"Fee demand slip for Term III\",\n  \"addressee\": \"Ritu Agarwal\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-15\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 10820\n}\n```",
+   "seconds": 10.48,
+   "prompt_tokens": 3172,
+   "new_tokens": 82
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.53,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.75,
+   "prompt_tokens": 2989,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "21/12/2026",
+   "seconds": 4.1,
+   "prompt_tokens": 2913,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "<b>NAVANKUR PUBLIC SCHOOL</b>\n\nSENIOR SECONDARY - MADHUVAN NAGAR 226 990\nACCOUNTS SECTION\n\n<b>FEE DEMAND SLIP - TERM III (JAN-MAR 2027)</b>\n\nSLIP NO : NPS/FD/26-27/T3/0391                      DATE : 21/12/2026\nADM NO : NPS/2019/1187                      CLASS : VI-C\n\nPARENT / GUARDIAN\n\nRitu Agarwal (mother of Kabir Agarwal)\n12, Gulab Vatika, Sector 3\nMadhuvan Nagar 226 990\n\n<table><tr><th><b>FEE HEAD</b></th><th><b>RS.</b></th></tr><tr><td>TUITION FEE (JAN-MAR)</td><td>7,800.00</td></tr><tr><td>SMART CLASS FEE</td><td>600.00</td></tr><tr><td>ANNUAL EXAMINATION FEE</td><td>500.00</td></tr><tr><td>TRANSPORT (ROUTE 4, OPTED)</td><td>2,700.00</td></tr><tr><td>LESS: SIBLING CONCESSION 10% ON TUITION</td><td>-780.00</td></tr><tr><td><b>TOTAL</b></td><td><b>10,820.00</b></td></tr></table><table><tr><td><b>AMOUNT PAYABLE</b></td><td><b>: RS 10,820 ONLY</b></td></tr><tr><td><b>LAST DATE</b></td><td><b>: 15/01/27</b></td></tr><tr><td><b>WITH LATE FINE</b></td><td><b>: RS 11,320 (16/01/27 TO 31/01/27)</b></td></tr></table>\n\nAFTER 31/01/27 THE STUDENT'S NAME WILL BE STRUCK OFF THE ROLLS. RE-ADMISSION FEE RS. 2,000/-.\nPAY AT THE SCHOOL ACCOUNTS WINDOW (8:00 TO 11:30 AM) OR ON THE PARENT APP. CHEQUE IN FAVOUR OF\n'NAVANKUR PUBLIC SCHOOL'. LAST TERM'S FEE RS 10,820 RECEIVED ON 08/10/26.\nOPTIONAL: CLASS VI TRIP TO THE REGIONAL SCIENCE PARK ON 05/02/27, RS 900. PAY SEPARATELY AT THE CLASS\nTEACHER'S DESK ONLY IF YOUR WARD IS GOING.\n\nACCOUNTANT\nNAVANKUR PUBLIC SCHOOL\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 53.83,
+   "prompt_tokens": 2839,
+   "new_tokens": 621
+  }
+ }
+}

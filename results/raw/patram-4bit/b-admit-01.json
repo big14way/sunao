@@ -1,0 +1,36 @@
+{
+ "id": "b-admit-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Rajya Gramin Sewa Chayan Mandal\",\n  \"about\": \"Gram Sewak Examination 2026\",\n  \"addressee\": \"Ganesh Murthy\",\n  \"action\": \"go\",\n  \"date\": \"2027-02-07\",\n  \"time\": \"12:30\",\n  \"place\": \"Ketaknagar Polytechnic College, Lab Block 2, Bypass Road, Ketakinagar\",\n  \"amount\": 0\n}\n```",
+   "seconds": 7.67,
+   "prompt_tokens": 1341,
+   "new_tokens": 111
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Rajya Gramin Sewa Chayan Mandal\",\n  \"about\": \"Gram Sewak Examination 2026\",\n  \"addressee\": \"Ganesh Murthy\",\n  \"action\": \"go\",\n  \"date\": \"2027-02-07\",\n  \"time\": \"12:30\",\n  \"place\": \"Ketaknagar Polytechnic College, Lab Block 2, Bypass Road, Ketakinagar\",\n  \"amount\": 0\n}\n```",
+   "seconds": 10.92,
+   "prompt_tokens": 2785,
+   "new_tokens": 111
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 2.04,
+   "prompt_tokens": 1139,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "APPOINTMENT",
+   "seconds": 1.68,
+   "prompt_tokens": 1158,
+   "new_tokens": 4
+  },
+  "issued": {
+   "text": "NONE",
+   "seconds": 1.49,
+   "prompt_tokens": 1082,
+   "new_tokens": 2
+  }
+ }
+}

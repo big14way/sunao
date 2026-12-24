@@ -1,0 +1,42 @@
+{
+ "id": "b-appt-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Shubhankar Surgical Hospital\",\n  \"about\": \"Admission advice for knee replacement surgery\",\n  \"addressee\": \"Geeta Rani\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-11\",\n  \"time\": \"07:30\",\n  \"place\": \"ADMISSION DESK, GROUND FLOOR, BLOCK A\",\n  \"amount\": 95000\n}\n```",
+   "seconds": 11.0,
+   "prompt_tokens": 2785,
+   "new_tokens": 99
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Shubhankar Surgical Hospital\",\n  \"about\": \"Admission advice for knee replacement surgery\",\n  \"addressee\": \"Geeta Rani\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-11\",\n  \"time\": \"07:30\",\n  \"place\": \"ADMISSION DESK, GROUND FLOOR, BLOCK A\",\n  \"amount\": 95000\n}\n```",
+   "seconds": 11.0,
+   "prompt_tokens": 2785,
+   "new_tokens": 99
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.0,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "INFORMATION",
+   "seconds": 3.3,
+   "prompt_tokens": 2602,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "NONE",
+   "seconds": 3.03,
+   "prompt_tokens": 2526,
+   "new_tokens": 2
+  },
+  "plain": {
+   "text": "Shubhankar Surgical Hospital\n\nStation Road, Haripur Khurd 134 118\n\nADMISSION DESK 0171 555 0133\n\nADMISSION ADVICE\n\nUHID: SSH-26-07741\n\nPatient: Geeta Rani Age/Sex: 63 / F\n\nProcedure: Right knee replacement\n\nSurgeon: Dr. P. Sethi\n\n<b>REPORT FOR ADMISSION ON : 11/01/2027 (Monday)</b>\n\n<b>REPORTING TIME : 07:30 AM</b>\n\n<b>REPORT AT : ADMISSION DESK, GROUND FLOOR, BLOCK A</b>\n\nNothing to eat or drink after 10 PM on 10/01/2027.\n\nBring all reports, X-rays and current medicines.\n\n<table><tr><th><b>PACKAGE</b></th><th><b>Rs.</b></th></tr><tr><td>Knee replacement package, general ward</td><td>1,45,000.00</td></tr><tr><td>Advance paid 18/12/2026 (Rcpt 8812)</td><td>-50,000.00</td></tr><tr><td>Balance, payable at discharge</td><td>95,000.00</td></tr></table>\n\nSurgery is planned for 12/01/2027. Expected stay 5 days. The balance is paid at the billing counter on the day of discharge, after insurance approval if any.\n\nIf you cannot come on this date, call the admission desk at least 2 days before so that the bed can be given to another patient.\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 31.08,
+   "prompt_tokens": 2452,
+   "new_tokens": 364
+  }
+ }
+}

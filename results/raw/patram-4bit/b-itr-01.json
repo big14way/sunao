@@ -1,0 +1,36 @@
+{
+ "id": "b-itr-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Income Tax Office, Ward 2(1), Ketakinagar\",\n  \"about\": \"Intimation under Section 143(1) for Assessment Year 2026-27\",\n  \"addressee\": \"Jagdish Prasad Nema\",\n  \"action\": \"none\",\n  \"date\": \"2026-12-16\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": null\n}",
+   "seconds": 10.91,
+   "prompt_tokens": 3172,
+   "new_tokens": 97
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Income Tax Office, Ward 2(1), Ketakinagar\",\n  \"about\": \"Intimation under Section 143(1) for Assessment Year 2026-27\",\n  \"addressee\": \"Jagdish Prasad Nema\",\n  \"action\": \"none\",\n  \"date\": \"2026-12-16\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": null\n}",
+   "seconds": 10.88,
+   "prompt_tokens": 3172,
+   "new_tokens": 97
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.94,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "INFORMATION",
+   "seconds": 4.39,
+   "prompt_tokens": 2989,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "16 December 2026",
+   "seconds": 4.51,
+   "prompt_tokens": 2913,
+   "new_tokens": 6
+  }
+ }
+}

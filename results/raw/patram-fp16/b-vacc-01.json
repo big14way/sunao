@@ -1,0 +1,42 @@
+{
+ "id": "b-vacc-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Prathmik Swasthya Kendra Kusumkhedi\",\n  \"about\": \"Swasthya Shivir - Parchi\",\n  \"addressee\": \"Asha Kumari Sahu\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-12\",\n  \"time\": \"09:30\",\n  \"place\": \"Anganwadi Kendra No. 3, Kusumkhedi\",\n  \"amount\": null\n}\n```",
+   "seconds": 12.97,
+   "prompt_tokens": 3172,
+   "new_tokens": 112
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Prathmik Swasthya Kendra Kusumkhedi\",\n  \"about\": \"Swasthya Shivir - Parchi\",\n  \"addressee\": \"Asha Kumari Sahu\",\n  \"action\": \"go\",\n  \"date\": \"2026-12-29\",\n  \"time\": \"09:30\",\n  \"place\": \"Anganwadi Kendra No. 3, Kusumkhedi\",\n  \"amount\": null\n}\n```",
+   "seconds": 12.95,
+   "prompt_tokens": 3172,
+   "new_tokens": 112
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}",
+   "seconds": 4.86,
+   "prompt_tokens": 2970,
+   "new_tokens": 16
+  },
+  "kind": {
+   "text": "APPOINTMENT",
+   "seconds": 3.9,
+   "prompt_tokens": 2989,
+   "new_tokens": 4
+  },
+  "issued": {
+   "text": "NONE",
+   "seconds": 3.65,
+   "prompt_tokens": 2913,
+   "new_tokens": 2
+  },
+  "plain": {
+   "text": "<img alt=\"Logo of Prathmik Swasthya Kendra Kusumkhedi, featuring a green circle with a white plus sign inside.\"/>\n\n<b>Prathmik Swasthya Kendra Kusumkhedi</b>\n\nVikaskhand Champavati - Swasthya Vibhag\n\n<b>TEEKAKARAN AVAM SWASTHYA SHIVIR - PARCHI</b><table><tr><td>Mata ka naam</td><td>Asha Kumari Sahu</td></tr><tr><td>Bachche ki umra</td><td>9 maah</td></tr><tr><td>MCP card kr.</td><td>MCP/KSK/2026/0418</td></tr><tr><td>Teeka</td><td>Khasra-Rubella (MR-1), Vitamin A pehli khurak</td></tr><tr><td>Shivir ki tareekh</td><td>29/12/2026 (Mangalvar)</td></tr><tr><td>Pahunchne ka samay</td><td>subah 9:30 baje</td></tr><tr><td>Sthan</td><td>Anganwadi Kendra No. 3, Kusumkhedi</td></tr></table>\n\nTeekakaran muft hal. Kol shulk nahin dena hal.\n\n1. MCP card (Mamta card) saath laayein.\n2. Bachche ko halka khana khila kar laayein.\n3. Teeka ke baad 30 minute kendra par rukna zaroori hai.\n4. Agla teeka (DPT booster) 16 maah ki umra par lagega.\n\nAgar is din na aa sakein to agla shivir 12/01/2027 ko lagega. Jaankari ke liye ASHA karyakarta se sampark karein: 55320 88147.\n\nANM / Swasthya Karyakarta\nPrathmik Swasthya Kendra Kusumkhedi\n\nSynthetic test document made for the Swasthya evaluation set. Not a real notice.",
+   "seconds": 42.23,
+   "prompt_tokens": 2839,
+   "new_tokens": 480
+  }
+ }
+}

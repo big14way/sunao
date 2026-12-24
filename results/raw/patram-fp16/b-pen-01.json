@@ -1,0 +1,42 @@
+{
+ "id": "b-pen-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"District Treasury Office, Champavati\",\n  \"about\": \"Life Certificate Notice\",\n  \"addressee\": \"Arvind Tiwari\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-02\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 31450\n}\n```",
+   "seconds": 9.67,
+   "prompt_tokens": 2785,
+   "new_tokens": 82
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"District Treasury Office, Champavati\",\n  \"about\": \"Life Certificate Notice\",\n  \"addressee\": \"Arvind Tiwari\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-02\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 31450\n}\n```",
+   "seconds": 9.65,
+   "prompt_tokens": 2785,
+   "new_tokens": 82
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.02,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "DOCUMENTS",
+   "seconds": 3.28,
+   "prompt_tokens": 2602,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "20.12.2026",
+   "seconds": 3.43,
+   "prompt_tokens": 2526,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "<img alt=\"Logo of the District Treasury Office, Champavati, featuring the word 'को' (Ko) inside a circle.\"/>\n\nDistrict Treasury Office, Champavati\n\nजिला कोषालय, चंपावती\n\nपेंशन शाखा / Pension Section · कलेक्टोरेट परिसर, चंपावती\n\n<u>जीवन प्रमाण पत्र जमा करने हेतु सूचना / LIFE CERTIFICATE NOTICE</u>\n\nक्रमांक / No. को/पै/2026/4471\n\nदिनांक / Date: 20.12.2026\n\nप्रति,\n\nArvind Tiwari\n\nसेवानिवृत्त प्रधानाध्यापक, मकान नं. 9, शिवाजी वार्ड\n\nचंपावती 452 777\n\nपी.पी.ओ. क्रमांक / PPO No.: PPO/CHV/2014/01187\n\nमासिक पेंशन / Monthly pension: ₹ 31,450\n\nशासन के नियमानुसार प्रत्येक पेंशनभोगी को प्रति वर्ष जीवन प्रमाण पत्र देना अनिवार्य है। हमारे अभिलेख के अनुसार वर्ष 2026-27 का आपका जीवन प्रमाण पत्र अभी तक प्राप्त नहीं हुआ है।\n\nकृपया अपना जीवन प्रमाण पत्र 31.01.2027 तक जमा करें। जीवन प्रमाण पत्र उस बैंक शाखा में जहाँ आपकी पेंशन जमा होती है, या जिला कोषालय में, या आधार से ऑनलाइन (डिजिटल जीवन प्रमाण) – किसी भी तरीके से दिया जा सकता है।\n\nनिर्धारित तिथि तक जीवन प्रमाण पत्र प्राप्त न होने पर फरवरी 2027 की पेंशन, जो 01.03.2027 को देय है, रोक दी जाएगी। जनवरी 2027 की पेंशन 01.02.2027 को सामान्य रूप से दी जाएगी।\n\nयदि आपने जीवन प्रमाण पत्र पहले ही जमा कर दिया है तो इस सूचना पर ध्यान न दें। इस कार्य के लिए कोई शुल्क नहीं है।\n\nजिला कोषालय अधिकारी / District Treasury Officer\nचंपावती\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 81.66,
+   "prompt_tokens": 2452,
+   "new_tokens": 989
+  }
+ }
+}

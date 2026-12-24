@@ -25,6 +25,18 @@
    "seconds": 32.57,
    "prompt_tokens": 2452,
    "new_tokens": 373
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 2.98,
+   "prompt_tokens": 2602,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "{\"answer\": \"<illegible_complete></illegible_complete>\"}",
+   "seconds": 3.28,
+   "prompt_tokens": 2526,
+   "new_tokens": 8
   }
  }
 }

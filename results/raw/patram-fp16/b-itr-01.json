@@ -1,0 +1,42 @@
+{
+ "id": "b-itr-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Income Tax Office, Ward 2(1), Ketakinagar\",\n  \"about\": \"Intimation under Section 143(1) for Assessment Year 2026-27\",\n  \"addressee\": \"Jagdish Prasad Nema\",\n  \"action\": \"none\",\n  \"date\": \"2026-12-16\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 0\n}\n```",
+   "seconds": 12.16,
+   "prompt_tokens": 3172,
+   "new_tokens": 102
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Income Tax Office, Ward 2(1), Ketakinagar\",\n  \"about\": \"Intimation under Section 143(1) for Assessment Year 2026-27\",\n  \"addressee\": \"Jagdish Prasad Nema\",\n  \"action\": \"none\",\n  \"date\": \"2026-12-16\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 0\n}\n```",
+   "seconds": 12.15,
+   "prompt_tokens": 3172,
+   "new_tokens": 102
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.54,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "INFORMATION",
+   "seconds": 3.83,
+   "prompt_tokens": 2989,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "16 December 2026",
+   "seconds": 4.0,
+   "prompt_tokens": 2913,
+   "new_tokens": 6
+  },
+  "plain": {
+   "text": "Income Tax Office, Ward 2(1), Ketakinagar\n\nAaykar Bhawan, Civil Lines\nKetakinagar 458 990\n\n<b>Subject: Intimation under Section 143(1) for Assessment Year 2026-27</b>\n\nRef: ITO/W2(1)/KTN/143(1)/2026-27/5518\n\nDate: 16 December 2026\n\nTo,\n\nJagdish Prasad Nema\n17, Shanti Vihar, Bairagarh Road\nKetakinagar 458 990\n\nPAN: ZZZZZ9999Z. Status: Individual. Return filed on 28/07/2026, acknowledgement no. 118204477150726.\n\nYour return of income for the assessment year 2026-27 has been processed. The figures as per your return and as processed are given below.\n\n<table><tr><th>Particulars</th><th>As per return (₹)</th><th>As processed (₹)</th></tr><tr><td>Gross total income</td><td>7,84,300</td><td>7,84,300</td></tr><tr><td>Deductions (Chapter VI-A)</td><td>1,50,000</td><td>1,50,000</td></tr><tr><td>Total income</td><td>6,34,300</td><td>6,34,300</td></tr><tr><td>Tax payable including cess</td><td>18,894</td><td>18,894</td></tr><tr><td>TDS and advance tax paid</td><td>23,104</td><td>23,104</td></tr><tr><td>Refund due</td><td>4,210</td><td>4,210</td></tr></table>\n\n<b>Net amount refundable: ₹ 4,210, with interest under Section 244A of ₹ 126. No demand is payable.</b>\n\nThe refund of ₹ 4,336 will be credited to your pre-validated bank account ending 2287 within 30 days. You do not need to reply to this intimation or visit this office.\n\nIf you disagree with the computation you may file a rectification request online; otherwise no action is required from you.\n\nIncome Tax Officer\nWard 2(1), Ketakinagar\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 46.84,
+   "prompt_tokens": 2839,
+   "new_tokens": 536
+  }
+ }
+}

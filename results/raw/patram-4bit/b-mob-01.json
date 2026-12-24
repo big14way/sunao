@@ -1,0 +1,36 @@
+{
+ "id": "b-mob-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Vaayu Telecom Ltd\",\n  \"about\": \"Postpaid bill / tax invoice\",\n  \"addressee\": \"Deepa Nair\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-02\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 8.77,
+   "prompt_tokens": 2785,
+   "new_tokens": 78
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Vaayu Telecom Ltd\",\n  \"about\": \"Postpaid bill / tax invoice\",\n  \"addressee\": \"Deepa Nair\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-02\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 8.77,
+   "prompt_tokens": 2785,
+   "new_tokens": 78
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"Amount payable\"], \"cut_off\": \"none\"}",
+   "seconds": 4.58,
+   "prompt_tokens": 2583,
+   "new_tokens": 15
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.74,
+   "prompt_tokens": 2602,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "09-Dec-2026",
+   "seconds": 3.8,
+   "prompt_tokens": 2526,
+   "new_tokens": 6
+  }
+ }
+}

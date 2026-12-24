@@ -1,0 +1,42 @@
+{
+ "id": "b-ins-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Dhruv Tara Health Insurance Co. Ltd\",\n  \"about\": \"Renewal notice for family health policy\",\n  \"addressee\": \"Mahesh Chaudhary\",\n  \"action\": \"pay\",\n  \"date\": \"2027-02-17\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 23126.0\n}",
+   "seconds": 10.14,
+   "prompt_tokens": 2785,
+   "new_tokens": 88
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Dhruv Tara Health Insurance Co. Ltd\",\n  \"about\": \"Renewal notice for family health policy\",\n  \"addressee\": \"Mahesh Chaudhary\",\n  \"action\": \"pay\",\n  \"date\": \"2027-02-17\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 23126.0\n}",
+   "seconds": 10.12,
+   "prompt_tokens": 2785,
+   "new_tokens": 88
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"Renewal due date\"], \"cut_off\": \"none\"}",
+   "seconds": 4.48,
+   "prompt_tokens": 2583,
+   "new_tokens": 18
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.24,
+   "prompt_tokens": 2602,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "{\"answer\": \"<illegible_complete></illegible_complete>\"}",
+   "seconds": 3.53,
+   "prompt_tokens": 2526,
+   "new_tokens": 8
+  },
+  "plain": {
+   "text": "<img alt=\"Dhruv Tara Health Insurance Co. Ltd logo\"/>\n\nDhruv Tara Health Insurance Co. Ltd\n\nRenewals Desk, 2nd Floor, Anand Plaza, Ketakinagar 458 990 · Toll-free 1800 555 0147\n\nRENEWAL NOTICE - FAMILY HEALTH POLICY\n\nNotice date: 17/12/2026\n\nPolicy No.: DTH/FH/2024/0091187\n\nSum insured: ₹ 5,00,000\n\nFirst issued: 2024 (renewed yearly)\n\nPlan: Parivar Raksha Floater\n\nMembers covered: 3 (self, spouse, son)\n\nAgent code: DT-7718\n\nTo,\nMahesh Chaudhary\nC-17, Shivalik Enclave\nKetakinagar 458 990\n\n<table><tr><th>Premium details</th><th>Amount (₹)</th></tr><tr><td>Base premium (3 members)</td><td>18,420.00</td></tr><tr><td>Loading for age band change (61+)</td><td>2,210.00</td></tr><tr><td>No-claim discount (5%)</td><td>-1,031.50</td></tr><tr><td>GST @ 18%</td><td>3,527.73</td></tr><tr><td>Rounding</td><td>-0.23</td></tr></table>\n\nNo-claim bonus earned: sum insured increased by ₹ 50,000 for the next year at no cost.\n\nRenewal premium payable: ₹ 23,126.00\n\nRenewal due date: 17-Feb-2027\n\nIf you cannot renew by the due date you may still renew up to 17-Feb-2027, but any illness or hospitalisation during the break is not covered. After 17-Feb-2027 the policy cannot be renewed and the waiting periods for existing illnesses will start again on a new policy.\n\nPay online, by UPI, at any Dhruv Tara branch or through your agent. Ignore this notice if already paid. Premium paid is eligible for deduction under Section 80D of the Income-tax Act.\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 40.82,
+   "prompt_tokens": 2452,
+   "new_tokens": 487
+  }
+ }
+}

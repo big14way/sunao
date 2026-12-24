@@ -1,0 +1,36 @@
+{
+ "id": "b-ptax-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Champavati Municipal Corporation\",\n  \"about\": \"Final notice for arrears of property tax\",\n  \"addressee\": \"Nazia Parveen\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-31\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 6600.0\n}\n```",
+   "seconds": 8.39,
+   "prompt_tokens": 2355,
+   "new_tokens": 88
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Champavati Municipal Corporation\",\n  \"about\": \"Final notice for arrears of property tax\",\n  \"addressee\": \"Nazia Parveen\",\n  \"action\": \"pay\",\n  \"date\": \"2026-12-31\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 6606.0\n}\n```",
+   "seconds": 8.4,
+   "prompt_tokens": 2355,
+   "new_tokens": 88
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [],\n  \"cut_off\": \"bottom\"\n}",
+   "seconds": 3.76,
+   "prompt_tokens": 2153,
+   "new_tokens": 16
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 2.9,
+   "prompt_tokens": 2172,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "19/12/2026",
+   "seconds": 3.15,
+   "prompt_tokens": 2096,
+   "new_tokens": 7
+  }
+ }
+}

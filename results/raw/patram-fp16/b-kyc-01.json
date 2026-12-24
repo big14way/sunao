@@ -1,0 +1,42 @@
+{
+ "id": "b-kyc-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Swarnadeep Bank\",\n  \"about\": \"PAN not available in your account\",\n  \"addressee\": \"Rajesh Gowda\",\n  \"action\": \"submit\",\n  \"date\": \"2027-02-28\",\n  \"time\": null,\n  \"place\": \"Tank Bund Road Branch, Kanakpet\",\n  \"amount\": 1296.0\n}\n```",
+   "seconds": 7.75,
+   "prompt_tokens": 1341,
+   "new_tokens": 93
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Swarnadeep Bank\",\n  \"about\": \"PAN not available in your account\",\n  \"addressee\": \"Rajesh Gowda\",\n  \"action\": \"submit\",\n  \"date\": \"2027-02-28\",\n  \"time\": null,\n  \"place\": \"Tank Bund Road Branch, Kanakpet\",\n  \"amount\": null\n}\n```",
+   "seconds": 10.21,
+   "prompt_tokens": 2785,
+   "new_tokens": 89
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}\n```",
+   "seconds": 2.43,
+   "prompt_tokens": 1139,
+   "new_tokens": 20
+  },
+  "kind": {
+   "text": "DOCUMENTS",
+   "seconds": 1.34,
+   "prompt_tokens": 1158,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "17 December 2026",
+   "seconds": 1.47,
+   "prompt_tokens": 1082,
+   "new_tokens": 6
+  },
+  "plain": {
+   "text": "Swarnadeep Bank\n\nTank Bund Road Branch\nKanakpet 515 801\nBranch code 1180 - Tel: 08554 555 0117\n\n<b>Subject: PAN not available in your account - submit PAN or Form 60</b>\n\nRef: SDB/1180/PAN/2026/074\n\nDate: 17 December 2026\n\nTo,\n\nRajesh Gowda\n\nNo. 44, 1st Cross, Teachers' Layout\nKanakpet 515 801\n\nDear Customer,\n\nSavings Account No. 1180 1012 0044 7193 and Fixed Deposit No. FD 1180 0091 2287. Your PAN (Permanent Account Number) is not on our records.\n\nInterest of ₹ 21,480.00 is payable on your fixed deposit at maturity on 31/03/2027. Without a PAN, tax (TDS) is deducted at 20% instead of 10%, that is ₹ 4,296.00 in place of ₹ 2,148.00.\n\nPlease visit Tank Bund Road Branch, Kanakpet and submit a self-attested copy of your PAN card, or Form 60 if you do not have a PAN, along with your passbook, on or before 28 February 2027.\n\nIf the PAN or Form 60 is not received by that date, the higher rate of TDS will apply and cash deposits of ₹ 50,000 or more in a day cannot be accepted in your account. No charges are payable for updating the PAN.\n\nYours faithfully,\nBranch Manager\nSwarnadeep Bank, Tank Bund Road Branch\n\nSynthetic not document made for the form evaluation set, but a real note",
+   "seconds": 25.72,
+   "prompt_tokens": 1008,
+   "new_tokens": 364
+  }
+ }
+}

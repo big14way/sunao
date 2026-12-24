@@ -1,0 +1,36 @@
+{
+ "id": "b-post-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Kanakpet Head Post Office\",\n  \"about\": \"Foreign parcel held for customs duty\",\n  \"addressee\": \"Dolly Fernandes\",\n  \"action\": \"collect\",\n  \"date\": \"2027-01-02\",\n  \"time\": null,\n  \"place\": \"Counter 7 (Foreign Post), Kanakpet Head Post Office\",\n  \"amount\": 1764\n}\n```",
+   "seconds": 6.88,
+   "prompt_tokens": 1341,
+   "new_tokens": 96
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Kanakpet Head Post Office\",\n  \"about\": \"Foreign parcel held for customs duty\",\n  \"addressee\": \"Dolly Fernandes\",\n  \"action\": \"collect\",\n  \"date\": \"2027-01-02\",\n  \"time\": null,\n  \"place\": \"Counter 7 (Foreign Post), Kanakpet Head Post Office\",\n  \"amount\": 1764\n}",
+   "seconds": 9.68,
+   "prompt_tokens": 2785,
+   "new_tokens": 92
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 2.04,
+   "prompt_tokens": 1139,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "PICKUP",
+   "seconds": 1.67,
+   "prompt_tokens": 1158,
+   "new_tokens": 4
+  },
+  "issued": {
+   "text": "NONE",
+   "seconds": 1.48,
+   "prompt_tokens": 1082,
+   "new_tokens": 2
+  }
+ }
+}

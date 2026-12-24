@@ -1,0 +1,36 @@
+{
+ "id": "b-cour-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"DakRath Express Logistics\",\n  \"about\": \"Your parcel is at a pickup point\",\n  \"addressee\": \"Harish Bhatt\",\n  \"action\": \"collect\",\n  \"date\": \"2027-01-03\",\n  \"time\": null,\n  \"place\": \"Shree Balaji Kirana, Shop 3, Sector 5 Market\",\n  \"amount\": null\n}\n```",
+   "seconds": 10.86,
+   "prompt_tokens": 3172,
+   "new_tokens": 96
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"DakRath Express Logistics\",\n  \"about\": \"Your parcel is at a pickup point\",\n  \"addressee\": \"Harish Bhatt\",\n  \"action\": \"collect\",\n  \"date\": \"2027-01-03\",\n  \"time\": null,\n  \"place\": \"Shree Balaji Kirana, Shop 3, Sector 5 Market\",\n  \"amount\": null\n}\n```",
+   "seconds": 10.85,
+   "prompt_tokens": 3172,
+   "new_tokens": 96
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.93,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "PICKUP",
+   "seconds": 4.45,
+   "prompt_tokens": 2989,
+   "new_tokens": 4
+  },
+  "issued": {
+   "text": "NONE",
+   "seconds": 4.25,
+   "prompt_tokens": 2913,
+   "new_tokens": 2
+  }
+ }
+}

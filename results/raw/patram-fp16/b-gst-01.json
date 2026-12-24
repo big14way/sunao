@@ -1,0 +1,42 @@
+{
+ "id": "b-gst-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Office of the Superintendent of Central Tax, Range IV, Ketakinagar\",\n  \"about\": \"Notice of discrepancies found in scrutiny of returns\",\n  \"addressee\": \"Sangeeta Mishra\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-27\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 140102\n}\n```",
+   "seconds": 11.39,
+   "prompt_tokens": 3172,
+   "new_tokens": 93
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Office of the Superintendent of Central Tax, Range IV, Ketakinagar\",\n  \"about\": \"Notice of discrepancies found in scrutiny of returns\",\n  \"addressee\": \"Sangeeta Mishra\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-27\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 140092\n}\n```",
+   "seconds": 11.4,
+   "prompt_tokens": 3172,
+   "new_tokens": 93
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.52,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.73,
+   "prompt_tokens": 2989,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "21.12.2026",
+   "seconds": 4.1,
+   "prompt_tokens": 2913,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "<img alt=\"CT logo\"/>\n\nOffice of the Superintendent of Central Tax, Range IV, Ketakinagar\n\nKetakinagar Division • GST Bhawan, Station Road, Ketakinagar 458 990\n\n<b>FORM GST ASMT-10: NOTICE OF DISCREPANCIES FOUND IN SCRUTINY OF RETURNS</b>\n\nDate: 21.12.2026\n\nReference No. KTN/R-IV/ASMT-10/2026/1182\n\nTo,\nSangeeta Mishra\nProprietor, Mishra Stationery Mart\nShop 6, Station Road, Ketakinagar 458 990\n\nGSTIN: 23ZZZZZ9999Z1Z0. Tax period: April 2025 to March 2026 (FY 2025-26).\n\nThe returns filed by you for the above period have been scrutinised under Section 61 of the CGST Act, 2017, and the following discrepancies have been noticed:\n\n<table><tr><th>Discrepancy</th><th>Amount (₹)</th></tr><tr><td>Input tax credit claimed in GSTR-3B in excess of GSTR-2B</td><td>38,412.00</td></tr><tr><td>Outward supply shown in GSTR-1 but not in GSTR-3B</td><td>1,26,500.00</td></tr><tr><td>Tax on the unreported supply (CGST + SGST @ 12%)</td><td>15,180.00</td></tr></table>\n\nYou are requested to explain the above discrepancies and file your reply in Form GST ASMT-11 on the GST portal on or before 27.01.2027.\n\nIf you accept any discrepancy, you may pay the tax with interest through Form GST DRC-03 and mention the payment in your reply. If no satisfactory explanation is received by the above date, proceedings under Section 73 will be started without further notice.\n\nThe reply is to be filed online only. You need not appear in person.\n\nSuperintendent\nCentral Tax, Range IV, Ketakinagar\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 41.25,
+   "prompt_tokens": 2839,
+   "new_tokens": 469
+  }
+ }
+}

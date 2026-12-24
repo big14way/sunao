@@ -19,6 +19,18 @@
    "seconds": 4.12,
    "prompt_tokens": 2583,
    "new_tokens": 12
+  },
+  "kind": {
+   "text": "RECEIPT",
+   "seconds": 3.94,
+   "prompt_tokens": 2602,
+   "new_tokens": 5
+  },
+  "issued": {
+   "text": "21-12-2026 18:42",
+   "seconds": 4.11,
+   "prompt_tokens": 2526,
+   "new_tokens": 11
   }
  }
 }

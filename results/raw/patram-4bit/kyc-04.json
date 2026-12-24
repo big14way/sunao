@@ -19,6 +19,18 @@
    "seconds": 4.31,
    "prompt_tokens": 2583,
    "new_tokens": 15
+  },
+  "kind": {
+   "text": "DOCUMENTS",
+   "seconds": 3.67,
+   "prompt_tokens": 2602,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "{\"answer\": \"<illegible_partial>18 December 2026</illegible_partial>\"}",
+   "seconds": 4.12,
+   "prompt_tokens": 2526,
+   "new_tokens": 13
   }
  }
 }

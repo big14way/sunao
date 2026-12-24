@@ -1,0 +1,42 @@
+{
+ "id": "b-med-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Amrit Dhara Chemists\",\n  \"about\": \"Credit account statement for December 2026\",\n  \"addressee\": \"Om Prakash Saini\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 3126.0\n}\n```",
+   "seconds": 11.01,
+   "prompt_tokens": 3172,
+   "new_tokens": 88
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Amrit Dhara Chemists\",\n  \"about\": \"Credit account statement for December 2026\",\n  \"addressee\": \"Om Prakash Saini\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 3126.0\n}\n```",
+   "seconds": 10.99,
+   "prompt_tokens": 3172,
+   "new_tokens": 88
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.53,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.75,
+   "prompt_tokens": 2989,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "24-12-2026",
+   "seconds": 4.1,
+   "prompt_tokens": 2913,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "Amrit Dhara Chemists\n\nShop 2, Civil Hospital Road, Haripur Khurd 134 118\nD.L. No. 21B/HK/0447 GSTIN 06AAAAA0000A1Z2\n\nCREDIT ACCOUNT STATEMENT - DEC 2026\n\nA/c holder: Om Prakash Saini\nCredit A/c No: AD-CR-0218\nStatement date: 24-12-2026\n\n<table><tr><th>Date</th><th>Bill No</th><th>Rs.</th></tr><tr><td>03-12-2026</td><td>AD/4471</td><td>642.00</td></tr><tr><td>10-12-2026</td><td>AD/4602</td><td>1,180.50</td></tr><tr><td>17-12-2026</td><td>AD/4755</td><td>388.00</td></tr><tr><td>22-12-2026</td><td>AD/4890</td><td>915.50</td></tr></table><table><tr><td>Purchases in December</td><td>3,126.00</td></tr><tr><td>Opening balance (Nov)</td><td>1,204.00</td></tr><tr><td>Paid 08-12-2026 (cash)</td><td>-1,204.00</td></tr></table>\n\n<b>AMOUNT DUE Rs. 3,126.00</b>\n\n<b>PAY BY 10-01-2027</b>\n\nCredit is stopped if the dues are not cleared by the 10th.\nNext statement on 31-01-2027.\n\nPay in cash at the counter or by UPI to the QR code at the counter.\nMedicines on the list above were billed against your credit account.\n\nFor Amrit Dhara Chemists\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 39.2,
+   "prompt_tokens": 2839,
+   "new_tokens": 444
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "b-ins-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Dhruv Tara Health Insurance Co. Ltd\",\n  \"about\": \"Renewal notice for family health policy\",\n  \"addressee\": \"Mahesh Chaudhary\",\n  \"action\": \"pay\",\n  \"date\": \"2027-02-17\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 23126.0\n}",
+   "seconds": 9.4,
+   "prompt_tokens": 2785,
+   "new_tokens": 88
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Dhruv Tara Health Insurance Co. Ltd\",\n  \"about\": \"Renewal notice for family health policy\",\n  \"addressee\": \"Mahesh Chaudhary\",\n  \"action\": \"pay\",\n  \"date\": \"2027-02-17\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 23126.0\n}",
+   "seconds": 9.38,
+   "prompt_tokens": 2785,
+   "new_tokens": 88
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"Renewal due date\"], \"cut_off\": \"none\"}",
+   "seconds": 4.75,
+   "prompt_tokens": 2583,
+   "new_tokens": 18
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.74,
+   "prompt_tokens": 2602,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "{\"answer\": \"<illegible_complete></illegible_complete>\"}",
+   "seconds": 3.9,
+   "prompt_tokens": 2526,
+   "new_tokens": 8
+  }
+ }
+}

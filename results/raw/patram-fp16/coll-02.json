@@ -25,6 +25,18 @@
    "seconds": 29.05,
    "prompt_tokens": 2452,
    "new_tokens": 330
+  },
+  "kind": {
+   "text": "PICKUP",
+   "seconds": 3.4,
+   "prompt_tokens": 2602,
+   "new_tokens": 4
+  },
+  "issued": {
+   "text": "26.12.2026",
+   "seconds": 3.43,
+   "prompt_tokens": 2526,
+   "new_tokens": 7
   }
  }
 }

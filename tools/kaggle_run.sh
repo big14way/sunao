@@ -15,6 +15,6 @@ while :; do
 done
 OUT=$(mktemp -d)
 $KAGGLE kernels output godswillidolor/sunao-eval -p "$OUT" >/dev/null
-if [ -f "$OUT/results.zip" ]; then unzip -o -q "$OUT/results.zip" -d results; fi
+if [ -f "$OUT/results.zip" ]; then unzip -o -q "$OUT/results.zip" -d results -x "*-real*"; fi   # the real notices have their own run
 cp "$OUT"/*.log results/kaggle-last-run.log 2>/dev/null || true
 echo "results are in results/"

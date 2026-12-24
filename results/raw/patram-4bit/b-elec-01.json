@@ -1,0 +1,36 @@
+{
+ "id": "b-elec-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Saptagiri Electricity Distribution Ltd\",\n  \"about\": \"Electricity bill cum demand notice\",\n  \"addressee\": \"Rekha Bhandari\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-07\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 2359.0\n}\n```",
+   "seconds": 9.35,
+   "prompt_tokens": 2785,
+   "new_tokens": 87
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Saptagiri Electricity Distribution Ltd\",\n  \"about\": \"Electricity bill cum demand notice\",\n  \"addressee\": \"Rekha Bhandari\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-07\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 2359.0\n}\n```",
+   "seconds": 9.38,
+   "prompt_tokens": 2785,
+   "new_tokens": 87
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.42,
+   "prompt_tokens": 2583,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.77,
+   "prompt_tokens": 2602,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "20 Dec 2026",
+   "seconds": 3.82,
+   "prompt_tokens": 2526,
+   "new_tokens": 6
+  }
+ }
+}

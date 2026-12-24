@@ -1,0 +1,42 @@
+{
+ "id": "b-pv-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Office of the Superintendent of Police, Ketakinagar\",\n  \"about\": \"Police verification for passport\",\n  \"addressee\": \"Nirmala Hansda\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-06\",\n  \"time\": \"15:00\",\n  \"place\": \"Verification Room, Police Station Kotwall, Ketakinagar\",\n  \"amount\": null\n}\n```",
+   "seconds": 11.75,
+   "prompt_tokens": 3172,
+   "new_tokens": 97
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Office of the Superintendent of Police, Ketakinagar\",\n  \"about\": \"Police verification for passport\",\n  \"addressee\": \"Nirmala Hansda\",\n  \"action\": \"go\",\n  \"date\": \"2027-01-06\",\n  \"time\": \"15:00\",\n  \"place\": \"Verification Room, Police Station Kotwall, Ketakinagar\",\n  \"amount\": null\n}\n```",
+   "seconds": 11.73,
+   "prompt_tokens": 3172,
+   "new_tokens": 97
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.54,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "APPOINTMENT",
+   "seconds": 3.9,
+   "prompt_tokens": 2989,
+   "new_tokens": 4
+  },
+  "issued": {
+   "text": "NONE",
+   "seconds": 3.65,
+   "prompt_tokens": 2913,
+   "new_tokens": 2
+  },
+  "plain": {
+   "text": "<img alt=\"Logo of the Office of the Superintendent of Police, Ketakinagar, featuring a stylized 'P' inside a circle.\"/>\n\nOffice of the Superintendent of Police, Ketakinagar\n\nPassport Verification Cell (District Special Branch), Police Lines, Ketakinagar 458 990\n\nAPPOINTMENT SLIP - POLICE VERIFICATION FOR PASSPORT\n\n<table><tr><td>File No.</td><td>KT1077411289026</td></tr><tr><td>Applicant</td><td>Nirmala Hansda</td></tr><tr><td>Application type</td><td>Fresh passport, normal</td></tr><tr><td>Applied on</td><td>09/12/2026</td></tr><tr><td>Verification date</td><td>06-01-2027 (Wednesday)</td></tr><tr><td>Report at</td><td>3:00 PM</td></tr><tr><td>Venue</td><td>Verification Room, Police Station Kotwall, Ketakinagar</td></tr><tr><td>Verifying officer</td><td>SI R. K. Tomar</td></tr></table>\n\nThe applicant must come in person. Home verification is not done for this police station area.\n\n1. Bring originals and one self-attested copy of: proof of address for the last 12 months, proof of date of birth, and this slip.\n2. Two people from your locality who know you may be asked to sign as references.\n3. There is no fee for police verification. Do not pay anyone. Complaints: 0742 555 0100.\n\nIf you miss this appointment, the report will be sent as 'applicant not available' on 20-01-2027 and the passport office may put your application on hold.\n\nIn-charge, Passport Verification Cell\nDistrict Special Branch, Ketakinagar\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 37.53,
+   "prompt_tokens": 2839,
+   "new_tokens": 423
+  }
+ }
+}

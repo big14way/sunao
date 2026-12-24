@@ -1,0 +1,42 @@
+{
+ "id": "b-water-02",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Nagar Parishad Ketakinagar\",\n  \"about\": \"Water bill for the month of December 2026\",\n  \"addressee\": \"Shankar Lal Meena\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-16\",\n  \"time\": \"10:30\",\n  \"place\": \"Mangal Bhavan, Ward 11, Ghanta Ghar Chowk\",\n  \"amount\": 1350.0\n}\n```",
+   "seconds": 12.8,
+   "prompt_tokens": 3172,
+   "new_tokens": 110
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Nagar Parishad Ketakinagar\",\n  \"about\": \"Water Supply Section notice\",\n  \"addressee\": \"Shankar Lal Meena\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-16\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 1350.0\n}\n```",
+   "seconds": 10.75,
+   "prompt_tokens": 3172,
+   "new_tokens": 85
+  },
+  "damage": {
+   "text": "```json\n{\n  \"hidden\": [],\n  \"cut_off\": \"none\"\n}\n```",
+   "seconds": 5.16,
+   "prompt_tokens": 2970,
+   "new_tokens": 20
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.72,
+   "prompt_tokens": 2989,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "23.12.2026",
+   "seconds": 4.11,
+   "prompt_tokens": 2913,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "<img alt=\"Logo of Nagar Parishad Ketakinagar, featuring a stylized 'N' inside a circle.\"/>\n\nNagar Parishad Ketakinagar\n\nनगर परिषद केतकीनगर\nजल प्रदाय शाखा / Water Supply Section\n\n<u>जलकर वसूली शिविर की सूचना</u>\n\nक्रमांक: नप/केत/जल/2026/1418\n\nदिनांक: 23.12.2026\n\nप्रति,\n\nShankar Lal Meena\n\nमकान नं. 56, वार्ड क्र. 11, घंटाधर चौक\n\nकेतकीनगर 458 990\n\nनल कनेक्शन क्रमांक / Connection No.: KTN/W11/0392\n\nआपके नल कनेक्शन पर अप्रैल 2026 से दिसंबर 2026 तक का जलकर बकाया है, जिसका विवरण नीचे दिया गया है।\n\n<table><tr><th>अवधि / Period</th><th>राशि (₹)</th></tr><tr><td>अप्रैल से सितंबर 2026 (6 माह × ₹ 150)</td><td>900.00</td></tr><tr><td>अक्टूबर से दिसंबर 2026 (3 माह × ₹ 150)</td><td>450.00</td></tr><tr><td>अधिभार / Surcharge</td><td>135.00</td></tr><tr><td>कुल / Total</td><td>1,485.00</td></tr></table>\n\nवार्ड क्र. 11 के लिए जलकर वसूली शिविर लगाया जा रहा है। शिविर में पूरा बकाया जमा करने पर अधिभार ₹ 135.00 माफ किया जाएगा। बकाया केवल शिविर में ही जमा होगा, रसीद मौके पर दी जाएगी।\n\nशिविर की तिथि: 16 जनवरी 2027 (शनिवार)\n\nउपस्थित होने का समय: सुबह 10:30 बजे\n\nस्थान / Venue: Mangal Bhavan, Ward 11, Ghanta Ghar Chowk\n\nशिविर में जमा करने योग्य राशि: ₹ 1,350.00\n\nशिविर के बाद भी बकाया जमा न करने पर 1 फरवरी 2027 से नल कनेक्शन काट दिया जाएगा तथा पुनः जोड़ने का शुल्क ₹ 500.00 अलग से लिया जाएगा।\n\nमुख्य नगर पालिका अधिकारी / Chief Municipal Officer\nनगर परिषद केतकीनगर\n\nSynthetic test document made for the Bureaucratic evaluation set. Not a real notice.",
+   "seconds": 86.54,
+   "prompt_tokens": 2839,
+   "new_tokens": 1008
+  }
+ }
+}

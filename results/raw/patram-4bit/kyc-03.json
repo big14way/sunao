@@ -19,6 +19,18 @@
    "seconds": 1.93,
    "prompt_tokens": 1139,
    "new_tokens": 12
+  },
+  "kind": {
+   "text": "DOCUMENTS",
+   "seconds": 1.56,
+   "prompt_tokens": 1158,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "23/12/2026",
+   "seconds": 1.69,
+   "prompt_tokens": 1082,
+   "new_tokens": 7
   }
  }
 }

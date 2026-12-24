@@ -1,0 +1,42 @@
+{
+ "id": "b-court-01",
+ "mode": "fp16",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"District Consumer Disputes Redressal Commission, Champavati\",\n  \"about\": \"Notice of hearing for a defective refrigerator complaint\",\n  \"addressee\": \"Hemant Joshi\",\n  \"action\": \"go\",\n  \"date\": \"2027-02-02\",\n  \"time\": null,\n  \"place\": \"Court Hall, District Consumer Commission, Collectorate Annexe\",\n  \"amount\": null\n}",
+   "seconds": 10.87,
+   "prompt_tokens": 2785,
+   "new_tokens": 97
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"District Consumer Disputes Redressal Commission, Champavati\",\n  \"about\": \"Notice of hearing for a defective refrigerator complaint\",\n  \"addressee\": \"Hemant Joshi\",\n  \"action\": \"go\",\n  \"date\": \"2027-02-02\",\n  \"time\": null,\n  \"place\": \"Court Hall, District Consumer Commission, Collectorate Annexe\",\n  \"amount\": null\n}",
+   "seconds": 10.85,
+   "prompt_tokens": 2785,
+   "new_tokens": 97
+  },
+  "damage": {
+   "text": "{\n  \"hidden\": [\"Date of hearing\"],\n  \"cut_off\": \"none\"\n}",
+   "seconds": 4.64,
+   "prompt_tokens": 2583,
+   "new_tokens": 20
+  },
+  "kind": {
+   "text": "APPOINTMENT",
+   "seconds": 3.38,
+   "prompt_tokens": 2602,
+   "new_tokens": 4
+  },
+  "issued": {
+   "text": "18.12.2026",
+   "seconds": 3.41,
+   "prompt_tokens": 2526,
+   "new_tokens": 7
+  },
+  "plain": {
+   "text": "<img alt=\"Logo of the District Consumer Disputes Redressal Commission, Champavati, featuring a stylized 'C' inside a circle.\"/>\n\nDistrict Consumer Disputes Redressal Commission, Champavati\n\nCollectorate Annexe, Ground Floor, Champavati 452 777\n\n<u>NOTICE OF HEARING</u>\n\nConsumer Complaint No. CC/118/2026\n\nDate: 18.12.2026\n\nTo,\nHemant Joshi\nC-41, Saket Nagar\nChampavati 452 777\n\nIn the matter of: Hemant Joshi (Complainant) versus Neelam Electronics and Appliances and another (Opposite Parties).\n\nWhereas the above complaint about a defective refrigerator, claiming a refund of ₹ 48,500 and compensation of ₹ 10,000, has been admitted by this Commission, you are informed that the matter is listed for hearing as below:\n\nDate of hearing: 02.02.2027\n\nPlace: Court Hall, District Consumer Commission, Collectorate Annexe\n\nYou are required to appear in person or through an authorised representative, with the original bill, the warranty card and all letters exchanged with the opposite parties.\n\nIf you do not appear on the date of hearing, the complaint may be dismissed for default. The previous date, 05.01.2027, was adjourned at the request of the opposite parties.\n\nनियत तिथि पर उपस्थित न होने पर परिवार अनुपस्थिति में खारिज किया जा सकता है।\n\nBy order\nRegistrar\nDistrict Consumer Disputes Redressal Commission, Champavati\n\nSynthetic test document made for the Sunao evaluation set. Not a real notice.",
+   "seconds": 33.92,
+   "prompt_tokens": 2452,
+   "new_tokens": 400
+  }
+ }
+}

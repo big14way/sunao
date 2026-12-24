@@ -1,0 +1,36 @@
+{
+ "id": "b-soc-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"NEELGAGAN CO-OPERATIVE HOUSING SOCIETY LTD\",\n  \"about\": \"Maintenance bill for January to March 2027\",\n  \"addressee\": \"Prakash Jadhav\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 9.73,
+   "prompt_tokens": 2785,
+   "new_tokens": 93
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"NEELGAGAN CO-OPERATIVE HOUSING SOCIETY LTD\",\n  \"about\": \"Maintenance bill for January to March 2027\",\n  \"addressee\": \"Prakash Jadhav\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-10\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": \"UNREADABLE\"\n}",
+   "seconds": 9.77,
+   "prompt_tokens": 2785,
+   "new_tokens": 93
+  },
+  "damage": {
+   "text": "{\"hidden\": [\"TOTAL PAYABLE\"], \"cut_off\": \"none\"}",
+   "seconds": 4.65,
+   "prompt_tokens": 2583,
+   "new_tokens": 16
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 3.75,
+   "prompt_tokens": 2602,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "15/12/2026",
+   "seconds": 3.86,
+   "prompt_tokens": 2526,
+   "new_tokens": 7
+  }
+ }
+}

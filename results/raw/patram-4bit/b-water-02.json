@@ -1,0 +1,36 @@
+{
+ "id": "b-water-02",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "```json\n{\n  \"sender\": \"Nagar Parishad Ketakinagar\",\n  \"about\": \"Water bill payment\",\n  \"addressee\": \"Shankar Lal Meena\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-16\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 1350.0\n}\n```",
+   "seconds": 10.05,
+   "prompt_tokens": 3172,
+   "new_tokens": 84
+  },
+  "fields2": {
+   "text": "```json\n{\n  \"sender\": \"Nagar Parishad Ketakinagar\",\n  \"about\": \"Water Supply Section notice\",\n  \"addressee\": \"Shankar Lal Meena\",\n  \"action\": \"pay\",\n  \"date\": \"2027-01-16\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 1350.0\n}\n```",
+   "seconds": 10.11,
+   "prompt_tokens": 3172,
+   "new_tokens": 85
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.93,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "BILL",
+   "seconds": 4.31,
+   "prompt_tokens": 2989,
+   "new_tokens": 2
+  },
+  "issued": {
+   "text": "23.12.2026",
+   "seconds": 4.55,
+   "prompt_tokens": 2913,
+   "new_tokens": 7
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "id": "b-gst-01",
+ "mode": "4bit",
+ "calls": {
+  "fields": {
+   "text": "{\n  \"sender\": \"Office of the Superintendent of Central Tax, Range IV, Ketakinagar\",\n  \"about\": \"Notice of discrepancies found in scrutiny of returns\",\n  \"addressee\": \"Sangeeta Mishra\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-27\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 140102\n}",
+   "seconds": 10.41,
+   "prompt_tokens": 3172,
+   "new_tokens": 89
+  },
+  "fields2": {
+   "text": "{\n  \"sender\": \"Office of the Superintendent of Central Tax, Range IV, Ketakinagar\",\n  \"about\": \"Notice of discrepancies found in scrutiny of returns\",\n  \"addressee\": \"Sangeeta Mishra\",\n  \"action\": \"submit\",\n  \"date\": \"2027-01-27\",\n  \"time\": null,\n  \"place\": null,\n  \"amount\": 140102\n}",
+   "seconds": 10.42,
+   "prompt_tokens": 3172,
+   "new_tokens": 89
+  },
+  "damage": {
+   "text": "{\"hidden\": [], \"cut_off\": \"none\"}",
+   "seconds": 4.99,
+   "prompt_tokens": 2970,
+   "new_tokens": 12
+  },
+  "kind": {
+   "text": "DOCUMENTS",
+   "seconds": 4.4,
+   "prompt_tokens": 2989,
+   "new_tokens": 3
+  },
+  "issued": {
+   "text": "21.12.2026",
+   "seconds": 4.61,
+   "prompt_tokens": 2913,
+   "new_tokens": 7
+  }
+ }
+}

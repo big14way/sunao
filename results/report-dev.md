@@ -1,7 +1,22 @@
 # Sunao evaluation, dev set: 12 notices
 2 of them have a field covered or cut off; looks: dim 1, lowres 3, photo 1, scan 3, tilted 4
 
-## Sunao on Patram 1.5, full weights (float16)
+## Sunao version 2 on Patram 1.5, full weights (float16)
+
+field       notices  right         warned aloud  silent error
+----------  -------  ------------  ------------  ------------
+action      12       100% (12/12)  0% (0/12)     0% (0/12)   
+date        12       100% (12/12)  0% (0/12)     0% (0/12)   
+amount      12       100% (12/12)  0% (0/12)     0% (0/12)   
+time        12       100% (12/12)  0% (0/12)     0% (0/12)   
+place       4        100% (4/4)    0% (0/4)      0% (0/4)    
+sender      12       100% (12/12)  0% (0/12)     0% (0/12)   
+addressee   12       100% (12/12)  0% (0/12)     0% (0/12)   
+all fields  76       100% (76/76)  0% (0/76)     0% (0/76)   
+
+Version 2 was written after these pages had been seen, so the table above is not a test of it. This set tested version 1, below; version 2 is tested on the test2 set.
+
+### Version 1 on the same pages, full weights (float16)
 
 field       notices  right         warned aloud  silent error
 ----------  -------  ------------  ------------  ------------
@@ -16,20 +31,39 @@ all fields  76       100% (76/76)  0% (0/76)     0% (0/76)
 
 What each check adds (all fields):
 
-what is asked of Patram    right         warned aloud  silent error  seconds a page
--------------------------  ------------  ------------  ------------  --------------
-main reading only          99% (75/76)   0% (0/76)     1% (1/76)     10.5          
-+ page-condition question  100% (76/76)  0% (0/76)     0% (0/76)     14.9          
-+ second reading           100% (76/76)  0% (0/76)     0% (0/76)     21.7          
-all three (Sunao)          100% (76/76)  0% (0/76)     0% (0/76)     26.1          
+what is asked of Patram               right         warned aloud  silent error  seconds a page
+------------------------------------  ------------  ------------  ------------  --------------
+main reading only                     99% (75/76)   0% (0/76)     1% (1/76)     10.5          
++ page-condition question             100% (76/76)  0% (0/76)     0% (0/76)     14.9          
++ second reading                      100% (76/76)  0% (0/76)     0% (0/76)     21.7          
+version 1: all three                  100% (76/76)  0% (0/76)     0% (0/76)     26.1          
+version 1 + kind-of-paper question    100% (76/76)  0% (0/76)     0% (0/76)     29.2          
+version 1 + issue-date question       100% (76/76)  0% (0/76)     0% (0/76)     29.4          
+version 2 without the second reading  100% (76/76)  0% (0/76)     0% (0/76)     21.2          
+version 2: all five                   100% (76/76)  0% (0/76)     0% (0/76)     32.4          
 
 Covered or cut-off fields where Sunao said it could not read them: 100% (2/2).
 Private details spoken: 0 of 35 printed on the pages.
 Seconds of speech until the instruction has been heard (median, at 160 words a minute): 5.2; whole message: 13.2.
 
-Speed on 2 x Tesla T4 (fp16): 26.1 s a page with all three questions (2.3 pages a minute), 10.5 s for the main reading alone; slowest page 29.5 s; peak GPU memory [8.64, 9.66] GB; $5.08 (Rs 483) per 1,000 pages at $0.70 an hour.
+Speed on 2 x Tesla T4 (fp16): 32.4 s a page with all 5 questions (1.9 pages a minute), 10.5 s for the main reading alone; slowest page 37.2 s; peak GPU memory [8.64, 9.66] GB; $6.30 (Rs 598) per 1,000 pages at $0.70 an hour.
 
-## Sunao on Patram 1.5, 4-bit weights
+## Sunao version 2 on Patram 1.5, 4-bit weights
+
+field       notices  right         warned aloud  silent error
+----------  -------  ------------  ------------  ------------
+action      12       100% (12/12)  0% (0/12)     0% (0/12)   
+date        12       100% (12/12)  0% (0/12)     0% (0/12)   
+amount      12       100% (12/12)  0% (0/12)     0% (0/12)   
+time        12       100% (12/12)  0% (0/12)     0% (0/12)   
+place       4        100% (4/4)    0% (0/4)      0% (0/4)    
+sender      12       100% (12/12)  0% (0/12)     0% (0/12)   
+addressee   12       100% (12/12)  0% (0/12)     0% (0/12)   
+all fields  76       100% (76/76)  0% (0/76)     0% (0/76)   
+
+Version 2 was written after these pages had been seen, so the table above is not a test of it. This set tested version 1, below; version 2 is tested on the test2 set.
+
+### Version 1 on the same pages, 4-bit weights
 
 field       notices  right         warned aloud  silent error
 ----------  -------  ------------  ------------  ------------
@@ -44,18 +78,22 @@ all fields  76       100% (76/76)  0% (0/76)     0% (0/76)
 
 What each check adds (all fields):
 
-what is asked of Patram    right         warned aloud  silent error  seconds a page
--------------------------  ------------  ------------  ------------  --------------
-main reading only          99% (75/76)   0% (0/76)     1% (1/76)     8.9           
-+ page-condition question  100% (76/76)  0% (0/76)     0% (0/76)     12.8          
-+ second reading           100% (76/76)  0% (0/76)     0% (0/76)     18.3          
-all three (Sunao)          100% (76/76)  0% (0/76)     0% (0/76)     22.3          
+what is asked of Patram               right         warned aloud  silent error  seconds a page
+------------------------------------  ------------  ------------  ------------  --------------
+main reading only                     99% (75/76)   0% (0/76)     1% (1/76)     8.9           
++ page-condition question             100% (76/76)  0% (0/76)     0% (0/76)     12.8          
++ second reading                      100% (76/76)  0% (0/76)     0% (0/76)     18.3          
+version 1: all three                  100% (76/76)  0% (0/76)     0% (0/76)     22.3          
+version 1 + kind-of-paper question    100% (76/76)  0% (0/76)     0% (0/76)     25.9          
+version 1 + issue-date question       100% (76/76)  0% (0/76)     0% (0/76)     26.0          
+version 2 without the second reading  100% (76/76)  0% (0/76)     0% (0/76)     20.0          
+version 2: all five                   100% (76/76)  0% (0/76)     0% (0/76)     29.5          
 
 Covered or cut-off fields where Sunao said it could not read them: 100% (2/2).
 Private details spoken: 0 of 35 printed on the pages.
 Seconds of speech until the instruction has been heard (median, at 160 words a minute): 5.2; whole message: 12.8.
 
-Speed on 1 x Tesla T4 (4bit): 22.3 s a page with all three questions (2.7 pages a minute), 8.9 s for the main reading alone; slowest page 25.8 s; peak GPU memory [8.14, 0.01] GB; $2.17 (Rs 206) per 1,000 pages at $0.35 an hour.
+Speed on 1 x Tesla T4 (4bit): 29.5 s a page with all 5 questions (2.0 pages a minute), 8.9 s for the main reading alone; slowest page 34.5 s; peak GPU memory [8.14, 0.01] GB; $2.87 (Rs 273) per 1,000 pages at $0.35 an hour.
 
 ## What 4-bit weights cost in accuracy
 
