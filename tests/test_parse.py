@@ -1,4 +1,4 @@
-from sunao.notice import combine, field_of_label, parse_damage
+from sunao.notice import combine, field_of_label, parse_damage, parse_issued, parse_kind
 from sunao.parse import UNREADABLE, parse_amount, parse_date, parse_fields, parse_time
 from sunao.speech import speak
 
@@ -102,3 +102,44 @@ def test_nothing_to_do_ignores_dates_and_can_be_doubted():
     assert sure["fields"]["date"] is None and speak(sure).startswith("You do not have to do anything.")
     pay = dict(none, action="pay")
     assert "not sure" in speak(combine(none, pay)) and "not sure what this notice asks" in speak(combine(pay, none))
+
+
+# ---- version 2: the kind of paper and the day the page was issued
+
+APPOINTMENT = ('{"sender": "Transport Office", "about": "test appointment", "addressee": "A", "action": "none", '
+               '"date": "2027-01-08", "time": "11:30", "place": "Counter 4", "amount": null}')
+
+
+def test_kind_of_paper_overrules_nothing_to_do_with_a_warning():
+    assert parse_kind("APPOINTMENT") == "go" and parse_kind("It is a RECEIPT.") == "none" and parse_kind("?") is None
+    fields = parse_fields(APPOINTMENT)
+    assert speak(combine(fields, fields)).startswith("You do not have to do anything.")  # version 1
+    reading = combine(fields, fields, kind="go")
+    said = speak(reading)
+    assert "action" in reading["unsure"] and "not sure what this notice asks" in said
+    assert "Counter 4" in said and "8 January 2027" in said and "11:30" in said
+
+
+def test_kind_that_agrees_changes_nothing():
+    fields = parse_fields(LOAN % "2027-01-10")
+    assert combine(fields, fields, kind="pay") == combine(fields, fields)
+
+
+def test_date_the_page_was_written_is_not_a_date_to_act_on():
+    assert parse_issued("18.12.2026") == ("2026-12-18", False)
+    assert parse_issued('{"answer": "<illegible_complete></illegible_complete>"}') == (None, True)
+    assert parse_issued('{"answer": "<illegible_partial>18 December 2026</illegible_partial>"}') == ("2026-12-18", True)
+    assert parse_issued("NONE") == (None, False)
+    fields = parse_fields(LOAN % "2026-12-18")
+    reading = combine(fields, fields, issued=("2026-12-18", False))
+    assert reading["fields"]["date"] == UNREADABLE and "could not read the date" in speak(reading)
+    later = parse_fields(LOAN % "2027-01-10")
+    assert combine(later, later, issued=("2026-12-18", False))["fields"]["date"] == "2027-01-10"
+    assert combine(later, later, issued=(None, True))["fields"]["date"] == UNREADABLE
+
+
+def test_amount_on_a_request_for_documents_is_dropped_in_version_2():
+    fields = parse_fields('{"sender": "X Insurance", "about": "claim papers", "addressee": "A", "action": "submit", '
+                          '"date": "2027-01-09", "time": null, "place": "Claims Department", "amount": 62300}')
+    assert combine(fields, fields)["fields"]["amount"] == 62300
+    assert combine(fields, fields, kind="submit", issued=(None, False))["fields"]["amount"] is None

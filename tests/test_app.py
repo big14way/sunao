@@ -24,6 +24,10 @@ class Stub:
                                "action": "pay", "date": "2027-01-07", "time": None, "place": None, "amount": 400})
         elif prompt == prompts.DAMAGE:
             text = '{"hidden": [], "cut_off": "none"}'
+        elif prompt == prompts.KIND:
+            text = "BILL"
+        elif prompt == prompts.ISSUED:
+            text = "18/12/2026"
         elif prompt == prompts.READ_ALL:
             text = "Chandanpur Jal Board. Water and sewerage bill."
         else:
@@ -42,4 +46,4 @@ def test_read_then_ask():
     assert a["answer"] == "The notice does not say."
     assert client.post("/read_all", data={"page": r["page"]}).json()["text"].startswith("Chandanpur Jal Board")
     assert client.post("/read", files={"photo": ("p.txt", io.BytesIO(b"hello"), "text/plain")}).status_code == 400
-    assert client.get("/").status_code == 200 and len(client.get("/samples").json()) == 48
+    assert client.get("/").status_code == 200 and len(client.get("/samples").json()) == 84

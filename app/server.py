@@ -48,13 +48,13 @@ class Recorded:
 
     def ask(self, image, prompt, max_new_tokens=0):
         calls = self.calls.get(self.current)
-        key = {prompts.DAMAGE: "damage", prompts.PLAIN_OCR: "plain"}.get(prompt)
+        key = {prompts.DAMAGE: "damage", prompts.PLAIN_OCR: "plain", prompts.KIND: "kind", prompts.ISSUED: "issued"}.get(prompt)
         if prompt == prompts.FIELDS:  # asked twice for a page: the photo, then its second view
             key = "fields" if self.asked == 0 else "fields2"
             self.asked += 1
-        if calls is None or key not in calls:
+        if calls is None or key is None or "fields" not in calls:
             raise HTTPException(503, "This copy of Sunao runs without the model and can only replay the sample notices.")
-        return calls[key]
+        return calls[key]  # KeyError for a check that was not saved for this page: that check is left out
 
 
 def make_app(reader, mode: str) -> FastAPI:

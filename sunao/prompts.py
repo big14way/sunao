@@ -20,6 +20,21 @@ Answer with JSON only, with exactly these keys:
 "hidden": a list with the printed label of each value that cannot be read, each exactly as printed (an empty list if every value can be read)
 "cut_off": which side of the page is outside the photo: "left", "right", "top", "bottom", or "none" if the whole page is in the photo"""
 
+# Version 2 adds two short questions that look at the page from other sides. Both wordings were
+# chosen on the 48 notices of the first set, after that set had been used to test version 1.
+KIND = """What kind of paper is this for the person it is addressed to? Choose exactly one:
+BILL: this person still has to pay money (a bill, a demand, dues, an instalment, a fee)
+RECEIPT: the money has already been paid and nothing more is due
+APPOINTMENT: this person must come to a place on a set date (examination, test, hearing, check-up, camp, interview)
+DOCUMENTS: this person must hand in or send papers, a form or a certificate
+PICKUP: an article is waiting for this person to pick up (a parcel, a card, a report, a certificate)
+INFORMATION: the page only informs and this person has nothing to do
+Answer with the one word only."""
+
+# The one date on a page that is never the date to act on.
+ISSUED = """On what date was this page itself written or issued? This is the date of the letter, bill or slip (often labelled "Date", "Dated", "Bill date", "Date of issue" or "दिनांक"), not a due date and not the date of an appointment.
+Answer with that date exactly as printed, or NONE if the page has no such date."""
+
 # "Read me all of it": the whole page in reading order, private details left out.
 READ_ALL = """Read this notice aloud for a blind person, from top to bottom in the order a person would read it. Give plain sentences, no Markdown and no tables: say each table row as a short sentence. Leave out account numbers, consumer numbers, identity numbers, phone numbers and the person's address, and say "number left out" in their place. Where a part is covered, torn, faded or cut off, say "this part cannot be read". Do not add anything that is not on the page."""
 

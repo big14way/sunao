@@ -4,6 +4,7 @@
     python eval/run_eval.py                    # score the saved model outputs and print every table (no GPU)
     python eval/run_eval.py --run 4bit fp16    # first run Patram 1.5 on this machine's GPU, then score
     python eval/run_eval.py --run 4bit --plain # also have Patram read each page out in full, for the comparison
+    python eval/run_eval.py --split test2      # the second test set (36 new notices, versions 1 and 2 side by side)
     python eval/run_eval.py --split real       # the real notices (eval/real.py); with --run they are downloaded first
 
 Model outputs are saved under results/raw/<system>/<notice>.json exactly as the model wrote them.
@@ -27,7 +28,7 @@ sys.path.insert(0, str(ROOT / "eval"))
 import real  # noqa: E402
 import sroie  # noqa: E402
 from sunao import prompts  # noqa: E402
-from sunao.notice import ask_all, reading_from as build_reading  # noqa: E402
+from sunao.notice import QUESTIONS, V1, V2, ask_all, reading_from as build_reading  # noqa: E402
 from sunao.score import (FIELDS, RIGHT, SILENT, WARNED, field_table, median, pct, score_read_aloud,  # noqa: E402
                          score_reading, table)
 
@@ -50,7 +51,7 @@ def tag(split: str) -> str:
 
 # ------------------------------------------------------------------ running the systems
 
-def run_patram(mode: str, items: list, plain: bool, sroie_count: int = 0, tag: str = ""):
+def run_patram(mode: str, items: list, plain: bool, sroie_count: int = 0, tag: str = "", keep: bool = False):
     import torch
     import transformers
     from PIL import Image
@@ -64,13 +65,14 @@ def run_patram(mode: str, items: list, plain: bool, sroie_count: int = 0, tag: s
     reader = Patram(folder, mode)
     for i, notice in enumerate(items, 1):
         image = Image.open(DATA / notice["file"])
-        calls = ask_all(reader, image)
-        if plain:
+        saved = out / f"{notice['id']}.json"
+        have = json.loads(saved.read_text())["calls"] if keep and saved.exists() else {}
+        calls = ask_all(reader, image, have)
+        if plain and "plain" not in calls:
             calls["plain"] = reader.ask(image, prompts.PLAIN_OCR, 1400)
-        (out / f"{notice['id']}.json").write_text(json.dumps({"id": notice["id"], "mode": mode, "calls": calls},
-                                                             indent=1, ensure_ascii=False))
-        took = sum(c["seconds"] for k, c in calls.items() if k != "plain")
-        print(f"[{mode}] {i}/{len(items)} {notice['id']}: {took:.1f}s", flush=True)
+        saved.write_text(json.dumps({"id": notice["id"], "mode": mode, "calls": calls}, indent=1, ensure_ascii=False))
+        took = sum(c["seconds"] for k, c in calls.items() if k not in have and k != "plain")
+        print(f"[{mode}] {i}/{len(items)} {notice['id']}: {took:.1f}s for {len(calls) - len(have)} answers", flush=True)
     run = {
         "mode": mode, "model": MANIFEST["repo"], "revision": MANIFEST["revision"], "load_seconds": reader.load_seconds,
         "gpus": [torch.cuda.get_device_name(i) for i in range(torch.cuda.device_count())],
@@ -90,7 +92,7 @@ def run_patram(mode: str, items: list, plain: bool, sroie_count: int = 0, tag: s
     torch.cuda.empty_cache()
 
 
-def run_tesseract(items: list, tag: str = ""):
+def run_tesseract(items: list, tag: str = "", keep: bool = False):
     """Plain OCR, top to bottom: what a general text-reading app gives a blind person today."""
     if not shutil.which("tesseract"):
         print("tesseract is not installed, the plain-OCR comparison is skipped (apt-get install tesseract-ocr tesseract-ocr-hin)")
@@ -100,6 +102,8 @@ def run_tesseract(items: list, tag: str = ""):
     out = RAW / f"tesseract{tag}"
     out.mkdir(parents=True, exist_ok=True)
     for notice in items:
+        if keep and (out / f"{notice['id']}.json").exists():
+            continue
         start = time.time()
         done = subprocess.run(["tesseract", str(DATA / notice["file"]), "stdout", "-l", lang], capture_output=True,
                               text=True)
@@ -122,12 +126,14 @@ def load(system: str, items: list) -> dict:
     return found
 
 
-FULL = ("second", "damage")
-VARIANTS = [("main reading only", ()), ("+ page-condition question", ("damage",)), ("+ second reading", ("second",)),
-            ("all three (Sunao)", FULL)]
+VARIANTS_V1 = [("main reading only", ()), ("+ page-condition question", ("damage",)), ("+ second reading", ("second",)),
+               ("version 1: all three", V1)]
+VARIANTS_V2 = [("version 1 + kind-of-paper question", V1 + ("kind",)), ("version 1 + issue-date question", V1 + ("issued",)),
+               ("version 2 without the second reading", ("damage", "kind", "issued")), ("version 2: all five", V2)]
+CALLS = {"second": "fields2", "damage": "damage", "kind": "kind", "issued": "issued"}
 
 
-def reading_from(raw: dict, use=FULL) -> dict:
+def reading_from(raw: dict, use=None) -> dict:
     return build_reading(raw["calls"], use)
 
 
@@ -163,20 +169,29 @@ def report(split: str) -> str:
             out.append(f"\n(no saved outputs for Patram 1.5 {mode} on all {len(items)} notices: {len(raw)} found)")
             continue
         run = json.loads((RAW / f"patram-{mode}{t}" / "_run.json").read_text())
+        two = all("kind" in r["calls"] and "issued" in r["calls"] for r in raw.values())  # version 2 answers saved
+        FULL = V2 if two else V1
+        VARIANTS = VARIANTS_V1 + (VARIANTS_V2 if two else [])
         for _, use in VARIANTS:
             scored[(mode, use)] = [score_reading(by_id[i], reading_from(raw[i], use)) for i in by_id]
         scored[(mode, True)] = scored[(mode, FULL)]
         scores = scored[(mode, True)]
         name = {"fp16": "full weights (float16)", "4bit": "4-bit weights"}[mode]
-        out.append(f"\n## Sunao on Patram 1.5, {name}\n")
+        out.append(f"\n## Sunao{' version 2' if two else ''} on Patram 1.5, {name}\n")
         out.append(field_table(scores))
+        if two and split in ("dev", "test"):
+            out.append("\nVersion 2 was written after these pages had been seen, so the table above is not a test of "
+                       "it. This set tested version 1, below; version 2 is tested on the test2 set.")
+        if two:
+            out.append(f"\n### Version 1 on the same pages, {name}\n")
+            out.append(field_table(scored[(mode, V1)]))
         n, right, warned, silent = totals(scores)
         n0, right0, warned0, silent0 = totals(scored[(mode, ())])
         out.append("\nWhat each check adds (all fields):\n")
         rows = []
         for label, use in VARIANTS:
             nv, rv, wv, sv = totals(scored[(mode, use)])
-            asked = [c for c in ["fields"] + (["fields2"] if "second" in use else []) + (["damage"] if "damage" in use else [])]
+            asked = ["fields"] + [CALLS[c] for c in use]
             secs_v = sum(sum(raw[i]["calls"][c]["seconds"] for c in asked) for i in by_id) / len(by_id)
             rows.append([label, pct(rv, nv), pct(wv, nv), pct(sv, nv), f"{secs_v:.1f}"])
         out.append(table(rows, ["what is asked of Patram", "right", "warned aloud", "silent error", "seconds a page"]) + "\n")
@@ -190,18 +205,21 @@ def report(split: str) -> str:
                    f"{median([s['instruction_seconds'] for s in scores])}; whole message: "
                    f"{median([s['total_seconds_spoken'] for s in scores])}.")
 
-        secs = [sum(raw[i]["calls"][k]["seconds"] for k in ("fields", "fields2", "damage")) for i in by_id]
+        secs = [sum(raw[i]["calls"][k]["seconds"] for k in ["fields"] + [CALLS[c] for c in FULL]) for i in by_id]
         first = [raw[i]["calls"]["fields"]["seconds"] for i in by_id]
         mean = sum(secs) / len(secs)
         price = PRICES["gpu_hour_usd"] * run["gpus_used"]
         cost = mean * 1000 / 3600 * price
-        out.append(f"\nSpeed on {run['gpus_used']} x {run['gpus'][0]} ({mode}): {mean:.1f} s a page with all three questions "
+        out.append(f"\nSpeed on {run['gpus_used']} x {run['gpus'][0]} ({mode}): {mean:.1f} s a page with all {len(FULL) + 1} questions "
                    f"({60 / mean:.1f} pages a minute), {sum(first) / len(first):.1f} s for the main reading alone; "
                    f"slowest page {max(secs):.1f} s; peak GPU memory {run['peak_gb']} GB; "
                    f"${cost:.2f} (Rs {cost * PRICES['inr_per_usd']:.0f}) per 1,000 pages at ${price:.2f} an hour.")
         summary["systems"][f"patram-{mode}"] = {
             "all_fields": dict(zip(["n", "right", "warned", "silent"], [n, right, warned, silent])),
             "main_reading_only": dict(zip(["n", "right", "warned", "silent"], [n0, right0, warned0, silent0])),
+            "version": 2 if two else 1,
+            "version_1": dict(zip(["n", "right", "warned", "silent"], totals(scored[(mode, V1)]))),
+            "covered_fields": len(hidden), "covered_fields_said": said,
             "per_field": {f: {k: [s["outcomes"][f] for s in scores].count(k) for k in (RIGHT, WARNED, SILENT)} for f in FIELDS},
             "private_spoken": leak, "private_printed": private, "seconds_per_page": round(mean, 2),
             "pages_per_minute": round(60 / mean, 2), "usd_per_1000_pages": round(cost, 3), "gpus_used": run["gpus_used"],
@@ -307,7 +325,9 @@ def report(split: str) -> str:
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--run", nargs="+", choices=["4bit", "fp16"], help="run Patram 1.5 on this machine's GPU first")
-    ap.add_argument("--split", default="test", choices=["test", "dev", "all", "real"])
+    ap.add_argument("--split", default="test", choices=["test", "test2", "dev", "all", "real"])
+    ap.add_argument("--keep", action="store_true", help="with --run: keep the answers already saved and ask only "
+                                                        "the questions that have no saved answer yet")
     ap.add_argument("--plain", action="store_true", help="with --run: also save Patram's plain reading of each page")
     ap.add_argument("--only", nargs="+", help="with --run: only these notice ids")
     ap.add_argument("--sroie", type=int, default=0, metavar="N", help="with --run: also run the first N SROIE test receipts")
@@ -315,10 +335,10 @@ def main():
     if args.run:
         listed = real.fetch() if args.split == "real" else notices(args.split)
         items = [n for n in listed if not args.only or n["id"] in args.only]
-        run_tesseract(items, tag(args.split))
+        run_tesseract(items, tag(args.split), args.keep)
         for i, mode in enumerate(args.run):
-            run_patram(mode, items, plain=args.plain and i == 0, sroie_count=args.sroie, tag=tag(args.split))
-    for split in (["dev", "test"] if args.split == "all" else [args.split]):
+            run_patram(mode, items, plain=args.plain and i == 0, sroie_count=args.sroie, tag=tag(args.split), keep=args.keep)
+    for split in (["dev", "test", "test2"] if args.split == "all" else [args.split]):
         print(report(split))
 
 
