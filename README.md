@@ -193,6 +193,7 @@ Not done:
 
 - No blind or low-vision person has used Sunao yet. The spoken order and wording are our own design and have not been tried by the people they are for.
 - The live reading runs on a free shared GPU with a small daily allowance per visitor (see "Try it", step 4). When the allowance is used up the app says so and only the sample notices work. There is no paid, always-on GPU behind it.
+- The Hindi message leaves out the kind of notice that the English one gives ("an electricity bill for December 2026"): Patram writes that phrase in English, and we have no Hindi speaker to judge how it sounds inside a Hindi sentence. The page's own failure messages (allowance used up, no answer in time) are spoken in English only.
 - Pages in languages other than English and Hindi were not tested, and one real bill whose sender is printed only in Kannada was read wrongly.
 - Follow-up questions and "read all of it" work in the app but were not part of the evaluation.
 
