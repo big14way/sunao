@@ -289,7 +289,7 @@ if (Recognition) {
   if (recorded) {
     const repo = "<a href=\"" + recorded.repo + "\">" + recorded.repo.replace("https://", "") + "</a>";
     $("foot").innerHTML = recorded.live
-      ? "The sample notices replay what " + recorded.model + " (" + recorded.mode + ") answered during the evaluation run. A photo of your own is sent to the Hugging Face Space <a href=\"https://huggingface.co/spaces/" + recorded.live.space + "\">" + recorded.live.space + "</a>, where Patram 1.5 reads it on a free shared GPU; the free allowance is about six photos a day for each visitor. Code: " + repo + "."
+      ? "The sample notices replay what " + recorded.model + " (" + recorded.mode + ") answered during the evaluation run. A photo of your own is sent to the Hugging Face Space <a href=\"https://huggingface.co/spaces/" + recorded.live.space + "\">" + recorded.live.space + "</a>, where Patram 1.5 reads it on a free shared GPU. The free GPU allows only a few photos a day per visitor. Code: " + repo + "."
       : "This page runs without a GPU. It replays what " + recorded.model + " (" + recorded.mode + ") answered for each sample notice during the evaluation run. To read your own notice, run Sunao on a GPU: " + repo + ".";
     $("sampleBox").open = true;
     $("sampleBox").querySelector("summary").textContent = "Sample notices";
