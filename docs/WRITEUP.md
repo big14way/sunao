@@ -1,6 +1,6 @@
 # Sunao: a printed notice, heard as what to do and by when
 
-Patram Innovision Hackathon, Track 4 (Built for Bharat). Repository: https://github.com/big14way/sunao. Demo that replays saved answers: https://sunaohq.vercel.app. A photo of your own on a free GPU: `notebooks/sunao_colab.ipynb`.
+Patram Innovision Hackathon, Track 4 (Built for Bharat). Repository: https://github.com/big14way/sunao. Demo: https://sunaohq.vercel.app (sample notices replay saved answers; a photo of your own is read live by https://huggingface.co/spaces/alanmik/sunao on a free shared GPU, about six photos a day for each visitor). Your own GPU session: `notebooks/sunao_colab.ipynb`.
 
 ## Problem
 
@@ -52,7 +52,7 @@ Patram's plain reading contains the right date and amount on every page; Sunao's
 
 SROIE, 150 receipts: F1 89.0 when a date or total counts by its value, 76.5 by exact text (4-bit: 88.5 and 75.8).
 
-**Speed and cost on free Kaggle Tesla T4s (16 GB), second set.** 4-bit weights fit on one T4: 31.7 seconds a page for version 2's five questions (1.9 pages a minute), $3.08 (Rs 293) per 1,000 pages at $0.35 a GPU hour (the GPU alone; the virtual machine is extra); version 1's three questions take 24.1 seconds and $2.34. Float16 needs two T4s: 32.4 seconds, $6.30. Quantisation: 206 / 8 / 17 on 4-bit against 203 / 13 / 15 on float16, and one private detail spoken of 110 (none on float16). On the first set version 1 lost 3 points on 4-bit (91% to 88%).
+**Speed and cost on free Kaggle Tesla T4s (16 GB), second set.** 4-bit weights fit on one T4: 31.7 seconds a page for version 2's five questions (1.9 pages a minute), $3.08 (Rs 293) per 1,000 pages at $0.35 a GPU hour (the GPU alone; the virtual machine is extra); version 1's three questions take 24.1 seconds and $2.34. Float16 needs two T4s: 32.4 seconds, $6.30. Quantisation: 206 / 8 / 17 on 4-bit against 203 / 13 / 15 on float16, and one private detail spoken of 110 (none on float16). On the first set version 1 lost 3 points on 4-bit (91% to 88%). On the Hugging Face ZeroGPU Space, with float16 weights, the five questions took 9 to 11 seconds of model time a page (three pages measured on 25 December 2026).
 
 ## Failures
 
