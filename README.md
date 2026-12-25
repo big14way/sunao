@@ -5,7 +5,8 @@ Sunao reads a printed notice aloud to a blind person, what to do and by when fir
 Built for the Patram Innovision Hackathon by BharatGen, Track 4 (Built for Bharat). Every page is read by Patram 1.5, self-hosted on free Kaggle and Colab T4 GPUs.
 
 - **Try it without a GPU:** https://sunaohq.vercel.app replays Patram 1.5's saved answers for the sample notices, with speech in English and Hindi.
-- **Try a photo of your own on a free GPU:** open [`notebooks/sunao_colab.ipynb`](https://colab.research.google.com/github/big14way/sunao/blob/main/notebooks/sunao_colab.ipynb) in Colab, choose the T4 runtime and run the one cell. The first run takes about 12 minutes to download and load Patram 1.5.
+- **Try a photo of your own, read live by Patram 1.5:** https://huggingface.co/spaces/alanmik/sunao (a free shared GPU; a page takes about 15 seconds, no sign-in).
+- **Or run it on a free GPU of your own:** open [`notebooks/sunao_colab.ipynb`](https://colab.research.google.com/github/big14way/sunao/blob/main/notebooks/sunao_colab.ipynb) in Colab, choose the T4 runtime and run the one cell. The first run takes about 12 minutes to download and load Patram 1.5.
 - **Write-up, two pages:** [`docs/WRITEUP.pdf`](docs/WRITEUP.pdf) ([text](docs/WRITEUP.md))
 
 ## The problem
@@ -31,7 +32,7 @@ The listener can then ask a question about the page, or have all of it read in o
 
 | Track 4 asks for | Where it is |
 |---|---|
-| A public repository with a working product | this repository; the app is `app/` ([live replay](https://sunaohq.vercel.app), [Colab with the model](https://colab.research.google.com/github/big14way/sunao/blob/main/notebooks/sunao_colab.ipynb)) |
+| A public repository with a working product | this repository; the app is `app/` ([live replay](https://sunaohq.vercel.app), [live with the model](https://huggingface.co/spaces/alanmik/sunao), [Colab with the model](https://colab.research.google.com/github/big14way/sunao/blob/main/notebooks/sunao_colab.ipynb)) |
 | Patram, self-hosted, reads the documents | `sunao/patram.py` loads `bharatgenai/Patram1.5-7B`; `sunao/weights.py` checks every weight file against the official file list before loading; each run records the model revision and GPUs in `results/raw/patram-*/_run.json` |
 | 30 or more target documents with accuracy for each field | 83 test documents: [36 notices](results/report-test.md), [36 more](results/report-test2.md), [11 real notices](results/report-real.md); every report starts with the table by field |
 | An evaluation on a public benchmark | SROIE receipts, 150 of the test split, last section of [`results/report-test.md`](results/report-test.md) |
@@ -46,14 +47,15 @@ The listener can then ask a question about the page, or have all of it read in o
 | Results (25) | the tables under "Results"; `python eval/run_eval.py --split test2` reprints them from the saved answers |
 | Use of Patram 1.5 (20) | "What Patram 1.5 does here" |
 | Problem and impact (15) | "The problem" and "Speed and cost" |
-| Demo and documentation (15) | "Try it", the live replay, the Colab notebook, the write-up |
+| Demo and documentation (15) | "Try it", the live replay, the live page with the model, the Colab notebook, the write-up |
 
 ## Try it
 
 1. Open https://sunaohq.vercel.app. Under "Sample notices", click the first picture, an electricity bill. You should see and hear: "You have to pay 1,840 rupees by 5 January 2027. This is an electricity bill for December 2026 from Sabarmati Urban Power Ltd. It is addressed to Sunita Devi." This page needs no GPU and no account; it replays what Patram 1.5 answered for these pages during the evaluation.
 2. Click the fourth picture, an electricity bill with a brown stain over its due date. You should hear "You have to pay 2,215 rupees. I could not read the date. That part of the page is covered, unclear or outside the photo."
 3. Press "हिंदी में सुनें" to hear the same message in Hindi.
-4. For a photo of your own, with the model running: open the [Colab notebook](https://colab.research.google.com/github/big14way/sunao/blob/main/notebooks/sunao_colab.ipynb), choose the T4 runtime, run the one cell, and use the yellow button in the app that opens under it. A page takes about half a minute.
+4. For a photo of your own, with the model running: open https://huggingface.co/spaces/alanmik/sunao, choose a photo of a notice and press "Read this notice". About 15 seconds later the instruction appears and is spoken; the box under it shows what Patram 1.5 answered to each question. Hugging Face gives each visitor about two minutes of GPU a day without signing in, which is about six pages.
+5. The same on a GPU of your own: open the [Colab notebook](https://colab.research.google.com/github/big14way/sunao/blob/main/notebooks/sunao_colab.ipynb), choose the T4 runtime, run the one cell, and use the yellow button in the app that opens under it. A page takes about half a minute.
 
 The same replay runs on a laptop:
 
@@ -183,11 +185,12 @@ Then open http://127.0.0.1:8000. `kaggle/serve_on_kaggle.py` and the Colab noteb
 | Patram 1.5, self-hosted, reads the pages | free Kaggle T4 x 2 sessions, 24 December 2026 | `results/raw/patram-*/_run.json` (model revision, GPUs, memory), `results/source.json` (commit of each run) |
 | Two versions; version 1 tested on 36 + 11 pages it had not seen, version 2 on 36 | 36 + 36 synthetic notices, 11 real notices | the three reports in `results/`, and the commit order `278c31c`, `f6a0c50`, `a5cc12b`, `af94746` |
 | Reading a photo of your own | free Colab T4, 4-bit weights | the notebook; one sample was read live this way on 24 December 2026 |
+| Reading a photo of your own on a public page | Hugging Face ZeroGPU, full float16 weights | [the Space](https://huggingface.co/spaces/alanmik/sunao), code in `space/`; on 25 December 2026 it read two sample notices in 10.8 and 11.0 seconds, with the same English and Hindi as the saved answers |
 
 Not done:
 
 - No blind or low-vision person has used Sunao yet. The spoken order and wording are our own design and have not been tried by the people they are for.
-- The app has no always-on GPU behind it. The public page replays saved answers; a photo of your own needs the Colab notebook or a GPU of your own.
+- The app made for the listener (sunaohq.vercel.app) replays saved answers. A photo of your own is read on a separate page, the Hugging Face Space, which is a plain page for sighted testers and runs on a shared free GPU with a daily allowance per visitor.
 - Pages in languages other than English and Hindi were not tested, and one real bill whose sender is printed only in Kannada was read wrongly.
 - Follow-up questions and "read all of it" work in the app but were not part of the evaluation.
 
@@ -203,6 +206,7 @@ Not done:
 | `eval/run_eval.py` | the evaluation, one script |
 | `results/` | Patram's answers for every page (`raw/`) and the reports made from them |
 | `kaggle/`, `notebooks/` | scripts that run the evaluation and the app on free Kaggle and Colab GPUs |
+| `space/` | the page that runs Patram 1.5 live on a Hugging Face ZeroGPU Space |
 | `docs/WRITEUP.md` | the write-up |
 | `tests/` | unit tests: `pip install pytest httpx pillow fastapi python-multipart`, then `pytest` |
 
