@@ -27,6 +27,10 @@ except ImportError:  # not on a Space
 REPO = "https://github.com/big14way/sunao"
 COMMIT = "f135674d386e3a414cbe08f03836a76ad35677f9"  # the samples come from the same commit as the code
 SAMPLES = ["elec-01", "elec-04", "b-dv-01", "b-cour-01"]
+USED_UP = ("The free GPU allowance for today is used up, so I cannot read this photo now. "
+           "Signing in to a free Hugging Face account on this page allows more. Otherwise please try again tomorrow.")
+USED_UP_HI = ("आज के लिए मुफ़्त GPU की सीमा पूरी हो गई है, इसलिए यह फ़ोटो अभी नहीं पढ़ी जा सकती। "
+              "कृपया कल फिर कोशिश करें।")
 MAX_SIDE = 1600  # phone photos are far larger than the model needs
 
 
@@ -75,7 +79,16 @@ def read(image):
         raise gr.Error("The model is not loaded on this machine.")
     image = on_white(image)
     image.thumbnail((MAX_SIDE, MAX_SIDE))
-    reading, seconds = read_on_gpu(image)
+    try:
+        reading, seconds = read_on_gpu(image)
+    except Exception as error:
+        # the shared GPU refuses a visitor whose free daily allowance is used up: say so as an answer,
+        # so the page and any caller of /read hear the reason
+        detail = f"{getattr(error, 'title', '')} {getattr(error, 'message', '') or error}".strip()
+        if "quota" not in detail.lower():
+            raise
+        return (USED_UP, "", USED_UP_HI, "The shared GPU refused this request: " + detail.split("\n")[0],
+                {"error": "quota", "detail": detail})
     instruction, context = (" ".join(p) for p in speak_parts(reading))
     instruction_hi, context_hi = (" ".join(p) for p in speech_hi.speak_parts(reading))
     answer = {"instruction": instruction, "context": context,
