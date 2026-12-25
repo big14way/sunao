@@ -4,7 +4,7 @@ Patram Innovision Hackathon, Track 4 (Built for Bharat). Repository: https://git
 
 ## Problem
 
-A blind person in India who gets an electricity bill, a bank letter or an admit card on paper can ask someone to read it, or point a text-reading app at it. The app reads the page from the top. On our test notices the listener waits a median of 31 to 40 seconds before the due date and the amount have both been read out, has to pick them out from the other dates and amounts on the page, and hears the consumer number, phone number and address spoken aloud on the way. When a stamp or a fold hides the date, the app says nothing about it.
+A blind person in India who gets an electricity bill, a bank letter or an admit card on paper can ask someone to read it, or point a text-reading app at it. The app reads the page from the top. On our test notices the listener waits a median of 37 to 40 seconds (second test set) before the due date and the amount have both been read out, has to pick them out from the other dates and amounts on the page, and hears the consumer number, phone number and address spoken aloud on the way. When a stamp or a fold hides the date, the app says nothing about it.
 
 ## Approach
 
@@ -52,7 +52,7 @@ Patram's plain reading contains the right date and amount on every page; Sunao's
 
 SROIE, 150 receipts: F1 89.0 when a date or total counts by its value, 76.5 by exact text (4-bit: 88.5 and 75.8).
 
-**Speed and cost on free Kaggle Tesla T4s (16 GB), second set.** 4-bit weights fit on one T4: 31.7 seconds a page for version 2's five questions (1.9 pages a minute), $3.08 (Rs 293) per 1,000 pages at $0.35 a GPU hour (the GPU alone; the virtual machine is extra); version 1's three questions take 24.1 seconds and $2.34. Float16 needs two T4s: 32.4 seconds, $6.30. Quantisation: 206 / 8 / 17 on 4-bit against 203 / 13 / 15 on float16, and one private detail spoken of 110 (none on float16). On the first set version 1 lost 3 points on 4-bit (91% to 88%). On the Hugging Face ZeroGPU Space, with float16 weights, the five questions took 9 to 11 seconds of model time a page (three pages measured on 25 December 2026).
+**Speed and cost on free Kaggle Tesla T4s (16 GB), second set.** 4-bit weights fit on one T4: 31.7 seconds a page for version 2's five questions (1.9 pages a minute), $3.08 (Rs 293) per 1,000 pages at $0.35 a GPU hour (the GPU alone; the virtual machine is extra); version 1's three questions take 24.1 seconds and $2.34. Float16 needs two T4s: 32.4 seconds, $6.30. Quantisation: 206 / 8 / 17 on 4-bit against 203 / 13 / 15 on float16, and one private detail spoken of 110 (none on float16). On the first set version 1 lost 3 points on 4-bit (91% to 88%). On the Hugging Face ZeroGPU Space, with float16 weights, the five questions took 8.7 to 12.1 seconds of model time a page (seven pages read on 25 December 2026).
 
 ## Failures
 

@@ -167,8 +167,12 @@ function liveAnswer(stream) {  // the last event of the Space's reply decides: "
     else if (line.startsWith("data:") && event === "complete") done = line.slice(5).trim();
     else if (line.startsWith("data:") && event === "error") problem = line.slice(5).trim() || "error";
   }
-  if (done) { try { const r = JSON.parse(done)[4]; if (r && r.instruction) return r; } catch (e) {} }
-  throw new Error(/quota|allowance|limit/i.test(problem || "") ? LIVE.quota : LIVE.down);
+  let r = null;
+  if (done) { try { r = JSON.parse(done)[4]; } catch (e) {} }
+  if (r && r.instruction && r.hi) return r;
+  // when the day's free GPU allowance is used up the Space completes normally with {"error": "quota"} in place of a reading
+  const refused = (r && r.error === "quota") || /quota|allowance|limit/i.test((problem || "") + " " + (r && r.error ? JSON.stringify(r) : ""));
+  throw new Error(refused ? LIVE.quota : LIVE.down);
 }
 async function readLive(blob, name) {
   const root = recorded.live.root + "/gradio_api", stop = new AbortController();
