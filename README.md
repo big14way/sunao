@@ -4,6 +4,7 @@ Sunao reads a printed notice aloud to a blind person, what to do and by when fir
 
 Built for the Patram Innovision Hackathon by BharatGen, Track 4 (Built for Bharat). Every page is read by Patram 1.5, self-hosted on free Kaggle and Colab T4 GPUs.
 
+- **Watch it (3 minutes):** https://youtu.be/YK5MgsyWMQw
 - **Try it:** https://sunaohq.vercel.app. The sample notices replay Patram 1.5's saved answers; the big button sends a photo of your own to Patram 1.5 running on a free shared GPU and speaks the answer about 15 seconds later, in English and Hindi.
 - **The same live reading, with every answer the model gave:** https://huggingface.co/spaces/alanmik/sunao. The free GPU has a daily allowance per visitor (a handful of photos); signing in to a free Hugging Face account on that page allows more.
 - **Or run it on a free GPU of your own:** open [`notebooks/sunao_colab.ipynb`](https://colab.research.google.com/github/big14way/sunao/blob/main/notebooks/sunao_colab.ipynb) in Colab, choose the T4 runtime and run the one cell. The first run takes about 12 minutes to download and load Patram 1.5.
@@ -37,6 +38,7 @@ The listener can then ask a question about the page, or have all of it read in o
 | 30 or more target documents with accuracy for each field | 83 test documents: [36 notices](results/report-test.md), [36 more](results/report-test2.md), [11 real notices](results/report-real.md); every report starts with the table by field |
 | An evaluation on a public benchmark | SROIE receipts, 150 of the test split, last section of [`results/report-test.md`](results/report-test.md) |
 | Speed and cost on a named GPU, and what quantisation changes | "Speed and cost" below; 4-bit against full weights, field by field, in each report |
+| A video of up to 3 minutes | https://youtu.be/YK5MgsyWMQw (2:57; it shows saved answers, then Patram 1.5 reading one page live) |
 | One script that reruns the evaluation | `eval/run_eval.py` ("Run the evaluation again" below) |
 | Synthetic or public data only | the 84 notices in `data/notices/` are drawn by `notices/build.py` with invented senders and people; the real notices and the receipts are downloaded from their publishers when the evaluation runs and are not stored here |
 | A write-up of two pages | [`docs/WRITEUP.pdf`](docs/WRITEUP.pdf) |
@@ -47,7 +49,7 @@ The listener can then ask a question about the page, or have all of it read in o
 | Results (25) | the tables under "Results"; `python eval/run_eval.py --split test2` reprints them from the saved answers |
 | Use of Patram 1.5 (20) | "What Patram 1.5 does here" |
 | Problem and impact (15) | "The problem" and "Speed and cost" |
-| Demo and documentation (15) | "Try it", the live replay, the live page with the model, the Colab notebook, the write-up |
+| Demo and documentation (15) | [the video](https://youtu.be/YK5MgsyWMQw), "Try it", the live replay, the live page with the model, the Colab notebook, the write-up |
 
 ## Try it
 
