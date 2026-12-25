@@ -2,4 +2,4 @@ sunao @ git+https://github.com/big14way/sunao@f135674d386e3a414cbe08f03836a76ad3
 transformers==4.57.6
 accelerate
 einops
-huggingface_hub
+huggingface_hub<1.0
