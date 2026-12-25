@@ -1,6 +1,6 @@
 # Sunao: a printed notice, heard as what to do and by when
 
-Patram Innovision Hackathon, Track 4 (Built for Bharat). Repository: https://github.com/big14way/sunao. Demo: https://sunaohq.vercel.app (sample notices replay saved answers; a photo of your own is read live by https://huggingface.co/spaces/alanmik/sunao on a free shared GPU, a few photos a day for each visitor). Your own GPU session: `notebooks/sunao_colab.ipynb`.
+Patram Innovision Hackathon, Track 4 (Built for Bharat). Repository: https://github.com/big14way/sunao. Demo: https://sunaohq.vercel.app (sample notices replay saved answers; a photo of your own is read live by https://huggingface.co/spaces/alanmik/sunao on a free shared GPU, a few photos a day for each visitor). Your own GPU session: `notebooks/sunao_colab.ipynb`. Video (2:57): https://youtu.be/YK5MgsyWMQw.
 
 ## Problem
 
