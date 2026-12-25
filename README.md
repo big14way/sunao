@@ -159,7 +159,7 @@ This needs Python 3.10 or later and nothing else: no GPU and no packages.
 To have Patram 1.5 read every page again, on a machine with two 16 GB GPUs (a free Kaggle T4 x 2 session is what we used; `kaggle/run_on_kaggle.py` is the exact script):
 
 ```
-pip install torch transformers==4.57.6 accelerate einops bitsandbytes huggingface_hub pillow pyarrow
+pip install torch torchvision transformers==4.57.6 accelerate einops bitsandbytes huggingface_hub pillow pyarrow
 python eval/run_eval.py --run fp16 4bit --split all --plain --sroie 150
 ```
 
@@ -170,7 +170,7 @@ The official repository is gated, so with `HF_TOKEN` set the weights come from i
 On a machine with a 16 GB GPU:
 
 ```
-pip install torch transformers==4.57.6 accelerate einops bitsandbytes huggingface_hub pillow fastapi uvicorn python-multipart
+pip install torch torchvision transformers==4.57.6 accelerate einops bitsandbytes huggingface_hub pillow fastapi uvicorn python-multipart
 python app/server.py --mode 4bit
 ```
 
