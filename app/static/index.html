@@ -142,19 +142,68 @@ function fail(err) {
   show(text, "", "", true); say(text, false); beep(220, 300);
 }
 
+// ---- a visitor's own photo on the page without a GPU: read live by a Hugging Face Space ----
+const LIVE = {
+  quota: "The free GPU allowance for today is used up, so I cannot read your own photo now. The sample notices below still work. Please try your photo again tomorrow.",
+  slow: "The live reader did not answer in time. It may be waking up. Please try again in a few minutes.",
+  down: "The live reader could not read this photo right now. The sample notices below still work. Please try again later.",
+};
+async function smaller(blob) {  // phone photos are far larger than the model needs; a smaller copy uploads faster
+  try {
+    const bmp = await createImageBitmap(blob);
+    const k = Math.min(1, 1600 / Math.max(bmp.width, bmp.height));
+    if (k === 1 && blob.size < 1500000) return blob;
+    const c = document.createElement("canvas");
+    c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+    c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);
+    return await new Promise(done => c.toBlob(b => done(b || blob), "image/jpeg", 0.92));
+  } catch (e) { return blob; }
+}
+function liveAnswer(stream) {  // the last event of the Space's reply decides: "complete" carries the five outputs
+  let event = "", done = null, problem = null;
+  for (const line of stream.split(/\r?\n/)) {
+    if (line.startsWith("event:")) event = line.slice(6).trim();
+    else if (line.startsWith("data:") && event === "complete") done = line.slice(5).trim();
+    else if (line.startsWith("data:") && event === "error") problem = line.slice(5).trim() || "error";
+  }
+  if (done) { try { const r = JSON.parse(done)[4]; if (r && r.instruction) return r; } catch (e) {} }
+  throw new Error(/quota|allowance|limit/i.test(problem || "") ? LIVE.quota : LIVE.down);
+}
+async function readLive(blob, name) {
+  const root = recorded.live.root + "/gradio_api", stop = new AbortController();
+  const timer = setTimeout(() => stop.abort(), 150000);
+  try {
+    const body = new FormData(); body.append("files", await smaller(blob), name.replace(/\.[^.]*$/, "") + ".jpg");
+    const up = await fetch(root + "/upload", { method: "POST", body, signal: stop.signal });
+    if (!up.ok) throw new Error(up.status === 429 ? LIVE.quota : LIVE.down);
+    const path = (await up.json())[0];
+    const call = await fetch(root + "/call/read", { method: "POST", signal: stop.signal, headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ data: [{ path, meta: { _type: "gradio.FileData" } }] }) });
+    if (!call.ok) throw new Error(call.status === 429 ? LIVE.quota : LIVE.down);
+    const id = (await call.json()).event_id;
+    const reply = await fetch(root + "/call/read/" + id, { signal: stop.signal });
+    return liveAnswer(await reply.text());
+  } catch (err) {
+    if (err.name === "AbortError") throw new Error(LIVE.slow);
+    if (Object.values(LIVE).includes(err.message)) throw err;
+    throw new Error(LIVE.down);
+  } finally { clearTimeout(timer); }
+}
+
 // ---- reading a notice ---------------------------------------------------
 async function readPhoto(blob, name = "notice.jpg", sample = null) {
   if (state.busy) return;
   busy(true, "Reading the notice");
-  say(recorded ? "Reading the notice." : "Reading the notice. This takes about half a minute.", false);
+  say(recorded && sample ? "Reading the notice." : "Reading the notice. This takes about half a minute.", false);
   show("Reading the notice…");
   $("photo").src = URL.createObjectURL(blob); $("photo").style.display = "block";
   try {
-    let r;
+    let r, live = false;
     if (recorded) {
       r = sample && recorded.results[sample];
-      if (!r) throw new Error("This page runs without the model, so it can only replay the sample notices below. To read your own notice, run Sunao on a GPU: the steps are in the repository.");
-      await pause(900);
+      if (r) await pause(900);
+      else if (recorded.live) { r = await readLive(blob, name); r.page = "live"; live = true; }
+      else throw new Error("This page runs without the model, so it can only replay the sample notices below. To read your own notice, run Sunao on a GPU: the steps are in the repository.");
     } else {
       const body = new FormData(); body.append("photo", blob, name);
       r = await post("read", body);
@@ -164,7 +213,8 @@ async function readPhoto(blob, name = "notice.jpg", sample = null) {
     $("all").hidden = !!recorded && !r.all;
     beep(880, 120);
     tell();
-    if (recorded) $("more").textContent = "Saved answer: Patram 1.5 took " + r.seconds + " seconds for this page on " + recorded.gpu + ".";
+    if (live) $("more").textContent = "Read just now: Patram 1.5 took " + r.seconds + " seconds for this page on a free shared GPU.";
+    else if (recorded) $("more").textContent = "Saved answer: Patram 1.5 took " + r.seconds + " seconds for this page on " + recorded.gpu + ".";
     $("out").focus();
   } catch (err) { fail(err); }
   busy(false);
@@ -236,10 +286,15 @@ if (Recognition) {
   }
   if (!health && !recorded) { $("foot").textContent = "The reader is not running."; return; }
   if (recorded) {
-    $("foot").innerHTML = "This page runs without a GPU. It replays what " + recorded.model + " (" + recorded.mode + ") answered for each sample notice during the evaluation run. To read your own notice, run Sunao on a GPU: <a href=\"" + recorded.repo + "\">" + recorded.repo.replace("https://", "") + "</a>.";
+    const repo = "<a href=\"" + recorded.repo + "\">" + recorded.repo.replace("https://", "") + "</a>";
+    $("foot").innerHTML = recorded.live
+      ? "The sample notices replay what " + recorded.model + " (" + recorded.mode + ") answered during the evaluation run. A photo of your own is sent to the Hugging Face Space <a href=\"https://huggingface.co/spaces/" + recorded.live.space + "\">" + recorded.live.space + "</a>, where Patram 1.5 reads it on a free shared GPU; the free allowance is about six photos a day for each visitor. Code: " + repo + "."
+      : "This page runs without a GPU. It replays what " + recorded.model + " (" + recorded.mode + ") answered for each sample notice during the evaluation run. To read your own notice, run Sunao on a GPU: " + repo + ".";
     $("sampleBox").open = true;
     $("sampleBox").querySelector("summary").textContent = "Sample notices";
-    $("instruction").textContent = "Choose a sample notice below to hear what Sunao says about it.";
+    $("instruction").textContent = recorded.live
+      ? "Press the big button to choose a photo of your own notice, or choose a sample notice below."
+      : "Choose a sample notice below to hear what Sunao says about it.";
   } else {
     $("foot").textContent = "Reading is done by " + health.model + " (" + health.mode + ") on our own GPU." +
       (health.recorded ? " This copy has no GPU: it replays the saved answers for the sample notices only." : "");

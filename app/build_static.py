@@ -25,7 +25,7 @@ DATA = ROOT / "data" / "notices"
 REPO = "https://github.com/big14way/sunao"
 
 
-def build(mode: str, out: Path) -> int:
+def build(mode: str, out: Path, space: str = "") -> int:
     raw = ROOT / "results" / "raw" / f"patram-{mode}"
     run = json.loads((raw / "_run.json").read_text())
     results, samples = {}, []
@@ -56,7 +56,10 @@ def build(mode: str, out: Path) -> int:
     gpu = ("one " if run["gpus_used"] == 1 else f"{run['gpus_used']} x ") + run["gpus"][0]
     (out / "recorded.json").write_text(json.dumps(
         {"model": "bharatgenai/Patram1.5-7B", "mode": mode, "gpu": gpu, "repo": REPO, "samples": samples,
-         "results": results}, ensure_ascii=False))
+         "results": results,
+         # a Hugging Face Space that reads a visitor's own photo live; the samples stay on their saved answers
+         "live": {"space": space, "root": "https://" + space.replace("/", "-") + ".hf.space"} if space else None},
+        ensure_ascii=False))
     return len(samples)
 
 
@@ -64,8 +67,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--mode", default="4bit", choices=["4bit", "fp16"])
     ap.add_argument("--out", default=str(ROOT / "site"))
+    ap.add_argument("--space", default="alanmik/sunao",
+                    help="Hugging Face Space that reads a visitor's own photo live ('' for none)")
     args = ap.parse_args()
-    print(f"{build(args.mode, Path(args.out))} sample notices written to {args.out}")
+    print(f"{build(args.mode, Path(args.out), args.space)} sample notices written to {args.out}")
 
 
 if __name__ == "__main__":
