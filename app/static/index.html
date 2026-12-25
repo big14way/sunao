@@ -152,10 +152,11 @@ async function smaller(blob) {  // phone photos are far larger than the model ne
   try {
     const bmp = await createImageBitmap(blob);
     const k = Math.min(1, 1600 / Math.max(bmp.width, bmp.height));
-    if (k === 1 && blob.size < 1500000) return blob;
-    const c = document.createElement("canvas");
+    if (k === 1 && blob.size < 1500000 && blob.type === "image/jpeg") return blob;
+    const c = document.createElement("canvas"), g = c.getContext("2d");
     c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
-    c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);
+    g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height);  // a see-through background would turn black in a JPEG
+    g.drawImage(bmp, 0, 0, c.width, c.height);
     return await new Promise(done => c.toBlob(b => done(b || blob), "image/jpeg", 0.92));
   } catch (e) { return blob; }
 }
