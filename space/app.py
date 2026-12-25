@@ -11,7 +11,7 @@ import urllib.request
 from pathlib import Path
 
 import gradio as gr
-from PIL import ImageOps
+from PIL import Image, ImageOps
 
 from sunao import speech_hi
 from sunao.notice import read_notice
@@ -19,7 +19,7 @@ from sunao.speech import speak_parts
 
 try:
     import spaces
-    on_gpu = spaces.GPU(duration=60)
+    on_gpu = spaces.GPU(duration=30)  # a page takes 9 to 11 seconds here
 except ImportError:  # not on a Space
     def on_gpu(f):
         return f
@@ -50,6 +50,17 @@ def load():
 reader = None if os.environ.get("SUNAO_NO_MODEL") else load()
 
 
+def on_white(image):
+    """A picture with a see-through background, put on white: dropping the transparency alone leaves it black."""
+    image = ImageOps.exif_transpose(image)
+    if image.mode in ("RGBA", "LA") or "transparency" in image.info:
+        image = image.convert("RGBA")
+        page = Image.new("RGB", image.size, "white")
+        page.paste(image, mask=image.getchannel("A"))
+        return page
+    return image.convert("RGB")
+
+
 @on_gpu
 def read_on_gpu(image):
     start = time.time()
@@ -62,7 +73,7 @@ def read(image):
         raise gr.Error("Choose a photo of a notice first.")
     if reader is None:
         raise gr.Error("The model is not loaded on this machine.")
-    image = ImageOps.exif_transpose(image).convert("RGB")
+    image = on_white(image)
     image.thumbnail((MAX_SIDE, MAX_SIDE))
     reading, seconds = read_on_gpu(image)
     instruction, context = (" ".join(p) for p in speak_parts(reading))

@@ -4,8 +4,8 @@ Sunao reads a printed notice aloud to a blind person, what to do and by when fir
 
 Built for the Patram Innovision Hackathon by BharatGen, Track 4 (Built for Bharat). Every page is read by Patram 1.5, self-hosted on free Kaggle and Colab T4 GPUs.
 
-- **Try it without a GPU:** https://sunaohq.vercel.app replays Patram 1.5's saved answers for the sample notices, with speech in English and Hindi.
-- **Try a photo of your own, read live by Patram 1.5:** https://huggingface.co/spaces/alanmik/sunao (a free shared GPU; a page takes about 15 seconds, no sign-in).
+- **Try it:** https://sunaohq.vercel.app. The sample notices replay Patram 1.5's saved answers; the big button sends a photo of your own to Patram 1.5 running on a free shared GPU and speaks the answer about 15 seconds later, in English and Hindi.
+- **The same live reading, with every answer the model gave:** https://huggingface.co/spaces/alanmik/sunao. The free GPU allows only a few photos a day per visitor; signing in to a free Hugging Face account on that page allows more.
 - **Or run it on a free GPU of your own:** open [`notebooks/sunao_colab.ipynb`](https://colab.research.google.com/github/big14way/sunao/blob/main/notebooks/sunao_colab.ipynb) in Colab, choose the T4 runtime and run the one cell. The first run takes about 12 minutes to download and load Patram 1.5.
 - **Write-up, two pages:** [`docs/WRITEUP.pdf`](docs/WRITEUP.pdf) ([text](docs/WRITEUP.md))
 
@@ -54,7 +54,7 @@ The listener can then ask a question about the page, or have all of it read in o
 1. Open https://sunaohq.vercel.app. Under "Sample notices", click the first picture, an electricity bill. You should see and hear: "You have to pay 1,840 rupees by 5 January 2027. This is an electricity bill for December 2026 from Sabarmati Urban Power Ltd. It is addressed to Sunita Devi." This page needs no GPU and no account; it replays what Patram 1.5 answered for these pages during the evaluation.
 2. Click the fourth picture, an electricity bill with a brown stain over its due date. You should hear "You have to pay 2,215 rupees. I could not read the date. That part of the page is covered, unclear or outside the photo."
 3. Press "हिंदी में सुनें" to hear the same message in Hindi.
-4. For a photo of your own, with the model running: open https://huggingface.co/spaces/alanmik/sunao, choose a photo of a notice and press "Read this notice". About 15 seconds later the instruction appears and is spoken; the box under it shows what Patram 1.5 answered to each question. Hugging Face gives each visitor about two minutes of GPU a day without signing in, which is about six pages.
+4. For a photo of your own, with the model running: on https://sunaohq.vercel.app press the big button and choose a photo of a notice. About 15 seconds later you should hear the instruction, then a line saying how many seconds Patram 1.5 took. The same reading with the model's answer to each question is at https://huggingface.co/spaces/alanmik/sunao: choose a photo and press "Read this notice". Both use one free shared GPU. Hugging Face's stated allowance without signing in is two minutes of GPU a day; in our own use on 25 December 2026 a fourth photo from one network was refused ("ZeroGPU quota exceeded"), and the app then says so aloud. Signing in to a free Hugging Face account on the Space page gives five minutes a day.
 5. The same on a GPU of your own: open the [Colab notebook](https://colab.research.google.com/github/big14way/sunao/blob/main/notebooks/sunao_colab.ipynb), choose the T4 runtime, run the one cell, and use the yellow button in the app that opens under it. A page takes about half a minute.
 
 The same replay runs on a laptop:
@@ -185,12 +185,12 @@ Then open http://127.0.0.1:8000. `kaggle/serve_on_kaggle.py` and the Colab noteb
 | Patram 1.5, self-hosted, reads the pages | free Kaggle T4 x 2 sessions, 24 December 2026 | `results/raw/patram-*/_run.json` (model revision, GPUs, memory), `results/source.json` (commit of each run) |
 | Two versions; version 1 tested on 36 + 11 pages it had not seen, version 2 on 36 | 36 + 36 synthetic notices, 11 real notices | the three reports in `results/`, and the commit order `278c31c`, `f6a0c50`, `a5cc12b`, `af94746` |
 | Reading a photo of your own | free Colab T4, 4-bit weights | the notebook; one sample was read live this way on 24 December 2026 |
-| Reading a photo of your own on a public page | Hugging Face ZeroGPU, full float16 weights | [the Space](https://huggingface.co/spaces/alanmik/sunao), code in `space/`; on 25 December 2026 it read two sample notices in 10.8 and 11.0 seconds, with the same English and Hindi as the saved answers |
+| Reading a photo of your own on a public page | Hugging Face ZeroGPU, full float16 weights | [the Space](https://huggingface.co/spaces/alanmik/sunao), code in `space/`; on 25 December 2026 it read three pages in 8.7, 10.8 and 11.0 seconds of model time; the two that are sample notices came out with the same English and Hindi as the saved answers. Photos are shrunk to 1,600 pixels on the long side there (2,000 in the evaluation) |
 
 Not done:
 
 - No blind or low-vision person has used Sunao yet. The spoken order and wording are our own design and have not been tried by the people they are for.
-- The app made for the listener (sunaohq.vercel.app) replays saved answers. A photo of your own is read on a separate page, the Hugging Face Space, which is a plain page for sighted testers and runs on a shared free GPU with a daily allowance per visitor.
+- The live reading runs on a free shared GPU with a small daily allowance per visitor (see "Try it", step 4). When the allowance is used up the app says so and only the sample notices work. There is no paid, always-on GPU behind it.
 - Pages in languages other than English and Hindi were not tested, and one real bill whose sender is printed only in Kannada was read wrongly.
 - Follow-up questions and "read all of it" work in the app but were not part of the evaluation.
 

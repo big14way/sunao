@@ -57,6 +57,17 @@ class Recorded:
         return calls[key]  # KeyError for a check that was not saved for this page: that check is left out
 
 
+def on_white(image):
+    """A picture with a see-through background, put on white: dropping the transparency alone leaves it black."""
+    image = ImageOps.exif_transpose(image)
+    if image.mode in ("RGBA", "LA") or "transparency" in image.info:
+        image = image.convert("RGBA")
+        page = Image.new("RGB", image.size, "white")
+        page.paste(image, mask=image.getchannel("A"))
+        return page
+    return image.convert("RGB")
+
+
 def make_app(reader, mode: str) -> FastAPI:
     app = FastAPI(title="Sunao")
     pages = OrderedDict()  # the last few photos, so follow-up questions do not upload them again
@@ -69,7 +80,7 @@ def make_app(reader, mode: str) -> FastAPI:
     async def read(photo: UploadFile = File(...)):
         raw = await photo.read()
         try:
-            image = ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert("RGB")
+            image = on_white(Image.open(io.BytesIO(raw)))
         except Exception:
             raise HTTPException(400, "That file is not a picture.")
         image.thumbnail((MAX_SIDE, MAX_SIDE))
